@@ -1,0 +1,43 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+node_modules/
+/.pnp
+.pnp.*
+
+# next.js & build
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# environment & credentials
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*credentials*.json
+*secret*
+.npmrc
+
+# misc & logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vercel
+
+# local tools & non-site files
+/.claude/
+/captures/
+Candidature*.zip
