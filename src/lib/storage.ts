@@ -1,4 +1,5 @@
 import { DEFAULT_STARTER_ORDER } from "@/data/skills";
+import { createInitialFreeFeedState, normalizeFreeFeedState } from "@/lib/feed";
 import type { DurationBudget, UserState } from "@/types/domain";
 
 export const STORAGE_KEY = "declic:state:v1";
@@ -13,6 +14,7 @@ export function createInitialUserState(): UserState {
     activeTraining: null,
     activeExam: null,
     completedExams: [],
+    freeFeed: createInitialFreeFeedState(),
     updatedAt: new Date().toISOString(),
   };
 }
@@ -109,6 +111,7 @@ export function validateUserState(input: unknown): UserState | null {
     completedExams: Array.isArray(obj.completedExams)
       ? (obj.completedExams as UserState["completedExams"])
       : [],
+    freeFeed: normalizeFreeFeedState(obj.freeFeed),
     updatedAt:
       typeof obj.updatedAt === "string"
         ? obj.updatedAt

@@ -10,6 +10,28 @@ export const SUBJECT_NAMES: Record<SubtestId, string> = {
   logique: "Logique",
 };
 
+/** Libellé discret de compétence affiché en tête du fil libre (« Calcul · Pourcentages »). */
+export const FEED_SKILL_LABELS: Record<string, string> = {
+  "calc-base-pourcentage": "Pourcentages et ratios",
+  "calc-pourcentages-successifs": "Pourcentages",
+  "calc-equations-vitesses": "Vitesses et équations",
+  "cond-test-separe": "Test séparé",
+  "cond-contre-exemple": "Contre-exemples",
+  "cond-combinaison": "Combinaison",
+  "rais-structure": "Structure d’argument",
+  "rais-evaluer-argument": "Arguments",
+  "rais-deduction-jugement": "Déduction",
+  "log-serie-critere": "Séries",
+  "log-intersection": "Double série",
+  "log-spatiale": "Logique spatiale",
+  "comp-idee-principale": "Idée principale",
+  "comp-reperage": "Repérage",
+  "comp-inference": "Inférences",
+  "expr-precision": "Précision",
+  "expr-reformulation": "Reformulation",
+  "expr-coherence": "Cohérence",
+};
+
 /** Titre de leçon : ce que l’étudiant lit en tête d’exercice et de recommandation. */
 export const LESSON_TITLES: Record<string, string> = {
   "calc-base-pourcentage": "La base d’un pourcentage",

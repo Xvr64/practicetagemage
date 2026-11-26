@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowDown, ArrowRight, ArrowUp, ChevronDown } from "lucide-react";
 import { MethodDrawer } from "@/components/MethodDrawer";
@@ -12,7 +13,7 @@ import { computeErrorNotebook } from "@/lib/errors";
 import { computeAllSkillMetrics } from "@/lib/metrics";
 import { computeRecommendations } from "@/lib/recommendation";
 import { lessonTitle, observationFor } from "@/lib/today";
-import type { DurationBudget, SkillMetrics, SubtestId } from "@/types/domain";
+import type { SkillMetrics, SubtestId } from "@/types/domain";
 
 type SkillAction = "learn" | "practice" | "review-error";
 
@@ -38,12 +39,8 @@ export default function ParcoursPage() {
   const {
     state,
     hydrated,
-    setPreferredMinutes,
     moveStarterStage,
     resetStarterOrder,
-    startRecommendation,
-    startSkillTraining,
-    startDiagnostic,
   } = useDeclic();
 
   const [methodSkillId, setMethodSkillId] = useState<string | null>(null);
@@ -76,19 +73,16 @@ export default function ParcoursPage() {
   const expanded: SubtestId | null =
     openSubject === undefined ? (priority?.subtest ?? null) : openSubject;
 
+  const openSkillInFeed = (skillId: string) => {
+    router.push(`/?skill=${encodeURIComponent(skillId)}`);
+  };
+
   const runSkill = (skillId: string, action: SkillAction) => {
     if (action === "review-error") {
       router.push(`/erreurs?competence=${encodeURIComponent(skillId)}`);
       return;
     }
-    const m = metrics[skillId];
-    startSkillTraining(
-      skillId,
-      state.preferredMinutes,
-      action === "practice" && m.isSlow ? "speed" : "targeted",
-      action === "learn",
-    );
-    router.push("/session");
+    openSkillInFeed(skillId);
   };
 
   return (
@@ -108,17 +102,15 @@ export default function ParcoursPage() {
             {lessonTitle(priority.skillId)}
           </p>
           <p className="mt-2 max-w-[56ch] text-[1.02rem] leading-relaxed text-[var(--ink-2)]">
-            {hasHistory ? priority.reason : observationFor(priority, state)}
+            {observationFor(priority, state)}
           </p>
           <button
             type="button"
-            onClick={() => {
-              startRecommendation(priority);
-              router.push("/session");
-            }}
+            onClick={() => openSkillInFeed(priority.skillId)}
             className="btn-primary mt-5"
           >
-            Commencer · <span className="tabular">{priority.durationMinutes}</span> min
+            Travailler dans le fil
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </button>
 
           {recs.length > 1 ? (
@@ -130,19 +122,16 @@ export default function ParcoursPage() {
                     <div className="min-w-0">
                       <p className="font-medium">{lessonTitle(rec.skillId)}</p>
                       <p className="text-sm text-[var(--ink-2)]">
-                        {SUBJECT_NAMES[rec.subtest]} · <span className="tabular">{rec.durationMinutes}</span> min
+                        {SUBJECT_NAMES[rec.subtest]}
                       </p>
                     </div>
                     <button
                       type="button"
-                      onClick={() => {
-                        startRecommendation(rec);
-                        router.push("/session");
-                      }}
+                      onClick={() => openSkillInFeed(rec.skillId)}
                       className="link-action min-h-[44px] shrink-0"
-                      aria-label={`Commencer : ${lessonTitle(rec.skillId)}`}
+                      aria-label={`Travailler dans le fil : ${lessonTitle(rec.skillId)}`}
                     >
-                      Commencer
+                      Ouvrir
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </button>
                   </li>
@@ -218,9 +207,7 @@ export default function ParcoursPage() {
                       const label =
                         action === "review-error"
                           ? "Revoir mon erreur"
-                          : action === "learn"
-                            ? "Apprendre la méthode"
-                            : "S’entraîner";
+                          : "Travailler";
                       return (
                         <li
                           key={skill.id}
@@ -239,18 +226,14 @@ export default function ParcoursPage() {
                             </p>
                             <p className="text-sm text-[var(--ink-2)]">
                               {skillStatusText(m, openError, skill.targetSeconds)}
-                              {action !== "learn" ? (
-                                <>
-                                  {" · "}
-                                  <button
-                                    type="button"
-                                    onClick={() => setMethodSkillId(skill.id)}
-                                    className="link-quiet underline-offset-4 hover:underline"
-                                  >
-                                    la méthode
-                                  </button>
-                                </>
-                              ) : null}
+                              {" · "}
+                              <button
+                                type="button"
+                                onClick={() => setMethodSkillId(skill.id)}
+                                className="link-quiet underline-offset-4 hover:underline"
+                              >
+                                la méthode
+                              </button>
                             </p>
                           </div>
                           <button
@@ -276,32 +259,12 @@ export default function ParcoursPage() {
       {/* Réglages */}
       <section aria-labelledby="reglages" className="mt-14">
         <h2 id="reglages" className="font-display text-[1.5rem] font-semibold">
-          Réglages
+          Ordre de départ
         </h2>
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <p id="duree-label" className="text-[1.02rem]">Durée d’une séance</p>
-          <div role="group" aria-labelledby="duree-label" className="flex gap-1">
-            {([5, 10, 20] as DurationBudget[]).map((d) => (
-              <button
-                key={d}
-                type="button"
-                aria-pressed={state.preferredMinutes === d}
-                onClick={() => setPreferredMinutes(d)}
-                className={`tabular min-h-[44px] rounded-lg px-3 text-[0.98rem] font-medium ${
-                  state.preferredMinutes === d
-                    ? "bg-[var(--ink)] text-white"
-                    : "text-[var(--ink-2)] hover:bg-[var(--paper-deep)] hover:text-[var(--ink)]"
-                }`}
-              >
-                {d} min
-              </button>
-            ))}
-          </div>
-        </div>
 
-        <details className="group mt-6 border-t border-[var(--rule)] pt-4">
+        <details className="group mt-3 border-t border-[var(--rule)] pt-4">
           <summary className="flex min-h-[44px] cursor-pointer list-none items-center justify-between text-[1.02rem]">
-            Ordre de départ, avant tes premiers résultats
+            Personnaliser l’ordre avant tes premiers résultats
             <ChevronDown className="h-4 w-4 text-[var(--ink-3)] transition-transform group-open:rotate-180" aria-hidden="true" />
           </summary>
           <ol className="mt-3 space-y-1">
@@ -340,26 +303,17 @@ export default function ParcoursPage() {
         </details>
       </section>
 
-      {!state.activeTraining ? (
-        <div className="mt-14">
-          <button
-            type="button"
-            onClick={() => {
-              startDiagnostic();
-              router.push("/session");
-            }}
-            className="link-action text-[1rem]"
-          >
-            Faire le diagnostic complet · 12 questions
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </button>
-        </div>
-      ) : null}
+      <div className="mt-12">
+        <Link href="/diagnostic" className="link-action text-[1rem]">
+          Faire le diagnostic complet · 12 questions
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      </div>
 
       <MethodDrawer
         skillId={methodSkillId}
         onClose={() => setMethodSkillId(null)}
-        onStartPractice={(id) => runSkill(id, "practice")}
+        onStartPractice={(id) => openSkillInFeed(id)}
       />
     </div>
   );

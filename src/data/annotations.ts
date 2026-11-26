@@ -10,6 +10,8 @@
  */
 export interface WorkedAnnotation {
   line: string;
+  /** Opérations affichées au-dessus de chaque flèche → (ex. ["+25 %", "−20 %"]) */
+  arrowLabels?: string[];
   baseLabel?: string;
   trapNotes?: Partial<Record<0 | 1 | 2 | 3 | 4, string>>;
 }
@@ -37,32 +39,36 @@ export const WORKED_ANNOTATIONS: Record<string, WorkedAnnotation> = {
     },
   },
   "TR-CALC-04": {
-    line: "80 → [100] → 80 €",
+    line: "80 € → [100 €] → 80 €",
+    arrowLabels: ["+25 %", "−20 %"],
     baseLabel: "base du second calcul",
     trapNotes: {
-      2: "Les 20 % s’appliquent aux 100 €.",
-      4: "Il restait à retirer 20 % des 100 €.",
+      2: "Les 20 % s’appliquent aux 100 €, pas aux 80 € de départ.",
+      4: "100 € est le prix intermédiaire : il restait à retirer 20 %.",
     },
   },
   "TR-CALC-05": {
-    line: "150 → [180] → 162 €",
+    line: "150 € → [180 €] → 162 €",
+    arrowLabels: ["+20 %", "−10 %"],
     baseLabel: "base du second calcul",
     trapNotes: {
-      3: "Les 10 % s’appliquent aux 180 €.",
+      3: "Les 10 % s’appliquent aux 180 €, pas aux 150 € de départ.",
     },
   },
   "TR-CALC-06": {
-    line: "200 → [180] → 216 €",
+    line: "200 € → [180 €] → 216 €",
+    arrowLabels: ["−10 %", "+20 %"],
     baseLabel: "base du second calcul",
     trapNotes: {
-      3: "Les 20 % s’appliquent aux 180 €.",
+      3: "Les 20 % s’appliquent aux 180 €, pas aux 200 € de départ.",
     },
   },
   "TR-CALC-07": {
-    line: "600 → [660] → 726 €",
+    line: "600 € → [660 €] → 726 €",
+    arrowLabels: ["+10 %", "+10 %"],
     baseLabel: "base de la seconde hausse",
     trapNotes: {
-      1: "La seconde hausse s’applique aux 660 €.",
+      1: "La seconde hausse s’applique aux 660 €, pas aux 600 € initiaux.",
     },
   },
   "TR-CALC-08": {

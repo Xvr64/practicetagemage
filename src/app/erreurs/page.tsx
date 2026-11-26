@@ -28,7 +28,7 @@ function reworkLabel(entry: ErrorEntry): string {
 
 export default function ErreursPage() {
   const router = useRouter();
-  const { state, hydrated, markErrorReviewed, startSkillTraining } = useDeclic();
+  const { state, hydrated, markErrorReviewed } = useDeclic();
   const [openId, setOpenId] = useState<string | null>(null);
   const [focusSkill, setFocusSkill] = useState<string | null>(null);
 
@@ -74,8 +74,7 @@ export default function ErreursPage() {
   };
 
   const practice = (skillId: string) => {
-    startSkillTraining(skillId, state.preferredMinutes, "targeted", false);
-    router.push("/session");
+    router.push(`/?skill=${encodeURIComponent(skillId)}`);
   };
 
   const renderEntry = (entry: ErrorEntry) => {

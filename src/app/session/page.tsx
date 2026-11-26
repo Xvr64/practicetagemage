@@ -115,7 +115,7 @@ function MethodLesson({
 
 function SessionSummary({ session }: { session: ActiveTrainingSession }) {
   const router = useRouter();
-  const { state, finishTrainingSession, startRecommendation } = useDeclic();
+  const { state, finishTrainingSession } = useDeclic();
   const startingRef = useRef(false);
 
   const items = session.questionIds
@@ -272,11 +272,13 @@ function SessionSummary({ session }: { session: ActiveTrainingSession }) {
               onClick={() => {
                 if (startingRef.current) return;
                 startingRef.current = true;
-                startRecommendation(next);
+                finishTrainingSession();
+                router.push(`/?skill=${encodeURIComponent(next.skillId)}`);
               }}
               className="btn-primary"
             >
-              Continuer · <span className="tabular">{next.durationMinutes}</span> min
+              Travailler dans le fil
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </button>
             <button
               type="button"
@@ -286,7 +288,7 @@ function SessionSummary({ session }: { session: ActiveTrainingSession }) {
               }}
               className="link-quiet min-h-[44px]"
             >
-              Terminer pour aujourd’hui
+              Revenir au fil libre
             </button>
           </div>
         </section>
@@ -347,7 +349,7 @@ export default function SessionPage() {
       <div className="mx-auto max-w-[42rem] px-5 pt-16 sm:px-8 sm:pt-24">
         <h1 className="font-display text-[2rem] font-bold">Aucune séance en cours.</h1>
         <Link href="/" className="link-action mt-6 text-[1.05rem]">
-          Revenir à Aujourd’hui
+          Revenir au fil libre
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
@@ -400,7 +402,6 @@ export default function SessionPage() {
               {SUBJECT_NAMES[question.subtest]} · {lessonTitle(question.skillId)}
             </span>
           }
-          showClock
           passageAlreadyRead={passageAlreadyRead}
           onSubmit={handleSubmit}
           onContinue={handleContinue}

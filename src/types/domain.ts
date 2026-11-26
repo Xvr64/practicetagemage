@@ -191,12 +191,33 @@ export interface StarterStage {
 }
 
 export type SessionKind =
+  | "free"
   | "diagnostic"
   | "quick5"
   | "targeted"
   | "speed"
   | "review"
   | "exploration";
+
+export type FeedFilter =
+  | { kind: "for_me" }
+  | { kind: "subtest"; subtest: SubtestId }
+  | { kind: "skill"; skillId: string };
+
+export interface RetryScheduleItem {
+  skillId: string;
+  excludeQuestionIds: string[];
+  dueAtStep: number;
+}
+
+export interface FreeFeedState {
+  filter: FeedFilter;
+  stepCount: number;
+  recentQuestionIds: string[];
+  recentSkillIds: string[];
+  retryQueue: RetryScheduleItem[];
+  reviewMode: boolean;
+}
 
 export type DurationBudget = 5 | 10 | 20;
 
@@ -313,6 +334,8 @@ export interface UserState {
   activeExam: ActiveExamSession | null;
   /** Completed mock exams / timed subtests */
   completedExams: CompletedExamSummary[];
+  /** Persistent state for the main free-mode exercise feed */
+  freeFeed?: FreeFeedState;
   /** Timestamp of last update */
   updatedAt: string;
 }

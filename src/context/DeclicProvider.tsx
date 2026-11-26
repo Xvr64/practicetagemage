@@ -6,6 +6,7 @@ import React, {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
 import {
@@ -16,6 +17,12 @@ import {
   setExamAnswer,
   syncExamClock,
 } from "@/lib/exam";
+import {
+  advanceFreeFeedState,
+  applyFreeAnswer,
+  getFreeFeedState,
+  type FreeAnswerParams,
+} from "@/lib/feed";
 import {
   applyTrainingAnswer,
   startHomeSessionWithAnswer,
@@ -39,7 +46,9 @@ import type {
   ActiveExamSession,
   ActiveTrainingSession,
   DurationBudget,
+  FeedFilter,
   PriorityRecommendation,
+  Question,
   SessionKind,
   SubtestId,
   UserState,
@@ -51,6 +60,11 @@ interface DeclicContextValue {
   setPreferredMinutes: (minutes: DurationBudget) => void;
   moveStarterStage: (stage: 1 | 2 | 3 | 4 | 5, direction: "up" | "down") => void;
   resetStarterOrder: () => void;
+  // Free-mode feed actions
+  submitFreeAnswer: (params: FreeAnswerParams) => TrainingAnswerResult;
+  advanceFreeFeed: (shownQuestion: Question, triggeredRetrySkillId?: string | null) => void;
+  setFeedFilter: (filter: FeedFilter) => void;
+  setFeedReviewMode: (enabled: boolean) => void;
   // Training session actions
   startDiagnostic: () => ActiveTrainingSession;
   startQuick5: () => ActiveTrainingSession;
@@ -86,6 +100,7 @@ const DeclicContext = createContext<DeclicContextValue | null>(null);
 
 export function DeclicProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<UserState>(() => createInitialUserState());
+  const stateRef = useRef<UserState>(state);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
@@ -93,16 +108,17 @@ export function DeclicProvider({ children }: { children: React.ReactNode }) {
     const synced: UserState = loaded.activeExam
       ? { ...loaded, activeExam: syncExamClock(loaded.activeExam, Date.now()) }
       : loaded;
+    stateRef.current = synced;
     setState(synced);
     setHydrated(true);
   }, []);
 
   const updateState = useCallback((updater: (prev: UserState) => UserState) => {
-    setState((prev) => {
-      const next = updater(prev);
-      saveUserState(next);
-      return next;
-    });
+    const next = updater(stateRef.current);
+    stateRef.current = next;
+    saveUserState(next);
+    setState(next);
+    return next;
   }, []);
 
   const setPreferredMinutes = useCallback(
@@ -130,6 +146,65 @@ export function DeclicProvider({ children }: { children: React.ReactNode }) {
   const resetStarterOrder = useCallback(() => {
     updateState((prev) => ({ ...prev, starterOrder: [1, 2, 3, 4, 5] }));
   }, [updateState]);
+
+  const submitFreeAnswer = useCallback(
+    (params: FreeAnswerParams): TrainingAnswerResult => {
+      let result: TrainingAnswerResult = {
+        correct: false,
+        isBreakthrough: false,
+        alreadyRecorded: false,
+      };
+      updateState((prev) => {
+        const out = applyFreeAnswer(prev, params);
+        result = out.result;
+        return out.next;
+      });
+      return result;
+    },
+    [updateState],
+  );
+
+  const advanceFreeFeed = useCallback(
+    (shownQuestion: Question, triggeredRetrySkillId: string | null = null) => {
+      updateState((prev) =>
+        advanceFreeFeedState(prev, shownQuestion, triggeredRetrySkillId),
+      );
+    },
+    [updateState],
+  );
+
+  const setFeedFilter = useCallback(
+    (filter: FeedFilter) => {
+      updateState((prev) => {
+        const prevFeed = getFreeFeedState(prev);
+        return {
+          ...prev,
+          freeFeed: {
+            ...prevFeed,
+            filter,
+            reviewMode: false,
+          },
+        };
+      });
+    },
+    [updateState],
+  );
+
+  const setFeedReviewMode = useCallback(
+    (enabled: boolean) => {
+      updateState((prev) => {
+        const prevFeed = getFreeFeedState(prev);
+        return {
+          ...prev,
+          freeFeed: {
+            ...prevFeed,
+            reviewMode: enabled,
+          },
+        };
+      });
+    },
+    [updateState],
+  );
 
   const startDiagnostic = useCallback(() => {
     const session = createDiagnosticSession();
@@ -346,6 +421,7 @@ export function DeclicProvider({ children }: { children: React.ReactNode }) {
     (raw: string): { ok: true } | { ok: false; error: string } => {
       const parsed = parseBackupJson(raw);
       if (!parsed.ok) return parsed;
+      stateRef.current = parsed.state;
       saveUserState(parsed.state);
       setState(parsed.state);
       return { ok: true };
@@ -355,6 +431,7 @@ export function DeclicProvider({ children }: { children: React.ReactNode }) {
 
   const resetAllProgress = useCallback(() => {
     const fresh = clearUserState();
+    stateRef.current = fresh;
     setState(fresh);
   }, []);
 
@@ -365,6 +442,10 @@ export function DeclicProvider({ children }: { children: React.ReactNode }) {
       setPreferredMinutes,
       moveStarterStage,
       resetStarterOrder,
+      submitFreeAnswer,
+      advanceFreeFeed,
+      setFeedFilter,
+      setFeedReviewMode,
       startDiagnostic,
       startQuick5,
       startRecommendation,
@@ -391,6 +472,10 @@ export function DeclicProvider({ children }: { children: React.ReactNode }) {
       setPreferredMinutes,
       moveStarterStage,
       resetStarterOrder,
+      submitFreeAnswer,
+      advanceFreeFeed,
+      setFeedFilter,
+      setFeedReviewMode,
       startDiagnostic,
       startQuick5,
       startRecommendation,

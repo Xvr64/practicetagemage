@@ -9,8 +9,12 @@ export interface AnnotationSegment {
 }
 
 export interface CorrectionContent {
-  /** Calcul annoté (segments), base soulignée */
-  worked: { segments: AnnotationSegment[]; baseLabel?: string } | null;
+  /** Calcul annoté (segments), opérations sur les flèches et base soulignée */
+  worked: {
+    segments: AnnotationSegment[];
+    arrowLabels?: string[];
+    baseLabel?: string;
+  } | null;
   /** Une phrase qui explique l’erreur précise, ou la méthode si la réponse est juste */
   lead: string;
   /** Explication complète, proposée à la demande */
@@ -46,22 +50,40 @@ function normalize(s: string): string {
 }
 
 /**
- * Extrait les citations « … » de l’indice textuel, et ne garde que celles
- * qui figurent mot pour mot dans le passage (aucun soulignement approximatif).
+ * Extrait les citations « … » (y compris avec guillemets imbriqués) de l’indice textuel,
+ * et ne garde que celles qui figurent mot pour mot dans le passage.
  */
 export function extractPassageQuotes(question: Question): string[] {
   if (!question.passageEvidence || !question.passageId) return [];
   const passage = PASSAGE_MAP[question.passageId];
   if (!passage) return [];
   const fullText = normalize(passage.paragraphs.join(" "));
+  const src = question.passageEvidence;
   const quotes: string[] = [];
-  const re = /«\s*([^»]+?)\s*»/g;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(question.passageEvidence)) !== null) {
-    const raw = normalize(m[1]).replace(/^(…|\.\.\.)\s*/, "").replace(/\s*(…|\.\.\.)$/, "");
-    const cleaned = raw.replace(/[.,;:]$/, "");
-    if (cleaned.length >= 4 && fullText.includes(cleaned)) {
-      quotes.push(cleaned);
+
+  let i = 0;
+  while (i < src.length) {
+    if (src[i] === "«") {
+      let depth = 1;
+      const start = i + 1;
+      i += 1;
+      while (i < src.length && depth > 0) {
+        if (src[i] === "«") depth += 1;
+        else if (src[i] === "»") depth -= 1;
+        i += 1;
+      }
+      if (depth === 0) {
+        const inner = src.slice(start, i - 1);
+        const raw = normalize(inner)
+          .replace(/^(…|\.\.\.)\s*/, "")
+          .replace(/\s*(…|\.\.\.)$/, "");
+        const cleaned = raw.replace(/[.,;:]$/, "");
+        if (cleaned.length >= 4 && fullText.includes(cleaned)) {
+          quotes.push(cleaned);
+        }
+      }
+    } else {
+      i += 1;
     }
   }
   return quotes;
@@ -124,7 +146,11 @@ export function buildCorrection(
 
   return {
     worked: worked
-      ? { segments: parseAnnotationLine(worked.line), baseLabel: worked.baseLabel }
+      ? {
+          segments: parseAnnotationLine(worked.line),
+          arrowLabels: worked.arrowLabels,
+          baseLabel: worked.baseLabel,
+        }
       : null,
     lead,
     detail,

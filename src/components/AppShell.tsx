@@ -9,8 +9,9 @@ import { useDeclic } from "@/context/DeclicProvider";
 import { OFFICIAL_FORMAT_VERIFIED_DATE } from "@/data/official-format";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Aujourd’hui" },
+  { href: "/", label: "Libre" },
   { href: "/parcours", label: "Parcours" },
+  { href: "/diagnostic", label: "Diagnostic" },
   { href: "/examen", label: "Examen" },
   { href: "/erreurs", label: "Erreurs" },
 ] as const;
@@ -101,9 +102,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const focusMode =
     pathname.startsWith("/session") ||
     (pathname.startsWith("/examen") && hydrated && Boolean(state.activeExam));
+  const isFeedPage = pathname === "/";
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div
+      className={
+        isFeedPage
+          ? "flex h-[100dvh] flex-col overflow-hidden"
+          : "flex min-h-screen flex-col"
+      }
+    >
       <a
         href="#contenu"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-[var(--ink)] focus:px-3 focus:py-2 focus:text-white"
@@ -112,7 +120,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </a>
 
       {!focusMode ? (
-        <header className="border-b border-[var(--rule)]">
+        <header className="shrink-0 border-b border-[var(--rule)]">
           <div className="mx-auto flex h-12 max-w-[72rem] items-center justify-between gap-4 px-4 sm:h-16 sm:px-8">
             <Link
               href="/"
@@ -151,17 +159,28 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </header>
       ) : null}
 
-      <main id="contenu" className={`flex-1 ${!focusMode ? "pb-20 md:pb-16" : ""}`}>
+      <main
+        id="contenu"
+        className={
+          isFeedPage
+            ? "relative flex-1 min-h-0 overflow-hidden"
+            : `flex-1 ${!focusMode ? "pb-20 md:pb-16" : ""}`
+        }
+      >
         {children}
       </main>
 
       {!focusMode ? (
         <nav
           aria-label="Navigation"
-          className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--rule)] bg-[var(--paper)]/95 backdrop-blur md:hidden"
+          className={
+            isFeedPage
+              ? "shrink-0 z-40 border-t border-[var(--rule)] bg-[var(--paper)]/95 backdrop-blur md:hidden"
+              : "fixed inset-x-0 bottom-0 z-40 border-t border-[var(--rule)] bg-[var(--paper)]/95 backdrop-blur md:hidden"
+          }
           style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
         >
-          <div className="grid h-12 grid-cols-4">
+          <div className="grid h-12 grid-cols-5">
             {NAV_ITEMS.map(({ href, label }) => {
               const active = isActive(pathname, href);
               return (
@@ -169,13 +188,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   key={href}
                   href={href}
                   aria-current={active ? "page" : undefined}
-                  className={`relative flex items-center justify-center text-[0.9rem] font-medium ${
+                  className={`relative flex items-center justify-center px-1 text-[0.82rem] font-medium ${
                     active
-                      ? "text-[var(--ink)] before:absolute before:inset-x-5 before:top-0 before:h-[2px] before:bg-[var(--ultra)]"
+                      ? "text-[var(--ink)] before:absolute before:inset-x-3 before:top-0 before:h-[2px] before:bg-[var(--ultra)]"
                       : "text-[var(--ink-2)]"
                   }`}
                 >
-                  {label}
+                  <span className="truncate">{label}</span>
                 </Link>
               );
             })}

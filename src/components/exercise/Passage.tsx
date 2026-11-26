@@ -51,10 +51,12 @@ export function PassagePanel({
   passage,
   quotes = [],
   alreadyRead = false,
+  hasBottomNav = false,
 }: {
   passage: ReadingPassage;
   quotes?: string[];
   alreadyRead?: boolean;
+  hasBottomNav?: boolean;
 }) {
   const [sheetOpen, setSheetOpen] = useState(false);
   const [inlineVisible, setInlineVisible] = useState(true);
@@ -97,7 +99,8 @@ export function PassagePanel({
       {/* Grand écran */}
       <aside
         aria-label={`Texte : ${passage.title}`}
-        className="hidden lg:block lg:sticky lg:top-6 lg:max-h-[calc(100vh-3rem)] lg:overflow-y-auto lg:pr-6"
+        data-scroll-pane="passage"
+        className="hidden lg:block lg:sticky lg:top-6 lg:max-h-[calc(100dvh-9rem)] lg:overflow-y-auto lg:pr-6"
       >
         <h2 className="font-display text-xl font-semibold leading-snug">
           {passage.title}
@@ -137,7 +140,9 @@ export function PassagePanel({
         <button
           type="button"
           onClick={() => setSheetOpen(true)}
-          className="fixed bottom-4 right-4 z-30 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[var(--ink)] px-4 text-sm font-semibold text-white shadow-lg lg:hidden"
+          className={`fixed right-4 z-30 inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[var(--ink)] px-4 text-sm font-semibold text-white shadow-lg lg:hidden ${
+            hasBottomNav ? "bottom-16" : "bottom-4"
+          }`}
         >
           <BookOpen className="h-4 w-4" aria-hidden="true" />
           Relire le texte

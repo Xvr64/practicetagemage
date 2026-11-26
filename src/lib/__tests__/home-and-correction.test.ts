@@ -80,16 +80,20 @@ describe("Accueil — première séance", () => {
 });
 
 describe("Correction annotée", () => {
-  it("80 → 100 → 80 € : la base du second calcul est soulignée", () => {
-    const segments = parseAnnotationLine(WORKED_ANNOTATIONS["TR-CALC-04"].line);
-    expect(segments.map((s) => s.text).join("")).toBe("80 → 100 → 80 €");
-    expect(segments.filter((s) => s.base).map((s) => s.text)).toEqual(["100"]);
+  it("80 € → 100 € → 80 € : opérations au-dessus des flèches et base soulignée", () => {
+    const ann = WORKED_ANNOTATIONS["TR-CALC-04"];
+    const segments = parseAnnotationLine(ann.line);
+    expect(segments.map((s) => s.text).join("")).toBe("80 € → 100 € → 80 €");
+    expect(segments.filter((s) => s.base).map((s) => s.text)).toEqual(["100 €"]);
+    expect(ann.arrowLabels).toEqual(["+25 %", "−20 %"]);
   });
 
   it("84 € : une seule phrase sur la base des 20 %", () => {
     const q = QUESTION_MAP["TR-CALC-04"];
     expect(q.choices[2]).toMatch(/84/);
-    expect(buildCorrection(q, 2).lead).toBe("Les 20 % s’appliquent aux 100 €.");
+    expect(buildCorrection(q, 2).lead).toBe(
+      "Les 20 % s’appliquent aux 100 €, pas aux 80 € de départ.",
+    );
   });
 
   it("chaque annotation calculée est cohérente avec la bonne réponse", () => {
