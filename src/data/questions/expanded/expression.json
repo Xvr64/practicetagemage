@@ -2305,5 +2305,613 @@
         "explanation": "Si l’enquête immédiate suffisait déjà à mesurer la solidité sur plusieurs années, le second questionnaire introduit par « donc » n’aurait plus de raison d’être."
       }
     ]
+  },
+  {
+    "id": "TR-EXPR-101",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 1,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« Les experts … ont remis … différents rapports d’analyse dès lundi matin. »",
+    "choices": [
+      "leur / leurs",
+      "leurs / leurs",
+      "leur / leur",
+      "leurs / leur",
+      "les / leurs"
+    ],
+    "correctIndex": 0,
+    "hint": "Distingue la nature grammaticale de chaque « leur » : le premier est placé devant un verbe, le second devant un nom au pluriel.",
+    "explanation": "Devant un verbe (« ont remis »), « leur » est un pronom personnel complément d’objet indirect (= à eux) : il ne prend jamais de s. Devant le nom pluriel « différents rapports », « leurs » est un déterminant possessif qui s’accorde au pluriel : A est donc la seule réponse exacte. Le piège B accorde à tort le pronom placé devant le verbe, tandis que E remplace un COI (« remettre à quelqu’un ») par un COD (« les »).",
+    "shortMethod": "« Leur » devant un verbe = pronom invariable (sans s) ; « leur(s) » devant un nom = déterminant qui s’accorde avec ce nom.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Pronom « leur » accordé au pluriel",
+        "explanation": "Placé devant le verbe « ont remis », « leur » est un pronom COI qui ne prend jamais de s, même s’il désigne plusieurs personnes."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "expression-accord-fautif",
+        "label": "Déterminant « leur » laissé au singulier devant un pluriel",
+        "explanation": "Le nom « rapports » est au pluriel : le déterminant possessif doit donc s’écrire « leurs »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-102",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 1,
+    "prompt": "Quel mot complète correctement cette phrase ?\n« Le règlement n’autorise aucun service à déroger … consignes de sécurité incendie. »",
+    "choices": [
+      "les",
+      "aux",
+      "des",
+      "contre les",
+      "sur les"
+    ],
+    "correctIndex": 1,
+    "hint": "Demande-toi quelle préposition le verbe « déroger » exige devant son complément.",
+    "explanation": "« Déroger » est transitif indirect et se construit toujours avec la préposition « à » : on déroge à une règle, d’où « aux consignes » (à + les, choix B). Le piège A (« les ») calque la construction directe de « contourner » ou « enfreindre », tandis que « des », « contre les » et « sur les » ne conviennent pas à ce verbe.",
+    "shortMethod": "On enfreint une règle (construction directe), mais on déroge à une règle (préposition « à »).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Construction directe fautive de « déroger »",
+        "explanation": "Tu as construit « déroger » comme « enfreindre », sans préposition ; or « déroger » impose toujours « à »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-103",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 1,
+    "prompt": "Quel adjectif complète exactement cette phrase ?\n« Le moment paraît particulièrement … pour lancer cette enquête : tous les services viennent d’achever leur bilan annuel. »",
+    "choices": [
+      "importun",
+      "opportuniste",
+      "opportun",
+      "inopportun",
+      "opiniâtre"
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche l’adjectif qui qualifie un moment favorable et bien choisi, sans connotation péjorative.",
+    "explanation": "« Opportun » qualifie ce qui arrive au bon moment et convient aux circonstances : C est le seul choix exact. Le piège B (« opportuniste ») qualifie une personne ou une attitude qui profite des circonstances par intérêt, pas un moment favorable. « Importun » (qui dérange), « inopportun » (mal choisi) et « opiniâtre » (tenace) sont contraires au contexte ou hors sujet.",
+    "shortMethod": "Opportun = qui vient à propos ; importun = qui dérange ; opportuniste = qui profite des circonstances par intérêt.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Confusion opportun / opportuniste",
+        "explanation": "« Opportuniste » a un sens péjoratif lié à l’intérêt personnel ; pour qualifier un moment bien choisi, le mot juste est « opportun »."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme importun / opportun",
+        "explanation": "« Importun » signifie au contraire « qui dérange, qui vient mal à propos »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-104",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "difficulty": 1,
+    "prompt": "Quelle phrase reformule le plus fidèlement l’énoncé suivant ?\n« Moyennant une inscription préalable en ligne, la consultation des archives départementales demeure gratuite. »",
+    "choices": [
+      "L’inscription en ligne aux archives départementales est désormais payante.",
+      "La consultation des archives départementales est gratuite sans aucune démarche préalable.",
+      "Seule une consultation sur place dispense de s’inscrire en ligne aux archives.",
+      "La consultation des archives départementales reste gratuite à condition de s’être inscrit en ligne au préalable.",
+      "Même après une inscription en ligne, l’accès aux archives départementales coûte une somme modique."
+    ],
+    "correctIndex": 3,
+    "hint": "Identifie la relation logique exprimée par la préposition « moyennant ».",
+    "explanation": "« Moyennant X » signifie « en échange de X » ou « à condition de X » : ici, la gratuité est maintenue (« demeure gratuite ») sous réserve d’une inscription en ligne préalable (D). Le piège A confond « moyennant » (souvent associé à une somme d’argent) avec un paiement, et B supprime la condition exigée.",
+    "shortMethod": "« Moyennant X » signifie « en contrepartie de X » ou « à condition de X », pas forcément contre de l’argent.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "« Moyennant » interprété comme un paiement",
+        "explanation": "« Moyennant » introduit ici une contrepartie non financière (s’inscrire en ligne), alors que la consultation reste explicitement gratuite."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-105",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "difficulty": 1,
+    "prompt": "Quel connecteur complète le plus logiquement cet extrait ?\n« L’incendie de l’entrepôt a détruit la totalité du stock de pièces détachées. …, les délais de réparation seront allongés de trois semaines. »",
+    "choices": [
+      "Néanmoins",
+      "En revanche",
+      "Pourtant",
+      "Malgré cela",
+      "Par conséquent"
+    ],
+    "correctIndex": 4,
+    "hint": "Repère le lien entre la destruction du stock et l’allongement des délais : opposition ou conséquence ?",
+    "explanation": "La destruction du stock (cause) entraîne directement l’allongement des délais de réparation (conséquence) : seul « Par conséquent » (E) marque ce lien causal. Les quatre autres choix introduisent tous une opposition ou une concession, ce qui rendrait l’enchaînement illogique.",
+    "shortMethod": "Cause directe suivie de son effet logique → connecteur de conséquence (« Par conséquent », « C’est pourquoi »).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-rupture-coherence",
+        "label": "Connecteur de concession au lieu de conséquence",
+        "explanation": "« Néanmoins » annoncerait un maintien des délais malgré l’incendie, alors que la seconde phrase expose au contraire l’effet direct du sinistre."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-106",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« La négociation a été moins longue que les syndicats ne l’avaient …, mais les concessions qu’ils ont … ont surpris l’assemblée. »",
+    "choices": [
+      "crainte / obtenues",
+      "craint / obtenues",
+      "craint / obtenu",
+      "crainte / obtenu",
+      "craints / obtenues"
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche précisément ce que remplace « l’ » dans la première proposition, puis ce que remplace « qu’ » dans la seconde.",
+    "explanation": "Dans la première proposition, « l’ » est un pronom neutre qui signifie « cela » (que la négociation serait longue) : le participe passé reste invariable, donc « craint ». Dans la seconde, « qu’ » reprend le nom féminin pluriel « les concessions », COD placé avant « avoir » : le participe s’accorde, donc « obtenues » (B). Le piège A prend « l’ » pour un substitut féminin de « la négociation ».",
+    "shortMethod": "Pronom « l’ » neutre (= cela) → participe invariable ; « que » reprenant un nom COD antéposé → accord en genre et en nombre.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Accord avec un pronom « l’ » neutre",
+        "explanation": "Les syndicats ne craignaient pas « la négociation » elle-même, mais « qu’elle soit longue » : « l’ » vaut « cela » et laisse « craint » invariable."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "expression-accord-fautif",
+        "label": "Oubli de l’accord avec le COD antéposé",
+        "explanation": "« Qu’ » remplace « les concessions » (féminin pluriel) devant « ont obtenu » : il faut « obtenues »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-107",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 2,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« … décide le comité de pilotage demain, le calendrier restera serré, … l’équipe ait déjà pris de l’avance sur les essais. »",
+    "choices": [
+      "Quoique / quoi que",
+      "Quoi que / quoi que",
+      "Quoique / quoique",
+      "Quoi que / quoique",
+      "Quelque / quoique"
+    ],
+    "correctIndex": 3,
+    "hint": "Teste les deux remplacements possibles : « quelle que soit la chose que » (en deux mots) et « bien que » (en un seul mot).",
+    "explanation": "En tête de phrase, on peut remplacer par « Quelle que soit la chose que décide le comité » : il faut « Quoi que » en deux mots, pronom COD de « décide ». Dans la seconde partie, on peut remplacer par « bien que l’équipe ait déjà pris de l’avance » : il faut la conjonction « quoique » en un seul mot (D). Le piège A inverse les deux orthographes.",
+    "shortMethod": "« Quoi que » (2 mots) = quelle que soit la chose que ; « quoique » (1 mot) = bien que.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Inversion entre « quoi que » et « quoique »",
+        "explanation": "Devant « décide », « quoi » sert de complément d’objet (décider quoi ?) et s’écrit donc en deux mots ; devant « l’équipe ait pris », on exprime « bien que » en un mot."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-108",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 2,
+    "prompt": "Quelle phrase emploie chaque mot dans son sens exact ?",
+    "choices": [
+      "Le rapport souligne son inclinaison marquée pour la littérature médiévale.",
+      "Le technicien a induit la charpente d’un vernis protecteur.",
+      "L’avènement du chemin de fer a profondément transformé les échanges commerciaux.",
+      "Ce jeune violoniste est salué comme un prodigue de son instrument.",
+      "Le médecin lui a proscrit un traitement de dix jours pour soigner cette angine."
+    ],
+    "correctIndex": 2,
+    "hint": "Traque les confusions paronymiques : inclinaison/inclination, enduire/induire, prodige/prodigue, prescrire/proscrire.",
+    "explanation": "« Avènement » désigne l’apparition d’un fait majeur qui marque une époque : C est parfaitement exacte. Ailleurs : un goût ou un penchant est une « inclination » (l’inclinaison est un angle, A), on « enduit » une surface de vernis (« induire » signifie entraîner, B), un musicien exceptionnel est un « prodige » (« prodigue » signifie dépensier, D), et un médecin « prescrit » un traitement (« proscrire » signifie interdire, E).",
+    "shortMethod": "Inclination (penchant) ≠ inclinaison (angle) ; enduire ≠ induire ; prodige ≠ prodigue ; prescrire (ordonner) ≠ proscrire (interdire).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme inclinaison / inclination",
+        "explanation": "Une « inclinaison » est une pente ou un mouvement de la tête ; un penchant intellectuel ou affectif est une « inclination »."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme proscrire / prescrire",
+        "explanation": "« Proscrire » veut dire « interdire formellement », soit le contraire de « prescrire » (ordonner un remède)."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-109",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "difficulty": 2,
+    "prompt": "Quelle phrase reformule le plus fidèlement l’énoncé suivant ?\n« Quand bien même le fournisseur accorderait une remise de 10 %, ce composant resterait hors budget pour la série actuelle. »",
+    "choices": [
+      "Même si le fournisseur consentait à baisser son prix de 10 %, ce composant demeurerait trop coûteux pour la série actuelle.",
+      "Le fournisseur a déjà accordé une remise de 10 %, ce qui rend ce composant compatible avec le budget.",
+      "Une remise de 10 % suffirait tout juste à faire entrer ce composant dans le budget de la série actuelle.",
+      "Parce que le fournisseur refuse toute remise de 10 %, ce composant reste hors budget.",
+      "Ce composant ne dépasse le budget de la série actuelle que si le fournisseur accorde une remise de 10 %."
+    ],
+    "correctIndex": 0,
+    "hint": "Repère la valeur de la locution « quand bien même » suivie du conditionnel : fait avéré ou hypothèse insuffisante ?",
+    "explanation": "« Quand bien même + conditionnel » introduit une concession hypothétique (= même si) qui ne suffit pas à changer la conclusion : malgré une baisse éventuelle de 10 %, le composant resterait trop cher (A). Le piège D transforme cette hypothèse en refus constaté du fournisseur, et B affirme le contraire de l’énoncé.",
+    "shortMethod": "« Quand bien même + conditionnel » équivaut à « même si + imparfait » (hypothèse qui ne change pas le résultat).",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-faux-sens",
+        "label": "Hypothèse prise pour une cause avérée",
+        "explanation": "L’énoncé ne dit pas que le fournisseur refuse la remise ; il affirme qu’une telle remise, même obtenue, ne suffirait pas."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-110",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-nuance-modalite",
+    "difficulty": 2,
+    "prompt": "Dans une note de conjoncture, on lit : « La baisse des taux d’intérêt ne suffit pas à relancer les ventes immobilières, loin s’en faut. »\nQuelle reformulation respecte exactement cette nuance ?",
+    "choices": [
+      "La baisse des taux d’intérêt suffit presque à relancer les ventes immobilières.",
+      "La baisse des taux d’intérêt empêche définitivement toute reprise des ventes immobilières.",
+      "Il s’en est fallu de peu pour que la baisse des taux d’intérêt relance les ventes immobilières.",
+      "La baisse des taux d’intérêt a déjà relancé les ventes immobilières au-delà des prévisions.",
+      "La baisse des taux d’intérêt est très loin de suffire pour relancer les ventes immobilières."
+    ],
+    "correctIndex": 4,
+    "hint": "Distingue bien « loin s’en faut » (qui renforce fortement une négation) de « peu s’en faut » (presque).",
+    "explanation": "La locution « loin s’en faut » signifie « il manque beaucoup pour que cela soit vrai » : elle renforce l’insuffisance annoncée (E). Les pièges A et C confondent « loin s’en faut » avec « peu s’en faut » (« presque »), tandis que B durcit une insuffisance en obstacle absolu.",
+    "shortMethod": "« Loin s’en faut » = il s’en manque de beaucoup (renforce le « pas ») ; « peu s’en faut » = presque.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Confusion « loin s’en faut » / « peu s’en faut »",
+        "explanation": "« Loin s’en faut » marque un écart important, jamais une quasi-réussite (« presque »)."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Insuffisance durcie en cause d’échec",
+        "explanation": "Dire qu’un facteur est loin de suffire ne signifie pas qu’il bloque ou empêche la reprise."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-111",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "difficulty": 2,
+    "prompt": "Quelle locution complète le plus logiquement cet extrait ?\n« La nouvelle norme impose une traçabilité complète de chaque lot dès le 1er janvier. …, les ateliers doivent mettre à jour leur logiciel d’inventaire avant la fin de l’année. »",
+    "choices": [
+      "Dès lors",
+      "Pour autant",
+      "Toutefois",
+      "En revanche",
+      "Malgré tout"
+    ],
+    "correctIndex": 0,
+    "hint": "Demande-toi si la mise à jour du logiciel découle de la nouvelle norme ou s’y oppose.",
+    "explanation": "L’entrée en vigueur de la norme au 1er janvier crée une situation nouvelle dont découle directement l’obligation de mettre à jour le logiciel avant la fin de l’année : « Dès lors » (= à partir de ce fait, par conséquent, choix A) rend exactement ce lien logique et temporel. Les quatre autres choix expriment une opposition ou une restriction contradictoire.",
+    "shortMethod": "Fait nouveau établi → conséquence qui en découle directement : « Dès lors ».",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-rupture-coherence",
+        "label": "Connecteur de restriction au lieu de conséquence",
+        "explanation": "« Pour autant » sert à nuancer ou freiner une conclusion, alors que la seconde phrase tire la conséquence pratique de la première."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-112",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "difficulty": 2,
+    "prompt": "Quatre phrases décrivent le recyclage du verre ménager.\n(1) Ce broyat, appelé calcin, est ensuite fondu à haute température pour former de nouvelles bouteilles.\n(2) Après la collecte dans les bornes, les emballages en verre sont acheminés vers un centre de tri.\n(3) Une fois ces impuretés retirées, le verre propre est concassé en fins éclats.\n(4) Là, des capteurs optiques éliminent les bouchons métalliques et les débris de céramique.\nDans quel ordre logique ces phrases doivent-elles s’enchaîner ?",
+    "choices": [
+      "(2), puis (3), puis (4), puis (1)",
+      "(4), puis (2), puis (3), puis (1)",
+      "(2), puis (4), puis (3), puis (1)",
+      "(2), puis (4), puis (1), puis (3)",
+      "(3), puis (4), puis (2), puis (1)"
+    ],
+    "correctIndex": 2,
+    "hint": "Suis chaque mot de reprise (« Là », « ces impuretés », « Ce broyat ») pour rattacher chaque phrase à celle qui la précède.",
+    "explanation": "La phrase (2) ouvre le processus et introduit « un centre de tri », repris par « Là » dans (4). La phrase (4) mentionne les bouchons et débris de céramique, repris par « ces impuretés » dans (3), qui décrit le concassage en fins éclats. Enfin, (1) reprend ces éclats sous le nom de « Ce broyat » pour la refonte : l’ordre unique est (2), (4), (3), (1) (C).",
+    "shortMethod": "Enchaîne les reprises anaphoriques une à une : lieu (« Là »), groupe nominal (« ces impuretés »), puis résultat (« Ce broyat »).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-rupture-coherence",
+        "label": "Reprise placée avant son antécédent",
+        "explanation": "Si (3) précède (4), « ces impuretés » renvoie à des éléments (bouchons, céramique) qui n’ont pas encore été nommés."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-113",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-registre-ton",
+    "difficulty": 2,
+    "prompt": "Dans une note de synthèse adressée à un comité de direction, quelle formulation convient le mieux pour signaler un dérapage budgétaire sur un chantier ?",
+    "choices": [
+      "Franchement, les coûts du chantier ont complètement explosé ce trimestre.",
+      "Ce chantier est un gouffre financier scandaleux qui révèle une gestion catastrophique.",
+      "Il serait peut-être sympa de regarder pourquoi la note du chantier grimpe autant.",
+      "Au terme du troisième trimestre, les dépenses engagées sur le chantier dépassent de 14 % l’enveloppe prévisionnelle.",
+      "Telle une marée indomptable, la facture du chantier submerge nos espérances comptables."
+    ],
+    "correctIndex": 3,
+    "hint": "Écarte la familiarité, la polémique et le style lyrique pour retenir un constat chiffré, neutre et précis.",
+    "explanation": "Une note de synthèse destinée à une direction attend un registre soutenu ou courant maîtrisé, factuel et chiffré : D énonce clairement l’échéance et l’écart constaté (14 %) sans jugement de valeur. A et C sont familiers (« Franchement », « sympa »), B adopte un ton polémique (« scandaleux », « catastrophique ») et E recourt à une métaphore littéraire déplacée.",
+    "shortMethod": "Note de direction : constat factuel, vocabulaire précis et absence d’émotion ou de familiarité.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-rupture-coherence",
+        "label": "Ton polémique dans un document d’analyse",
+        "explanation": "Les adjectifs « scandaleux » et « catastrophique » relèvent du réquisitoire, pas d’une synthèse professionnelle objective."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-114",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "difficulty": 2,
+    "prompt": "Quelle phrase reformule le plus fidèlement l’énoncé suivant ?\n« À moins de moderniser son système de réfrigération d’ici octobre, le marché de gros perdra son agrément sanitaire. »",
+    "choices": [
+      "Le marché de gros a déjà perdu son agrément sanitaire malgré la modernisation de son système de réfrigération.",
+      "Si le marché de gros ne modernise pas son système de réfrigération avant octobre, il perdra son agrément sanitaire.",
+      "Même s’il modernise son système de réfrigération d’ici octobre, le marché de gros perdra son agrément sanitaire.",
+      "Le marché de gros conservera son agrément sanitaire sans avoir à modifier son système de réfrigération.",
+      "La modernisation du système de réfrigération entraînera la perte de l’agrément sanitaire dès octobre."
+    ],
+    "correctIndex": 1,
+    "hint": "Traduis la locution « à moins de » par une proposition conditionnelle négative (« si … ne … pas »).",
+    "explanation": "« À moins de X, Y » signifie « si l’on ne fait pas X, alors Y se produira » : sans modernisation avant octobre, l’agrément sera perdu (B). Le piège C inverse la condition en concession (« même s’il modernise »), et E inverse le lien de cause à effet.",
+    "shortMethod": "« À moins de faire X, Y » équivaut à « Si l’on ne fait pas X, alors Y ».",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "expression-faux-sens",
+        "label": "Condition négative confondue avec une fatalité",
+        "explanation": "« À moins de » indique justement la condition qui permet d’éviter la perte de l’agrément, pas un résultat inévitable (« même si »)."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-115",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-registre-ton",
+    "difficulty": 2,
+    "prompt": "Quelle phrase convient le mieux dans un courriel de recrutement annonçant à un candidat que sa candidature n’est pas retenue après un entretien ?",
+    "choices": [
+      "Désolé, mais le profil d’un autre candidat nous a carrément plus emballés.",
+      "Malgré un entretien intéressant, il est évident que le poste dépasse nettement le niveau actuel du candidat.",
+      "Le service recrutement décline avec un profond chagrin une offre de collaboration pourtant lumineuse.",
+      "La candidature n’est pas retenue ; merci de ne plus contacter l’entreprise à ce sujet.",
+      "Après un examen attentif de l’ensemble des entretiens, l’équipe a choisi de poursuivre le processus avec un autre profil."
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche la formule respectueuse, sobre et professionnelle, qui écarte à la fois la familiarité, la brusquerie et l’emphase.",
+    "explanation": "Un refus de candidature doit rester courtois, sobre et neutre : E reconnaît le sérieux de l’examen et annonce la décision sans blesser ni tomber dans l’excès. A est familier (« carrément », « emballés »), B est condescendant, C est ampoulé (« profond chagrin », « lumineuse ») et D est inutilement sec et cassant.",
+    "shortMethod": "Courriel de refus : sobriété, respect du destinataire et formulation neutre de la décision.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-rupture-coherence",
+        "label": "Ton abrupt et peu courtois",
+        "explanation": "Même sans mot familier, la tournure « merci de ne plus contacter l’entreprise » est sèche et contraire aux usages professionnels."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-116",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 3,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« Des mesures … la mutualisation des achats ont convaincu la direction, … une bouffée d’oxygène pour un budget contraint. »",
+    "choices": [
+      "telle que / telles",
+      "telles que / telle",
+      "telles que / telles",
+      "telle que / telle",
+      "tel que / telle"
+    ],
+    "correctIndex": 1,
+    "hint": "Applique les deux règles distinctes : « tel que » s’accorde avec le nom qui le précède, tandis que « tel » seul s’accorde avec le nom qui le suit.",
+    "explanation": "Dans la première lacune, « tel que » introduit un exemple et s’accorde avec le terme qui précède (« Des mesures », féminin pluriel) : il faut « telles que ». Dans la seconde, « tel » employé seul (= comme) s’accorde avec le nom qui le suit (« une bouffée d’oxygène », féminin singulier) : il faut « telle » (B). Le piège A inverse exactement les deux accords.",
+    "shortMethod": "« Tel que » s’accorde avec ce qui précède ; « tel » sans « que » s’accorde avec ce qui suit.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Inversion des règles de « tel que » et « tel »",
+        "explanation": "Tu as accordé « telle que » avec « la mutualisation » qui suit, alors qu’il s’accorde avec « Des mesures » qui précède."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "expression-accord-fautif",
+        "label": "« Tel » sans « que » accordé avec le terme précédent",
+        "explanation": "Sans « que », « telle » porte sur « une bouffée d’oxygène » (féminin singulier), non sur « Des mesures »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-117",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 3,
+    "prompt": "Quelle phrase emploie correctement le pronom relatif ?",
+    "choices": [
+      "La conférence à l’issue de laquelle le protocole a été signé réunissait douze partenaires.",
+      "Voici la clause à propos dont le service juridique a formulé une réserve.",
+      "C’est un contretemps auquel la direction ne s’y attendait nullement.",
+      "Le logiciel avec qui le laboratoire traite ses relevés sera remplacé en juin.",
+      "L’accord dont les deux parties en ont débattu pendant trois mois entre en vigueur lundi."
+    ],
+    "correctIndex": 0,
+    "hint": "Vérifie qu’aucun pronom relatif ne suit une préposition à tort, ne crée de redondance (« auquel… y », « dont… en ») et ne renvoie à une chose avec « qui ».",
+    "explanation": "Après une locution prépositive (« à l’issue de »), on emploie le pronom relatif composé accordé avec l’antécédent (« la conférence » → « de laquelle ») : A est irréprochable. Ailleurs : « dont » ne peut jamais suivre une préposition (« à propos de laquelle », B), « auquel » et « y » font double emploi (C), « avec qui » est réservé aux personnes (« avec lequel », D), et « dont » rend « en » redondant (E).",
+    "shortMethod": "Locution prépositive → « duquel / de laquelle » (jamais « dont ») ; pas de redondance « dont + en » ni « auquel + y » ; « qui » après préposition uniquement pour une personne.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "expression-accord-fautif",
+        "label": "Redondance syntaxique « dont … en »",
+        "explanation": "« Dont » contient déjà la préposition « de » (= de cet accord) : ajouter « en » répète deux fois le même complément."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "« Qui » après préposition pour une chose",
+        "explanation": "Un logiciel n’est pas une personne : après « avec », il faut le pronom composé « avec lequel »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-118",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 3,
+    "prompt": "Quelle phrase emploie chaque mot dans son sens exact ?",
+    "choices": [
+      "Le comité a jugé cette erreur tout à fait vénale et n’a prononcé aucune sanction.",
+      "Les invités ont admiré la décoration somptuaire de la salle de réception.",
+      "L’architecte a privilégié des matériaux frustes, tels que la pierre brute et le chêne massif.",
+      "Le porte-parole a stipulé lors de la conférence de presse que l’usine resterait ouverte.",
+      "Le formateur s’efforce d’inculper aux apprentis les bons réflexes de sécurité."
+    ],
+    "correctIndex": 2,
+    "hint": "Vérifie le sens précis de « fruste », « vénal », « somptuaire », « stipuler » et « inculper ».",
+    "explanation": "« Fruste » signifie « brut, simple, sans raffinement artificiel » : appliqué à la pierre brute et au chêne massif, C est parfaitement exacte. Ailleurs : une faute légère est « vénielle » (« vénal » signifie corruptible, A), une décoration magnifique est « somptueuse » (« somptuaire » se rapporte aux dépenses de luxe, B), seul un contrat ou une loi « stipule » (une personne déclare ou précise, D), et l’on « inculque » un réflexe (« inculper » signifie accuser en justice, E).",
+    "shortMethod": "Fruste = brut/simple (≠ frustré) ; vénielle ≠ vénale ; somptueuse ≠ somptuaire ; un texte stipule ; on inculque une règle.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-faux-sens",
+        "label": "Impropriété de « stipuler » avec un sujet humain",
+        "explanation": "Seule une clause, une loi ou un contrat peut « stipuler » ; pour un porte-parole, on emploie « déclarer » ou « préciser »."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme somptuaire / somptueux",
+        "explanation": "« Somptuaire » qualifie ce qui touche à la dépense (ex. dépenses somptuaires) ; pour dire « magnifique », il faut « somptueuse »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-119",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-nuance-modalite",
+    "difficulty": 3,
+    "prompt": "Dans une tribune économique, on lit : « Cette prime ponctuelle ne saurait compenser l’inflation ; tout au plus amortira-t-elle la hausse des factures hivernales. »\nQuelle reformulation conserve exactement ces deux nuances ?",
+    "choices": [
+      "Cette prime ponctuelle compensera intégralement l’inflation ainsi que la hausse des factures hivernales.",
+      "Cette prime ponctuelle n’aura strictement aucun effet, même sur les factures hivernales.",
+      "Cette prime ponctuelle suffira à absorber l’inflation, mais restera sans effet sur les factures hivernales.",
+      "Cette prime ponctuelle ne peut pas compenser l’inflation et ne fera, dans le meilleur des cas, qu’atténuer la hausse des factures d’hiver.",
+      "Cette prime ponctuelle aggravera la hausse des factures hivernales sans compenser l’inflation."
+    ],
+    "correctIndex": 3,
+    "hint": "Conserve la valeur de « ne saurait » (= ne peut pas) et la limite maximale indiquée par « tout au plus ».",
+    "explanation": "« Ne saurait » équivaut à « ne peut pas » (impossibilité de compenser l’inflation), et « tout au plus » fixe un plafond d’efficacité (= au mieux, dans le meilleur des cas, atténuer la hausse des factures d’hiver) : D restitue fidèlement les deux volets. Le piège B radicalise la critique en niant même l’effet limité reconnu par l’auteur.",
+    "shortMethod": "« Ne saurait » = ne peut pas ; « tout au plus » = au mieux, dans le meilleur des cas (effet plafonné, pas nul).",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Effet limité transformé en effet nul",
+        "explanation": "« Tout au plus amortira-t-elle » reconnaît un effet partiel possible sur les factures d’hiver, contrairement à « strictement aucun effet »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-120",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "difficulty": 3,
+    "prompt": "Quelle phrase assure la transition la plus cohérente dans ce paragraphe ?\n« L’isolation thermique par l’extérieur réduit fortement les pertes de chaleur dans les immeubles anciens. …. Les architectes des bâtiments patrimoniaux privilégient donc, pour ces façades classées, des enduits isolants appliqués à l’intérieur. »",
+    "choices": [
+      "Elle préserve par conséquent à l’identique toutes les moulures et pierres de taille d’origine",
+      "Cette technique demeure ainsi la seule autorisée sur les façades historiques protégées",
+      "Les pertes de chaleur disparaissent en effet dès qu’un immeuble est classé au patrimoine",
+      "C’est pourquoi les propriétaires renoncent totalement à isoler les logements anciens",
+      "Cependant, elle modifie l’aspect des façades et se heurte aux règles de préservation des édifices historiques"
+    ],
+    "correctIndex": 4,
+    "hint": "Lis la troisième phrase (« privilégient donc, pour ces façades classées, des enduits… à l’intérieur ») : quel obstacle propre à l’isolation extérieure justifie ce « donc » ?",
+    "explanation": "La première phrase expose l’efficacité de l’isolation par l’extérieur, et la troisième conclut par « donc » au choix d’une solution intérieure pour les façades classées. La phrase charnière doit donc introduire l’obstacle esthétique et réglementaire qui empêche l’isolation extérieure sur les bâtiments patrimoniaux (E). Les choix A et B contredisent le recours à l’intérieur, tandis que D contredit l’application d’enduits isolants.",
+    "shortMethod": "Une phrase charnière doit justifier le « donc » qui suit en expliquant pourquoi la première solution ne convient pas au cas particulier évoqué.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-rupture-coherence",
+        "label": "Contradiction avec la conclusion introduite par « donc »",
+        "explanation": "Si l’isolation extérieure était la seule autorisée sur les façades protégées, la phrase suivante ne pourrait pas conclure au choix d’enduits intérieurs."
+      }
+    ]
   }
 ]

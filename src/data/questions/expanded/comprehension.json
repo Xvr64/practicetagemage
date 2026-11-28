@@ -3966,5 +3966,719 @@
         "explanation": "Le texte ne prévoit pas que les entreprises mesureront ce temps ; il propose de commenter les chiffres."
       }
     ]
+  },
+  {
+    "id": "TR-COMP-141",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-idee-centrale",
+    "difficulty": 1,
+    "passageId": "PASS-TR-36",
+    "prompt": "Quelle proposition résume le mieux l’idée centrale du texte ?",
+    "choices": [
+      "Le péage urbain est une mesure économiquement inefficace qui échoue à réduire le trafic automobile.",
+      "L’efficacité économique du péage urbain ne suffit pas à le faire accepter sans alternatives de transport et redistribution claire des recettes.",
+      "Le référendum organisé à Stockholm prouve que les automobilistes finissent toujours par approuver les taxes urbaines.",
+      "Les ménages modestes de grande couronne sont les principaux bénéficiaires du péage urbain grâce au gain de temps.",
+      "Seules les capitales d’Europe du Nord disposent des infrastructures nécessaires pour installer un péage urbain."
+    ],
+    "correctIndex": 1,
+    "hint": "Relie le paradoxe posé au premier paragraphe à la condition formulée dans le dernier.",
+    "explanation": "Le texte montre que le péage urbain a un bilan économique solide, mais se heurte à des résistances liées à l’équité territoriale ; il conclut qu’il ne devient défendable qu’avec des transports publics préalables et des recettes intégralement affectées. Le choix A contredit le texte (le trafic a baissé de 20 % à Stockholm) et le choix C généralise abusivement un cas particulier.",
+    "shortMethod": "Pour repérer l’idée centrale, articule le constat de départ avec la nuance ou la solution proposée en conclusion.",
+    "passageEvidence": "« malgré ce bilan théorique solide, seules quelques métropoles européennes ont franchi le pas » ; « une telle mesure ne devient politiquement défendable que si les investissements dans les transports en commun la précèdent et si les sommes perçues y sont intégralement affectées »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Efficacité économique inversée",
+        "explanation": "Tu as inversé le propos : l’auteur reconnaît au contraire que le bilan économique du péage est solide et qu’il réduit le trafic."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Exemple généralisé à tort",
+        "explanation": "Stockholm illustre l’évolution de l’opinion après un essai, mais le texte ne prétend jamais que les électeurs approuvent « toujours » ce type de mesure."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-hors-texte",
+        "label": "Généralisation géographique absente",
+        "explanation": "Le texte mentionne Stockholm comme exemple, sans jamais affirmer que seules les capitales nordiques ont les infrastructures requises."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-142",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "difficulty": 1,
+    "passageId": "PASS-TR-36",
+    "prompt": "Selon le texte, quel a été l’effet immédiat de l’essai du péage urbain à Stockholm en 2006 ?",
+    "choices": [
+      "Près de 70 % des habitants ont immédiatement approuvé le dispositif dès sa mise en service.",
+      "La desserte ferroviaire de la grande couronne a été doublée en sept mois.",
+      "Les recettes fiscales ont été intégralement reversées aux ménages modestes sous forme d’aide directe.",
+      "La circulation automobile a diminué d’environ 20 % dès les premières semaines.",
+      "Le trafic des bus et des livreurs a reculé dans les mêmes proportions que celui des voitures particulières."
+    ],
+    "correctIndex": 3,
+    "hint": "Relis les chiffres donnés dans le deuxième paragraphe consacré à Stockholm.",
+    "explanation": "Le deuxième paragraphe indique explicitement que « Le trafic automobile a reculé d’environ 20 % dès les premières semaines ». Le choix A inverse le chiffre de 70 %, qui correspondait à l’hostilité avant la mise en service, et B comme C ajoutent des faits absents du texte.",
+    "shortMethod": "Sur une question de repérage chiffré, vérifie toujours à quoi se rapporte exactement le nombre cité dans le paragraphe.",
+    "passageEvidence": "« Le trafic automobile a reculé d’environ 20 % dès les premières semaines »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Chiffre de 70 % pris à contresens",
+        "explanation": "Près de 70 % des habitants étaient hostiles avant la mise en service ; l’approbation par une courte majorité n’est venue que sept mois plus tard."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-hors-texte",
+        "label": "Redistribution non mentionnée pour Stockholm",
+        "explanation": "Le texte ne dit rien d’une aide directe versée aux ménages modestes lors de l’essai suédois."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-143",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-role-exemple",
+    "difficulty": 2,
+    "passageId": "PASS-TR-36",
+    "prompt": "Quelle fonction remplit l’exemple de Stockholm dans l’argumentation de l’auteur ?",
+    "choices": [
+      "Montrer qu’une mesure d’abord impopulaire peut devenir majoritaire une fois ses bénéfices constatés concrètement.",
+      "Prouver que le péage urbain ne pose aucun problème d’équité sociale lorsqu’il est voté par référendum.",
+      "Démontrer que le recours au référendum préalable est indispensable avant toute expérimentation routière.",
+      "Illustrer l’échec des projets de péage urbain dans les grandes métropoles européennes.",
+      "Établir que la réduction de la pollution compte davantage que le gain de temps pour les électeurs."
+    ],
+    "correctIndex": 0,
+    "hint": "Lis la dernière phrase du deuxième paragraphe : elle résume la leçon tirée de cet exemple.",
+    "explanation": "L’exemple de Stockholm sert à montrer que l’opinion peut basculer après l’expérimentation : « L’adhésion n’a pas précédé la mesure ; elle a suivi la preuve tangible de ses effets. » Le choix B est contredit par le paragraphe suivant, qui souligne que cette réussite ne masque pas la critique sociale, et C inverse la chronologie (le référendum a eu lieu après l’essai).",
+    "shortMethod": "La fonction d’un exemple est souvent explicitée par la phrase de conclusion qui le clôt.",
+    "passageEvidence": "« L’adhésion n’a pas précédé la mesure ; elle a suivi la preuve tangible de ses effets. »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Limites de l’exemple oubliées",
+        "explanation": "Le troisième paragraphe précise au contraire que « Cette réussite ne doit cependant pas masquer la principale critique adressée au péage urbain : son caractère potentiellement inéquitable »."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Chronologie inversée",
+        "explanation": "À Stockholm, le référendum n’a pas précédé l’essai : il a eu lieu sept mois après la mise en service."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-144",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-fait-opinion",
+    "difficulty": 2,
+    "passageId": "PASS-TR-36",
+    "prompt": "Parmi ces extraits, lequel traduit une prise de position personnelle de l’auteur plutôt qu’un constat factuel ou un argument général ?",
+    "choices": [
+      "« Pour les économistes des transports, le péage urbain fait figure de solution presque évidente. »",
+      "« près de 70 % des habitants s’y déclaraient hostiles avant la mise en service »",
+      "« Soumis à référendum sept mois plus tard, le dispositif a finalement été approuvé par une courte majorité des électeurs de la ville. »",
+      "« seules quelques métropoles européennes ont franchi le pas, tandis que de nombreux projets ont été abandonnés face à la contestation »",
+      "« une telle mesure ne devient politiquement défendable que si les investissements dans les transports en commun la précèdent et si les sommes perçues y sont intégralement affectées »"
+    ],
+    "correctIndex": 4,
+    "hint": "Repère l’énoncé introduit par une marque explicite d’engagement personnel dans le dernier paragraphe.",
+    "explanation": "L’extrait E est directement précédé de « À mon sens » au quatrième paragraphe et énonce la condition normative que défend l’auteur. Le choix A rapporte le point de vue des économistes des transports, et B, C et D exposent des faits observables.",
+    "shortMethod": "Distingue ce que l’auteur rapporte d’autrui ou constate de ce qu’il assume personnellement par une marque de subjectivité (« À mon sens », « Je crois »).",
+    "passageEvidence": "« À mon sens, une telle mesure ne devient politiquement défendable que si les investissements dans les transports en commun la précèdent et si les sommes perçues y sont intégralement affectées. »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Point de vue rapporté confondu avec celui de l’auteur",
+        "explanation": "Cette phrase attribue explicitement l’opinion aux « économistes des transports », que l’auteur va ensuite nuancer."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-145",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-inference",
+    "difficulty": 3,
+    "passageId": "PASS-TR-36",
+    "prompt": "Que peut-on déduire du texte au sujet d’une métropole qui instaurerait un péage urbain tout en versant ses recettes au budget général sans renforcer ses lignes de banlieue ?",
+    "choices": [
+      "Le trafic automobile resterait inchangé aux heures de pointe.",
+      "Les cadres résidant près du centre seraient proportionnellement plus pénalisés que les habitants de grande couronne.",
+      "La mesure risquerait fortement d’être perçue comme une taxe punitive et de susciter une vive opposition.",
+      "Un référendum organisé sept mois plus tard garantirait néanmoins son adoption.",
+      "Les bus et les livreurs perdraient du temps en raison du dispositif tarifaire."
+    ],
+    "correctIndex": 2,
+    "hint": "Applique les conditions énoncées dans les deux derniers paragraphes à ce scénario précis.",
+    "explanation": "Le dernier paragraphe affirme que, sans alternative crédible préalable ni affectation dédiée des recettes, « le péage apparaît non comme un outil de régulation, mais comme une sanction fiscale de plus », ce qui nourrit la contestation évoquée au début. Le choix B inverse l’effet social décrit au troisième paragraphe, et D transforme l’exemple suédois en règle automatique.",
+    "shortMethod": "Une inférence solide applique fidèlement la logique conditionnelle du texte au cas proposé, sans inventer de résultat non garanti.",
+    "passageEvidence": "« Sans alternative crédible offerte avant le premier euro prélevé, le péage apparaît non comme un outil de régulation, mais comme une sanction fiscale de plus. »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Impact social inversé",
+        "explanation": "Le texte explique l’inverse : un tarif fixe pèse plus lourd sur les ménages modestes de grande couronne que sur les cadres du centre."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "comprehension-hors-texte",
+        "label": "Garantie non fondée",
+        "explanation": "Rien dans le texte n’assure qu’un référendum aboutirait à une adoption, surtout si les conditions d’acceptabilité ne sont pas réunies."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-146",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-idee-centrale",
+    "difficulty": 1,
+    "passageId": "PASS-TR-37",
+    "prompt": "Quelle proposition synthétise le mieux la thèse du texte ?",
+    "choices": [
+      "L’élevage intensif est la cause unique de l’apparition des bactéries multirésistantes.",
+      "La recherche biologique sur les antibiotiques est devenue techniquement impossible face aux mutations bactériennes.",
+      "La pénurie de nouveaux antibiotiques tient autant à un modèle économique inadapté qu’à l’évolution des bactéries, ce qui appelle un nouveau mode de financement.",
+      "Les jeunes entreprises de biotechnologie devraient remplacer les grands laboratoires pour produire des antibiotiques bon marché.",
+      "Le Royaume-Uni a résolu définitivement la crise de l’antibiorésistance grâce à ses hôpitaux publics."
+    ],
+    "correctIndex": 2,
+    "hint": "Repère les deux causes annoncées dès le premier paragraphe et la piste de sortie présentée à la fin.",
+    "explanation": "L’auteur montre que l’épuisement de l’arsenal antibiotique résulte non seulement de la sélection bactérienne mais aussi d’une non-rentabilité liée au modèle au volume, puis défend le découplage financier par forfait annuel. Le choix A réduit le texte à un détail, et E exagère la portée d’une expérimentation britannique.",
+    "shortMethod": "Vérifie que la synthèse choisie couvre à la fois le diagnostic complet et la conclusion du texte.",
+    "passageEvidence": "« il laisse dans l’ombre une autre raison pour laquelle l’arsenal thérapeutique s’épuise : la découverte de nouvelles molécules n’est plus rentable » ; « Sans refonte du mode de financement, même les avancées biologiques les plus prometteuses resteront dans les tiroirs. »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Facteur secondaire érigé en cause unique",
+        "explanation": "L’élevage n’est cité qu’à côté de la médecine humaine dans une phrase du premier paragraphe ; ce n’est ni la cause unique ni le cœur du texte."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Expérimentation transformée en victoire définitive",
+        "explanation": "Le texte parle de pays qui « expérimentent » un mécanisme, jamais d’une crise définitivement résolue."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-147",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-sens-contexte",
+    "difficulty": 2,
+    "passageId": "PASS-TR-37",
+    "prompt": "Dans le quatrième paragraphe, que désigne précisément l’expression « mécanisme de découplage » ?",
+    "choices": [
+      "Le fait de rémunérer un laboratoire indépendamment du volume de doses d’antibiotiques vendues.",
+      "La séparation administrative entre médecine humaine et médecine vétérinaire.",
+      "L’interdiction faite aux grands groupes pharmaceutiques de mener des recherches en oncologie.",
+      "La rupture entre la durée d’un brevet et le montant investi dans les essais cliniques.",
+      "Le retrait automatique d’un antibiotique dès l’apparition d’une mutation bactérienne."
+    ],
+    "correctIndex": 0,
+    "hint": "Lis la phrase qui suit immédiatement l’expression : elle en donne l’illustration concrète.",
+    "explanation": "La phrase suivante explique aussitôt le découplage par l’exemple britannique : rémunérer les laboratoires par « un forfait annuel fixe, calculé selon l’utilité clinique estimée de la molécule et non selon le nombre de boîtes vendues ». Les autres choix renvoient à des séparations étrangères à ce mécanisme financier.",
+    "shortMethod": "Pour définir une expression technique en contexte, cherche l’explication ou l’exemple qui l’encadre directement.",
+    "passageEvidence": "« Le Royaume-Uni rémunère désormais certains laboratoires par un forfait annuel fixe, calculé selon l’utilité clinique estimée de la molécule et non selon le nombre de boîtes vendues. »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-hors-texte",
+        "label": "Sens inventé hors contexte",
+        "explanation": "Médecine humaine et élevage sont évoqués au premier paragraphe, mais le « découplage » du dernier paragraphe porte exclusivement sur le lien entre rémunération et ventes."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Confusion entre brevet et volume des ventes",
+        "explanation": "Ce qui est découplé, ce n’est pas le brevet des coûts de recherche, mais la rémunération du laboratoire du nombre de boîtes écoulées."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-148",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-role-exemple",
+    "difficulty": 2,
+    "passageId": "PASS-TR-37",
+    "prompt": "Pourquoi l’auteur mentionne-t-il la faillite de certaines jeunes entreprises de biotechnologie au troisième paragraphe ?",
+    "choices": [
+      "Pour montrer que les autorisations de mise sur le marché sont devenues trop difficiles à obtenir.",
+      "Pour critiquer la mauvaise gestion financière des petites structures par rapport aux grands groupes.",
+      "Pour démontrer que les nouveaux antibiotiques mis au point récemment étaient cliniquement inefficaces.",
+      "Pour expliquer pourquoi les maladies chroniques attirent davantage de chercheurs académiques.",
+      "Pour illustrer concrètement qu’un nouvel antibiotique autorisé ne parvient pas à être rentable dans le modèle actuel."
+    ],
+    "correctIndex": 4,
+    "hint": "Relie ce fait à la phrase d’ouverture du troisième paragraphe (« Les conséquences de ce paradoxe sont déjà visibles »).",
+    "explanation": "Cet exemple prouve que même lorsqu’une entreprise réussit scientifiquement et obtient l’autorisation de mise sur le marché, les faibles ventes liées à la restriction d’usage ne couvrent pas ses coûts fixes. Les choix A, B et C inventent des causes (réglementation, mauvaise gestion, inefficacité) que le texte n’avance pas.",
+    "shortMethod": "Rattache toujours un exemple précis à l’idée directrice qui ouvre le paragraphe.",
+    "passageEvidence": "« Les conséquences de ce paradoxe sont déjà visibles. » ; « certaines ont fait faillite peu après l’autorisation de mise sur le marché, faute de recettes suffisantes pour couvrir leurs coûts fixes »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Étape du blocage confondue",
+        "explanation": "Ces entreprises ont justement obtenu l’autorisation de mise sur le marché ; leur difficulté survient après, sur le plan commercial."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-hors-texte",
+        "label": "Jugement de gestion absent",
+        "explanation": "L’auteur n’accuse pas les biotechnologies de mauvaise gestion : il impute leur faillite au paradoxe économique du secteur."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-149",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-point-de-vue",
+    "difficulty": 2,
+    "passageId": "PASS-TR-37",
+    "prompt": "Quelle est la posture de l’auteur à l’égard de l’explication biologique habituelle de l’antibiorésistance ?",
+    "choices": [
+      "Il la rejette catégoriquement comme une erreur scientifique.",
+      "Il en reconnaît la justesse tout en soulignant qu’elle omet un facteur économique déterminant.",
+      "Il estime qu’elle ne concerne plus que l’élevage et non la médecine humaine.",
+      "Il la juge suffisante pour orienter à elle seule les politiques publiques de santé.",
+      "Il ironise sur les médecins qui limitent la prescription des nouveaux antibiotiques."
+    ],
+    "correctIndex": 1,
+    "hint": "Observe la concession suivie du « mais » à la fin du premier paragraphe.",
+    "explanation": "L’auteur écrit explicitement « Ce diagnostic est exact, mais il laisse dans l’ombre une autre raison… » : il valide l’explication biologique tout en la jugeant incomplète sans sa dimension économique. Le choix A durcit cette nuance en rejet total, et E invente une ironie absente du texte.",
+    "shortMethod": "Une posture d’auteur se lit dans ses connecteurs de concession (« certes », « est exact, mais ») qui dosent accord et réserve.",
+    "passageEvidence": "« Ce diagnostic est exact, mais il laisse dans l’ombre une autre raison pour laquelle l’arsenal thérapeutique s’épuise : la découverte de nouvelles molécules n’est plus rentable. »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Nuance transformée en rejet total",
+        "explanation": "L’auteur ne conteste pas le mécanisme biologique : il le qualifie explicitement d’« exact » avant d’y ajouter le volet économique."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-hors-texte",
+        "label": "Ton ironique inexistant",
+        "explanation": "Le texte approuve implicitement la prudence des hôpitaux, nécessaire pour préserver l’efficacité des molécules, sans jamais s’en moquer."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-150",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-inference",
+    "difficulty": 3,
+    "passageId": "PASS-TR-37",
+    "prompt": "Selon la logique du texte, pourquoi l’auteur compare-t-il le forfait annuel britannique à une « assurance incendie » ?",
+    "choices": [
+      "Parce que ce financement est pris en charge par des compagnies d’assurances privées plutôt que par les États.",
+      "Parce que le coût d’un antibiotique augmente automatiquement après chaque épisode épidémique.",
+      "Parce que seuls les hôpitaux victimes d’une infection nosocomiale doivent verser ce forfait.",
+      "Parce qu’on finance la disponibilité permanente d’une protection utile tout en souhaitant l’utiliser le moins souvent possible.",
+      "Parce que le brevet d’un antibiotique expire aussi vite qu’un contrat d’assurance annuel."
+    ],
+    "correctIndex": 3,
+    "hint": "Relie l’image de l’assurance incendie au paradoxe décrit au deuxième paragraphe sur l’usage restreint des nouveaux antibiotiques.",
+    "explanation": "L’auteur précise qu’une assurance incendie est quelque chose « que l’on paie en espérant ne jamais s’en servir ». De la même manière, un forfait annuel rémunère la mise à disposition d’un antibiotique de dernier recours dont on souhaite limiter au maximum la prescription pour préserver son efficacité. Les choix A, B, C et E plaquent des traits étrangers à l’analogie.",
+    "shortMethod": "Pour interpréter une analogie, identifie le trait commun exact que le texte met en valeur entre les deux réalités comparées.",
+    "passageEvidence": "« les hôpitaux le réservent aux cas graves en dernier recours et en limitent strictement la prescription » ; « comparable à une assurance incendie que l’on paie en espérant ne jamais s’en servir »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-hors-texte",
+        "label": "Lecture littérale de la métaphore",
+        "explanation": "L’image de l’assurance est une comparaison sur le principe de paiement préventif, non une indication sur des assureurs privés."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Principe du forfait inversé",
+        "explanation": "Un forfait annuel est justement versé de manière fixe et préventive, pas uniquement après la survenue d’une infection."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-151",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "difficulty": 1,
+    "passageId": "PASS-TR-38",
+    "prompt": "D’après le texte, pour quelle raison initiale les copistes irlandais et anglo-saxons ont-ils introduit des espaces entre les mots ?",
+    "choices": [
+      "Pour faciliter la lecture du latin, qui n’était pas leur langue maternelle.",
+      "Pour imiter une pratique déjà répandue dans les universités médiévales du continent.",
+      "Pour permettre aux fidèles de dissimuler des idées hétérodoxes dans les monastères.",
+      "Pour répondre à une recommandation formulée par saint Augustin dans ses Confessions.",
+      "Pour réduire le coût du parchemin en espaçant régulièrement les lignes."
+    ],
+    "correctIndex": 0,
+    "hint": "Relis le deuxième paragraphe pour repérer le motif pratique de cette innovation.",
+    "explanation": "Le deuxième paragraphe explique que, « Confrontés au latin comme à une langue étrangère, les copistes insulaires prirent l’habitude de séparer les mots par des blancs […] pour faciliter le déchiffrage ». Le choix B inverse le sens de diffusion (l’usage est allé des îles vers le continent et les universités), et C confond un effet ultérieur avec l’intention initiale.",
+    "shortMethod": "Ne confonds pas la cause pratique d’une innovation avec ses conséquences historiques plus tardives.",
+    "passageEvidence": "« Confrontés au latin comme à une langue étrangère, les copistes insulaires prirent l’habitude de séparer les mots par des blancs et d’introduire des signes de ponctuation pour faciliter le déchiffrage. »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Sens de diffusion inversé",
+        "explanation": "L’innovation ne vient pas des universités du continent : elle est née dans les monastères insulaires avant de gagner le continent au XIIe siècle."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Conséquence prise pour l’intention de départ",
+        "explanation": "L’expression de pensées hétérodoxes est évoquée comme un effet ultérieur possible de la lecture silencieuse, jamais comme le but des copistes."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-152",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-sens-contexte",
+    "difficulty": 2,
+    "passageId": "PASS-TR-38",
+    "prompt": "Dans le troisième paragraphe, que signifie le mot « hétérodoxes » dans l’expression « pensées hétérodoxes » ?",
+    "choices": [
+      "Rédigées dans une langue étrangère au latin classique.",
+      "Destinées à être déclamées à voix haute devant un auditoire.",
+      "Exprimées de manière confuse faute de ponctuation régulière.",
+      "Non conformes aux doctrines ou aux idées officiellement admises.",
+      "Réservées aux copistes chargés d’annoter les marges des manuscrits."
+    ],
+    "correctIndex": 3,
+    "hint": "Appuie-toi sur la suite de la phrase : « plus difficiles à contrôler lorsqu’elles ne résonnent plus dans une salle commune ».",
+    "explanation": "Le contexte relie ces pensées à « l’examen critique » et précise qu’elles sont « plus difficiles à contrôler » en silence : « hétérodoxes » désigne donc des idées qui s’écartent de la norme ou de la doctrine admise. Le choix B contredit directement le contexte de la lecture silencieuse.",
+    "shortMethod": "Quand un terme savant est testé, les indices juste avant et juste après dans la phrase permettent d’en vérifier le sens exact.",
+    "passageEvidence": "« favorisa l’examen critique et l’expression de pensées hétérodoxes, plus difficiles à contrôler lorsqu’elles ne résonnent plus dans une salle commune »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contresens avec la lecture silencieuse",
+        "explanation": "La phrase précise justement que ces pensées « ne résonnent plus dans une salle commune » : elles échappent à la lecture à voix haute."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-hors-texte",
+        "label": "Confusion avec le paragraphe précédent",
+        "explanation": "Le latin comme langue étrangère concerne les copistes du deuxième paragraphe, non le sens du mot « hétérodoxes »."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-153",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-fait-opinion",
+    "difficulty": 2,
+    "passageId": "PASS-TR-38",
+    "prompt": "Parmi ces propositions, laquelle correspond à une interprétation rapportée par l’auteur à des historiens plutôt qu’à un fait directement attesté ou à sa propre conclusion ?",
+    "choices": [
+      "Saint Augustin s’est étonné de voir l’évêque Ambroise lire sans remuer les lèvres.",
+      "La lecture silencieuse a favorisé l’examen critique et l’expression de pensées hétérodoxes.",
+      "Les manuscrits de l’Antiquité gréco-romaine enchaînaient les lettres sans espace entre les mots.",
+      "La séparation des mots s’est imposée dans les universités médiévales à partir du XIIe siècle.",
+      "La forme matérielle d’un texte n’est jamais un simple emballage neutre."
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche l’affirmation introduite par « Certains historiens soulignent aussi que… ».",
+    "explanation": "Au troisième paragraphe, l’auteur attribue explicitement cette analyse à des tiers : « Certains historiens soulignent aussi qu’une lecture à l’abri des oreilles voisines favorisa l’examen critique et l’expression de pensées hétérodoxes ». Les choix A, C et D sont des faits historiques présentés directement, tandis que E est la conclusion personnelle de l’auteur (« Il me semble néanmoins que… »).",
+    "shortMethod": "Repère qui parle : le narrateur factuel, des tiers cités (« Certains historiens… ») ou l’auteur en première personne (« Il me semble… »).",
+    "passageEvidence": "« Certains historiens soulignent aussi qu’une lecture à l’abri des oreilles voisines favorisa l’examen critique et l’expression de pensées hétérodoxes »",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Opinion de l’auteur confondue avec celle des historiens",
+        "explanation": "Cette phrase appartient à la conclusion personnelle de l’auteur (« Il me semble néanmoins »), non aux historiens cités au paragraphe précédent."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-154",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-point-de-vue",
+    "difficulty": 3,
+    "passageId": "PASS-TR-38",
+    "prompt": "Comment peut-on caractériser la position finale de l’auteur sur le rôle de la séparation des mots dans l’histoire intellectuelle ?",
+    "choices": [
+      "Déterministe : l’apparition des espaces blancs explique à elle seule la naissance de l’esprit critique moderne.",
+      "Sceptique : l’espacement des mots n’a eu aucun effet réel sur la manière de lire ni de penser.",
+      "Nostalgique : il regrette la disparition de la lecture collective à voix haute de l’Antiquité.",
+      "Polémique : il reproche aux universités médiévales d’avoir monopolisé une invention monastique.",
+      "Mesurée : il refuse d’en faire une cause unique, tout en défendant que la mise en forme matérielle influence la pensée."
+    ],
+    "correctIndex": 4,
+    "hint": "Observe le double mouvement du dernier paragraphe : « Il serait toutefois excessif… Il me semble néanmoins… ».",
+    "explanation": "Le dernier paragraphe équilibre deux idées : rejeter l’excès qui attribuerait tout à quelques millimètres d’espace blanc (en citant les mutations religieuses, juridiques et scolaires), mais maintenir que la disposition matérielle des signes « oriente déjà la façon dont nous pensons ce que nous lisons ». Les choix A et B tombent chacun dans un extrême que l’auteur écarte.",
+    "shortMethod": "Dans un texte nuancé, la position de l’auteur se situe presque toujours entre deux excès qu’elle renvoie dos à dos.",
+    "passageEvidence": "« Il serait toutefois excessif d’attribuer à quelques millimètres d’espace blanc l’essor de l’esprit critique ou de l’individu moderne » ; « la forme matérielle d’un texte n’est jamais un simple emballage neutre »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Excès dénoncé pris pour la thèse",
+        "explanation": "Tu as retenu la thèse déterministe que l’auteur qualifie explicitement d’« excessive » au début du dernier paragraphe."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Nuance durcie en négation",
+        "explanation": "L’auteur ne nie pas l’effet de l’espacement : il montre au contraire qu’il a rendu la lecture plus rapide et analytique, et qu’il « oriente » la pensée."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-155",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-inference",
+    "difficulty": 3,
+    "passageId": "PASS-TR-38",
+    "prompt": "Que permet de déduire l’anecdote de saint Augustin observant l’évêque Ambroise au premier paragraphe ?",
+    "choices": [
+      "Saint Augustin ne savait pas lire le latin sans l’aide d’un lecteur public.",
+      "Les manuscrits utilisés par l’évêque Ambroise comportaient déjà des espaces entre les mots.",
+      "Dans l’Antiquité tardive, lire sans prononcer les mots paraissait encore inhabituel même à un lettré.",
+      "L’Église antique interdisait officiellement la lecture silencieuse dans les bibliothèques.",
+      "La scriptio continua empêchait totalement toute forme de lecture silencieuse."
+    ],
+    "correctIndex": 2,
+    "hint": "Demande-toi pourquoi la réaction d’un auteur aussi savant que saint Augustin est citée comme preuve.",
+    "explanation": "Si saint Augustin s’est étonné de voir Ambroise lire « sans remuer les lèvres », c’est bien parce que la lecture silencieuse restait exceptionnelle à son époque, même aux yeux d’un grand lettré. Le choix E est contredit par l’anecdote elle-même : Ambroise y parvenait, donc ce n’était pas « totalement » impossible.",
+    "shortMethod": "Vérifie qu’une déduction ne transforme pas un fait « rare » en impossibilité « totale ».",
+    "passageEvidence": "« la lecture silencieuse restait si rare que saint Augustin s’étonna, dans ses Confessions, de voir l’évêque Ambroise parcourir une page sans remuer les lèvres »",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Rareté durcie en impossibilité absolue",
+        "explanation": "Le fait même qu’Ambroise lise en silence montre que la lecture silencieuse était rare et difficile, mais non « totalement » impossible."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-hors-texte",
+        "label": "Hypothèse contredite par la chronologie",
+        "explanation": "Le texte situe l’invention de l’espacement des mots bien plus tard, aux VIIe et VIIIe siècles, dans les monastères insulaires."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-156",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-idee-centrale",
+    "difficulty": 1,
+    "passageId": "PASS-TR-39",
+    "prompt": "Quelle proposition exprime le mieux l’idée principale du texte ?",
+    "choices": [
+      "Les villes contemporaines doivent reconstruire leurs quartiers d’habitation sur le modèle exact des médinas anciennes.",
+      "La climatisation électrique doit être interdite dans toutes les métropoles exposées aux canicules.",
+      "Les savoir-faire anciens des régions arides ne présentent plus aucun intérêt face au béton et au bitume.",
+      "Les tours à vent iraniennes sont le dispositif passif le plus efficace pour rafraîchir les immeubles de grande hauteur.",
+      "L’architecture vernaculaire ne peut être copiée telle quelle aujourd’hui, mais sa démarche d’adaptation au climat reste précieuse pour limiter le recours à la climatisation."
+    ],
+    "correctIndex": 4,
+    "hint": "Associe le constat du troisième paragraphe (les obstacles à la copie) et la proposition du dernier paragraphe (la méthode à retenir).",
+    "explanation": "L’auteur montre la cohérence des dispositifs passifs anciens, souligne qu’ils ne sont pas transposables tels quels dans des métropoles denses, et conclut qu’il faut en retenir la méthode d’adaptation climatique combinée à des solutions modernes. Les choix A et C tombent dans deux extrêmes écartés par le texte, et D contredit directement le troisième paragraphe.",
+    "shortMethod": "La bonne idée principale réconcilie les deux versants d’un texte nuancé : ce qu’il faut écarter et ce qu’il faut conserver.",
+    "passageEvidence": "« Transposer tels quels ces modèles dans les métropoles actuelles se heurte pourtant à des obstacles majeurs. » ; « sa valeur réside dans une méthode : concevoir d’abord le bâtiment en fonction du climat local, de l’orientation solaire et des courants d’air »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Copie littérale rejetée par l’auteur",
+        "explanation": "L’auteur écrit explicitement que l’architecture vernaculaire « ne fournit donc pas un catalogue de formes à copier par nostalgie »."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contradiction avec les limites de densité",
+        "explanation": "Le troisième paragraphe précise au contraire que les tours à vent « s’accordent mal avec les fortes densités verticales »."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-157",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "difficulty": 2,
+    "passageId": "PASS-TR-39",
+    "prompt": "Selon le texte, quel mécanisme permet aux murs épais en terre crue de réguler la température intérieure ?",
+    "choices": [
+      "Ils réfléchissent intégralement le rayonnement solaire grâce à leur couleur sombre.",
+      "Ils captent les brises en altitude pour les diriger vers les pièces basses.",
+      "Ils stockent la chaleur le jour et la libèrent la nuit, où une ventilation traversante l’évacue.",
+      "Ils produisent de la fraîcheur par évaporation continue de l’eau contenue dans la terre.",
+      "Ils bloquent totalement la chaleur extérieure même lorsque les nuits restent très chaudes."
+    ],
+    "correctIndex": 2,
+    "hint": "Distingue bien dans le deuxième paragraphe le fonctionnement des murs massifs de celui des tours à vent et des façades blanchies.",
+    "explanation": "Le deuxième paragraphe précise que « Les murs massifs absorbent la chaleur durant la journée et la restituent la nuit, lorsqu’une ventilation traversante permet de l’évacuer. » Le choix B décrit les tours à vent, et E contredit le troisième paragraphe, qui indique que ces murs exigent des nuits suffisamment fraîches pour se décharger.",
+    "shortMethod": "Quand un paragraphe énumère plusieurs dispositifs, associe chaque mécanisme au bon objet sans les mélanger.",
+    "passageEvidence": "« Les murs massifs absorbent la chaleur durant la journée et la restituent la nuit, lorsqu’une ventilation traversante permet de l’évacuer. »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Confusion entre deux dispositifs",
+        "explanation": "Capter les brises en altitude est le rôle des tours à vent (badgirs), pas celui des murs massifs."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Condition nocturne ignorée",
+        "explanation": "Le troisième paragraphe explique justement que ce principe échoue lorsque les températures nocturnes restent trop élevées pour décharger les murs."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-158",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-role-exemple",
+    "difficulty": 2,
+    "passageId": "PASS-TR-39",
+    "prompt": "Quel rôle joue la mention du bitume et du béton au troisième paragraphe ?",
+    "choices": [
+      "Montrer que ces matériaux sont plus durables que la terre crue dans les régions arides.",
+      "Expliquer pourquoi la fraîcheur nocturne indispensable au déchargement des murs massifs fait souvent défaut dans les métropoles modernes.",
+      "Illustrer les matériaux modernes que l’auteur recommande de combiner avec l’architecture vernaculaire.",
+      "Démontrer que les normes acoustiques interdisent désormais l’usage de la pierre et de la chaux.",
+      "Comparer le coût de construction des immeubles collectifs contemporains avec celui des maisons à patio."
+    ],
+    "correctIndex": 1,
+    "hint": "Relis la deuxième phrase du troisième paragraphe : elle précise quel obstacle concret ces matériaux créent la nuit.",
+    "explanation": "Le bitume et le béton sont cités parce qu’ils « maintiennent des températures nocturnes élevées », ce qui supprime la condition nécessaire au refroidissement nocturne des murs massifs. Le choix C confond cet obstacle du troisième paragraphe avec les matériaux modernes évoqués positivement en conclusion.",
+    "shortMethod": "Relie toujours un élément concret à l’argument précis du paragraphe dans lequel il apparaît.",
+    "passageEvidence": "« La plupart de ces dispositifs exigent des nuits suffisamment fraîches pour décharger les murs, condition qui disparaît lorsque le bitume et le béton maintiennent des températures nocturnes élevées. »",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Rôle négatif inversé en recommandation",
+        "explanation": "Ici, le bitume et le béton sont présentés comme la cause d’un obstacle thermique, pas comme les matériaux modernes recommandés en conclusion."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-hors-texte",
+        "label": "Question de coût absente du texte",
+        "explanation": "Le texte n’aborde jamais le coût de construction des immeubles ni celui des maisons à patio."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-159",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-sens-contexte",
+    "difficulty": 2,
+    "passageId": "PASS-TR-39",
+    "prompt": "Dans le premier paragraphe, que signifie le terme « dispositifs passifs » ?",
+    "choices": [
+      "Des aménagements architecturaux qui régulent la température sans recourir à une énergie mécanique.",
+      "Des équipements électriques mis en veille pendant les heures les plus chaudes de la journée.",
+      "Des constructions anciennes abandonnées qui ne sont plus habitées aujourd’hui.",
+      "Des règles d’urbanisme imposées aux habitants sans consultation préalable.",
+      "Des systèmes de climatisation qui rejettent de la chaleur dans la rue."
+    ],
+    "correctIndex": 0,
+    "hint": "Lis la fin de la phrase où figure l’expression : elle définit « passifs » par contraste avec un autre mode de fonctionnement.",
+    "explanation": "Le texte parle de « dispositifs passifs capables de maintenir une fraîcheur relative sans énergie mécanique », puis les oppose aussitôt à la climatisation électrique. « Passif » signifie donc qui agit par la conception même du bâti, sans apport d’énergie mécanique ou électrique.",
+    "shortMethod": "Un adjectif technique s’éclaire souvent par l’opposition explicite construite dans la même phrase ou la phrase suivante.",
+    "passageEvidence": "« des dispositifs passifs capables de maintenir une fraîcheur relative sans énergie mécanique »",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Définition attribuée au terme opposé",
+        "explanation": "Rejeter de la chaleur dans la rue caractérise la climatisation électrique, que le texte oppose justement aux dispositifs passifs."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-hors-texte",
+        "label": "Glissement vers le sens courant de « passif »",
+        "explanation": "En architecture, « passif » ne signifie pas « abandonné » ou « inactif », mais « fonctionnant sans machine ni énergie mécanique »."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-160",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-point-de-vue",
+    "difficulty": 3,
+    "passageId": "PASS-TR-39",
+    "prompt": "Quelle attitude l’auteur adopte-t-il face à la climatisation électrique dans l’ensemble du texte ?",
+    "choices": [
+      "Il la défend comme la seule solution réaliste dans les métropoles denses modernes.",
+      "Il en dénonce les effets sans jamais reconnaître qu’elle puisse rester utile dans certains cas.",
+      "Il l’ignore afin de se concentrer uniquement sur l’histoire des architectures anciennes.",
+      "Il souligne son effet pervers sur la chaleur urbaine et appelle à réduire notre dépendance à son égard, sans exclure tout recours aux équipements mécaniques.",
+      "Il estime qu’elle suffit à compenser l’absence de fraîcheur nocturne due au bitume et au béton."
+    ],
+    "correctIndex": 3,
+    "hint": "Compare le premier paragraphe (l’effet sur l’îlot de chaleur) avec les formulations prudentes du dernier paragraphe (« avant de recourir », « réduire nettement leur dépendance »).",
+    "explanation": "L’auteur critique l’effet contre-productif de la climatisation sur l’îlot de chaleur urbain, mais emploie en conclusion des termes mesurés : concevoir le bâtiment selon le climat « avant de recourir aux équipements mécaniques » et « réduire nettement leur dépendance à la climatisation ». Il ne prône donc pas son abolition absolue, contrairement au choix B.",
+    "shortMethod": "Les verbes de mesure (« avant de », « réduire la dépendance ») signalent une critique pragmatique plutôt qu’une interdiction absolue.",
+    "passageEvidence": "« la climatisation électrique, en rejetant de la chaleur dans la rue, aggrave l’îlot de chaleur urbain qu’elle prétend combattre » ; « concevoir d’abord le bâtiment en fonction du climat local, de l’orientation solaire et des courants d’air, avant de recourir aux équipements mécaniques » ; « réduire nettement leur dépendance à la climatisation »",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Réduction de la dépendance durcie en rejet absolu",
+        "explanation": "L’auteur parle de concevoir le bâtiment « avant de recourir aux équipements mécaniques » et de « réduire nettement » la dépendance, pas de bannir totalement la climatisation."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Position de l’auteur inversée",
+        "explanation": "L’auteur cherche au contraire à limiter le recours à la climatisation en raison de son impact sur l’îlot de chaleur urbain."
+      }
+    ]
   }
 ]

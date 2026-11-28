@@ -2470,5 +2470,625 @@
         "explanation": "La maîtrise technique ne suffit pas pour un poste de chef de projet : elle ne compense pas un risque avéré de conflit avec une équipe junior déjà sous tension."
       }
     ]
+  },
+  {
+    "id": "TR-RAIS-101",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-hypothese-implicite",
+    "difficulty": 1,
+    "prompt": "« Pour alléger les cartables, le collège a remplacé quatre manuels papier par une tablette numérique de 450 grammes. Les élèves porteront donc moins de poids sur le dos chaque matin. »\n\nSur quelle hypothèse implicite repose ce raisonnement ?",
+    "choices": [
+      "La tablette numérique distribuée par le collège pèse 450 grammes.",
+      "Les élèves ne transportent ni cahiers ni trousse dans leur cartable.",
+      "Les quatre manuels papier remplacés pesaient ensemble plus que la tablette et ses accessoires éventuels.",
+      "Les tablettes numériques coûtent moins cher à l’établissement que l’achat de manuels papier.",
+      "Tous les enseignants utilisent la tablette numérique à chaque heure de cours."
+    ],
+    "correctIndex": 2,
+    "hint": "Compare ce que l’on retire du cartable et ce que l’on y ajoute : quelle condition rend le bilan plus léger ?",
+    "explanation": "Pour conclure que le cartable est moins lourd, il faut supposer que les quatre manuels retirés pesaient davantage que la tablette (avec son étui ou son chargeur éventuel). Si ces manuels pesaient moins de 450 grammes au total, la conclusion tomberait. Dire que la tablette pèse 450 grammes ne fait que répéter la prémisse, tandis qu’exclure tout cahier ou trousse va bien au-delà de ce dont l’argument a besoin ; le coût ou l’usage en classe sont hors sujet par rapport au poids.",
+    "shortMethod": "Teste la négation d’une hypothèse : si la nier détruit la conclusion, tu tiens le maillon implicite.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Prémisse répétée",
+        "explanation": "Tu as repris un fait déjà écrit dans l’énoncé : une hypothèse implicite est par définition non dite."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-extrapolation",
+        "label": "Condition trop forte",
+        "explanation": "L’argument n’exige pas que le cartable soit vide par ailleurs ; il suffit que ce qui est retiré pèse plus que ce qui est ajouté."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-102",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-conclusion",
+    "difficulty": 1,
+    "prompt": "« Lorsqu’ils composent leur repas sans plateau, les convives ne prennent que les plats qu’ils peuvent porter à la main, ce qui limite les portions superflues. De plus, les deux sites pilotes qui ont retiré leurs plateaux ont vu leurs déchets alimentaires chuter de 22 % en deux mois. Il convient donc de généraliser le service sans plateau à l’ensemble des restaurants du groupe. »\n\nQuelle est la conclusion principale de ce raisonnement ?",
+    "choices": [
+      "Il faut étendre le service sans plateau à tous les restaurants du groupe.",
+      "Les deux sites pilotes ont réduit leurs déchets alimentaires de 22 % en deux mois.",
+      "Le service sans plateau limite les portions superflues prises par les convives.",
+      "Les convives préfèrent manger dans un restaurant sans plateau.",
+      "Le groupe réduira son budget alimentaire global de 22 % dès l’an prochain."
+    ],
+    "correctIndex": 0,
+    "hint": "Repère l’énoncé introduit par « donc » que les deux constats précédents servent à appuyer.",
+    "explanation": "Le connecteur « donc » introduit directement la recommandation défendue par l’auteur : généraliser le service sans plateau à tous les restaurants du groupe. La limitation des portions et la baisse de 22 % sur les sites pilotes sont des prémisses qui justifient cette recommandation. Affirmer que les convives préfèrent cette formule ou que le budget baissera de 22 % extrapole au-delà du texte.",
+    "shortMethod": "Demande-toi quelle phrase les autres cherchent à prouver : les constats factuels sont des prémisses, la recommandation finale est la conclusion.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Prémisse chiffrée prise pour la conclusion",
+        "explanation": "Tu as retenu le résultat des sites pilotes, alors qu’il sert de preuve pour justifier la généralisation."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "raisonnement-extrapolation",
+        "label": "Projection absente de l’argument",
+        "explanation": "L’énoncé parle d’une baisse de 22 % des déchets alimentaires, jamais d’une baisse équivalente du budget global."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-103",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "difficulty": 1,
+    "prompt": "« Tout stagiaire qui utilise le four à haute température doit avoir validé le module de sécurité. Or aucun inscrit du cours débutant n’a validé le module de sécurité. »\n\nLaquelle des propositions suivantes peut-on déduire avec certitude ?",
+    "choices": [
+      "Tout stagiaire ayant validé le module de sécurité utilise le four à haute température.",
+      "Tous les inscrits du cours avancé utilisent le four à haute température.",
+      "Seuls les inscrits du cours avancé peuvent valider le module de sécurité.",
+      "Le cours débutant n’aborde aucune consigne de sécurité.",
+      "Aucun inscrit du cours débutant n’utilise le four à haute température."
+    ],
+    "correctIndex": 4,
+    "hint": "Si utiliser le four exige d’avoir validé le module, que peut-on dire de quelqu’un qui ne l’a pas validé ?",
+    "explanation": "La règle pose « Four → Module validé », dont la contraposée certaine est « Module non validé → Pas de four ». Puisqu’aucun inscrit du cours débutant n’a validé le module, aucun d’eux n’utilise le four à haute température. Dire que tout titulaire du module utilise le four inverse l’implication, et toute affirmation sur le cours avancé ou le contenu du cours débutant ajoute des informations absentes de l’énoncé.",
+    "shortMethod": "De « si A alors B » et « non B », tu déduis toujours « non A » par contraposée.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Implication inversée",
+        "explanation": "Tu as lu « utiliser le four exige le module » comme « avoir le module entraîne l’usage du four », ce qui n’est pas garanti."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "raisonnement-extrapolation",
+        "label": "Inférence abusive sur le contenu du cours",
+        "explanation": "Ne pas avoir validé le module spécifique n’implique pas que le cours débutant ignore toute consigne de sécurité."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-104",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-faille",
+    "difficulty": 1,
+    "prompt": "« Si la municipalité ne construit pas un nouveau parking souterrain place des Halles, les commerces du centre-ville fermeront les uns après les autres. Puisque personne ne souhaite la mort des commerces locaux, il n’existe aucune autre option que de creuser ce parking. »\n\nQuelle faille caractérise le mieux ce raisonnement ?",
+    "choices": [
+      "Il attaque la bonne foi des opposants au lieu d’examiner leurs arguments.",
+      "Il enferme le débat dans deux issues extrêmes en écartant toute autre solution possible.",
+      "Il se contredit en affirmant à la fois que les commerces vont fermer et qu’ils vont survivre.",
+      "Il généralise la situation de toute la ville à partir d’un seul commerce.",
+      "Il confond un pourcentage de fréquentation avec un nombre absolu de clients."
+    ],
+    "correctIndex": 1,
+    "hint": "Vérifie s’il n’existe vraiment que deux scénarios : creuser ce parking ou voir tous les commerces fermer.",
+    "explanation": "L’auteur présente la construction du parking souterrain comme l’unique moyen d’éviter la fermeture des commerces, sans envisager d’alternatives (navettes, réorganisation du stationnement existant, horaires adaptés) : c’est un faux dilemme. Il n’y a ni attaque personnelle, ni contradiction interne, ni exemple unique généralisé, ni confusion entre pourcentage et valeur absolue.",
+    "shortMethod": "Face à un « pas d’autre option », demande-toi si des solutions intermédiaires ont été arbitrairement écartées (faux dilemme).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-extrapolation",
+        "label": "Sophisme mal identifié",
+        "explanation": "Tu as cherché une attaque personnelle, alors que l’auteur ne vise aucun adversaire précis : il restreint abusivement les choix possibles."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-105",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-jugement",
+    "difficulty": 1,
+    "prompt": "À deux heures d’une présentation commerciale décisive devant un prospect majeur, un responsable produit découvre qu’une fonctionnalité secondaire de l’application plante occasionnellement. Le développeur estime qu’un correctif complet demande quatre heures, mais qu’il peut désactiver proprement cette option secondaire en dix minutes sans affecter le cœur de la démonstration.\n\nQuelle décision est la mieux fondée dans cette situation ?",
+    "choices": [
+      "Lancer immédiatement le correctif de quatre heures et retarder la démonstration d’autant.",
+      "Annuler la présentation à la dernière minute afin de ne présenter qu’une version parfaite.",
+      "Laisser l’option secondaire active en espérant qu’elle ne plantera pas devant le prospect.",
+      "Désactiver proprement l’option secondaire pour sécuriser la démonstration du cœur du produit, puis déployer le correctif complet après la présentation.",
+      "Renoncer à toute démonstration en direct et ne montrer que des diapositives statiques."
+    ],
+    "correctIndex": 3,
+    "hint": "Compare le risque de chaque option au regard du délai disponible (deux heures) et de l’enjeu principal.",
+    "explanation": "Désactiver proprement l’option secondaire en dix minutes élimine le risque de plantage tout en préservant l’essentiel de la démonstration à l’heure prévue. Lancer un correctif de quatre heures fait manquer la séance, annuler gaspille une occasion décisive pour un détail mineur, compter sur la chance expose à un incident évitable, et renoncer au direct affaiblit inutilement la présentation alors que le cœur du produit fonctionne.",
+    "shortMethod": "En gestion d’urgence, privilégie l’action rapide et réversible qui protège l’objectif principal sans compromettre l’échéance.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "raisonnement-extrapolation",
+        "label": "Pari inutile sur un risque évitable",
+        "explanation": "Tu as pris un risque gratuit sur une présentation décisive alors qu’une solution propre de dix minutes neutralise le problème."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-106",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-renforcer",
+    "difficulty": 2,
+    "prompt": "« Un réseau de cafétérias universitaires a affiché l’empreinte carbone à côté du prix de chaque plat pendant un trimestre. Sur la période, la part des repas végétariens commandés est passée de 24 % à 35 %. La direction conclut que cet affichage a incité les étudiants à modifier leurs choix alimentaires. »\n\nQuelle information renforcerait le plus cette conclusion ?",
+    "choices": [
+      "Dans un sondage national, la majorité des étudiants se déclarent sensibles aux questions climatiques.",
+      "Au début du même trimestre, le prix des plats à base de viande a augmenté de 15 % dans ces cafétérias.",
+      "Durant deux semaines où l’affichage a été temporairement retiré pour refonte graphique, la part des repas végétariens est redescendue à 25 % malgré une carte et des tarifs inchangés.",
+      "Les étiquettes affichant l’empreinte carbone ont été imprimées sur du papier certifié recyclé.",
+      "Le nombre total de repas servis par le réseau a progressé de 5 % par rapport à l’année précédente."
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche un fait qui prouve que la hausse suit bien la présence de l’affichage et non une autre évolution du trimestre.",
+    "explanation": "Si le retrait temporaire de l’affichage fait aussitôt retomber la part végétarienne à 25 % à carte et prix constants, le lien causal entre l’affichage et le comportement des étudiants est fortement confirmé. Un sondage national ne prouve rien sur l’effet concret des étiquettes, la hausse du prix de la viande affaiblirait au contraire la thèse en offrant une autre cause, et le papier recyclé ou le volume global de repas n’ont aucun effet sur la part végétarienne.",
+    "shortMethod": "Montrer qu’un effet disparaît quand on retire la cause présumée est l’une des preuves les plus solides d’un lien causal.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-extrapolation",
+        "label": "Opinion générale prise pour une preuve d’effet",
+        "explanation": "Se déclarer sensible au climat dans un sondage ne démontre pas que c’est précisément cet affichage qui a fait évoluer les commandes."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Élément allant dans le sens inverse",
+        "explanation": "Tu as choisi un facteur confondant qui affaiblit la conclusion (la hausse du prix de la viande expliquerait le report) au lieu de la renforcer."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-107",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-affaiblir-objection",
+    "difficulty": 2,
+    "prompt": "« Depuis que notre cabinet d’ingénierie filtre les candidatures par un test technique en ligne avant tout entretien, la part de jeunes recrues qui valident leur période d’essai est passée de 72 % à 89 %. Ce test sélectionne donc mieux les profils adaptés à nos postes. »\n\nQuelle objection affaiblit le plus ce raisonnement ?",
+    "choices": [
+      "À la même date, le cabinet a instauré un parrainage intensif des nouveaux arrivants et assoupli les critères de validation de la période d’essai.",
+      "Plusieurs candidats choisissent de passer le test technique en ligne durant le week-end.",
+      "Le test technique en ligne dure quarante-cinq minutes et comprend des exercices pratiques.",
+      "Le cabinet a réduit ses dépenses d’annonces de recrutement sur la même période.",
+      "D’autres cabinets d’ingénierie utilisent également des tests techniques avant entretien."
+    ],
+    "correctIndex": 0,
+    "hint": "Cherche un changement simultané qui peut expliquer à lui seul la hausse du taux de validation de la période d’essai.",
+    "explanation": "Si un meilleur accompagnement et des critères de validation plus souples ont été introduits exactement en même temps que le test, la hausse de 72 % à 89 % peut venir de ces mesures plutôt que d’une meilleure sélection initiale. Le jour de passage du test, sa durée, les dépenses d’annonces ou les pratiques des concurrents ne remettent pas en cause le lien entre le test et le taux de validation.",
+    "shortMethod": "Pour affaiblir une attribution causale « après A, B a augmenté », repère un autre changement intervenu au même moment qui explique B.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "raisonnement-extrapolation",
+        "label": "Détail sans lien avec la qualité des recrues",
+        "explanation": "Dépenser moins en annonces n’explique pas pourquoi les recrues embauchées valident plus souvent leur période d’essai."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-108",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-raisonnement-parallele",
+    "difficulty": 2,
+    "prompt": "« Les patients qui consultent le plus souvent un cardiologue présentent un risque d’infarctus plus élevé que la moyenne. Pour réduire le risque d’infarctus, il faudrait donc consulter moins souvent un cardiologue. »\n\nQuel raisonnement présente la même erreur de logique ?",
+    "choices": [
+      "Depuis que la commune a repeint ses passages piétons, les ventes de parapluies ont augmenté ; la peinture favorise donc la pluie.",
+      "Tous les membres du conseil d’administration reçoivent le rapport financier ; or Nadia siège au conseil, elle le reçoit donc.",
+      "Ce rapport sur la pollution sonore ne vaut rien, car son auteur habite lui-même une rue très bruyante.",
+      "Les navires qui embarquent le plus de gilets de sauvetage transportent le plus grand nombre de passagers ; pour limiter l’affluence à bord, il suffirait donc de réduire le stock de gilets de sauvetage.",
+      "Neuf clients sur dix qui ont répondu à notre enquête sur internet sont satisfaits ; l’ensemble de notre clientèle est donc satisfaite."
+    ],
+    "correctIndex": 3,
+    "hint": "Repère dans quel sens joue la vraie cause : est-ce la consultation qui crée le risque, ou le risque qui amène à consulter ?",
+    "explanation": "L’argument inverse la cause et l’effet : c’est le risque cardiaque élevé qui conduit à consulter davantage, et non l’inverse ; vouloir agir sur la conséquence pour réduire la cause est absurde. Le raisonnement sur les gilets de sauvetage commet exactement la même inversion : le nombre de passagers détermine le nombre de gilets, pas l’inverse. Les autres choix illustrent respectivement une simple coïncidence temporelle, une déduction valide, une attaque personnelle et un biais d’échantillonnage.",
+    "shortMethod": "Pour un raisonnement parallèle, identifie le mécanisme précis de la faille (ici, inversion cause-effet) avant de lire les cinq options.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Coïncidence temporelle confondue avec causalité inversée",
+        "explanation": "Entre la peinture des passages piétons et la pluie, il n’y a aucun lien causal dans aucun sens, alors que dans l’énoncé le lien existe bien mais en sens inverse."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-109",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "difficulty": 2,
+    "prompt": "Cinq dossiers (Alpha, Bêta, Gamma, Delta et Epsilon) doivent être audités du lundi au vendredi, à raison d’un dossier par jour.\n• Gamma est audité exactement deux jours après Alpha.\n• Delta est audité immédiatement avant Epsilon.\n• Alpha n’est pas audité le lundi.\n\nQuel dossier est audité le jeudi ?",
+    "choices": [
+      "Alpha",
+      "Bêta",
+      "Gamma",
+      "Delta",
+      "Epsilon"
+    ],
+    "correctIndex": 1,
+    "hint": "Commence par placer le couple (Alpha, Gamma) selon les jours encore possibles, puis cherche où loger le bloc consécutif (Delta, Epsilon).",
+    "explanation": "Alpha n’étant pas le lundi (jour 1), le couple (Alpha, Gamma) avec deux jours d’écart ne peut occuper que (mardi, jeudi) ou (mercredi, vendredi). Si Alpha est mardi et Gamma jeudi, les jours restants (lundi, mercredi, vendredi) sont tous isolés : impossible d’y placer le bloc consécutif (Delta, Epsilon). Il faut donc placer Alpha mercredi et Gamma vendredi, ce qui force Delta lundi, Epsilon mardi et laisse le jeudi à Bêta.",
+    "shortMethod": "Dans un ordonnancement, teste d’abord la contrainte la plus rigide (l’écart fixe) puis vérifie où les blocs consécutifs peuvent encore tenir.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "raisonnement-extrapolation",
+        "label": "Placement oubliant le bloc consécutif",
+        "explanation": "Tu as placé Alpha mardi et Gamma jeudi sans vérifier qu’il ne restait plus deux jours consécutifs pour Delta et Epsilon."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Oubli de l’exclusion du lundi pour Alpha",
+        "explanation": "Delta ne peut se trouver le jeudi que si l’on place Alpha le lundi et Gamma le mercredi, ce que la troisième condition interdit."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-110",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-explication-paradoxe",
+    "difficulty": 2,
+    "prompt": "En un an, une compagnie maritime assurant des traversées insulaires a transporté 15 % de passagers supplémentaires. Pourtant, le taux moyen de remplissage de ses navires a chuté de 78 % à 64 % sur la même période.\n\nQuel fait explique le mieux ce résultat apparemment contradictoire ?",
+    "choices": [
+      "La compagnie a retiré deux anciens navires du service sans les remplacer.",
+      "Le prix moyen d’une traversée est resté strictement identique sur toute l’année.",
+      "La ponctualité des départs s’est nettement améliorée grâce à une nouvelle organisation portuaire.",
+      "La fréquentation des traversées reste plus élevée en été qu’en hiver, comme les années précédentes.",
+      "La compagnie a mis en service des navires plus grands et multiplié les traversées quotidiennes, accroissant sa capacité totale bien plus vite que le trafic."
+    ],
+    "correctIndex": 4,
+    "hint": "Rappelle-toi qu’un taux de remplissage est un rapport : passagers transportés divisés par le nombre total de places offertes.",
+    "explanation": "Le taux de remplissage rapporte le nombre de passagers à la capacité totale offerte. Si la capacité (taille des navires et nombre de rotations) a augmenté beaucoup plus que 15 %, le dénominateur grandit plus vite que le numérateur et le taux moyen baisse malgré la hausse du trafic. Retirer des navires aggraverait le paradoxe, et ni les tarifs stables, ni la ponctualité, ni une saisonnalité déjà existante ne rendent compte de cette chute.",
+    "shortMethod": "Quand un volume augmente mais qu’un taux baisse, regarde immédiatement ce qui a fait gonfler le dénominateur.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Mécanisme inversé",
+        "explanation": "Retirer des navires réduirait la capacité offerte et ferait au contraire monter le taux de remplissage, ce qui accentuerait le paradoxe."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-111",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-affaiblir-objection",
+    "difficulty": 2,
+    "prompt": "« Installer des ruches d’abeilles domestiques sur les toits des immeubles de bureaux permet d’accroître la biodiversité des pollinisateurs en ville, car chaque ruche introduit des dizaines de milliers d’insectes pollinisateurs supplémentaires dans le quartier. »\n\nQuelle objection affaiblit le plus cet argument ?",
+    "choices": [
+      "L’entretien d’une ruche sur un toit nécessite le passage régulier d’un apiculteur qualifié.",
+      "Le goût du miel récolté en ville varie fortement selon les essences plantées dans le quartier.",
+      "La forte densité d’abeilles domestiques entre en compétition pour le nectar et le pollen avec les espèces d’abeilles sauvages locales, ce qui réduit la diversité des espèces présentes.",
+      "Certains salariés travaillant dans ces immeubles redoutent les piqûres lorsqu’ils déjeunent en terrasse.",
+      "Les ruches produisent généralement davantage de miel lorsqu’elles sont proches d’un grand parc."
+    ],
+    "correctIndex": 2,
+    "hint": "Distingue le nombre total d’insectes d’une même espèce et la biodiversité (variété des espèces).",
+    "explanation": "L’argument confond quantité d’individus d’une seule espèce et diversité des espèces. Montrer que l’afflux d’abeilles domestiques prive les abeilles sauvages de ressources et fait reculer le nombre d’espèces détruit directement la conclusion sur la biodiversité. Les coûts d’entretien, le goût du miel, la crainte des piqûres ou la proximité d’un parc ne disent rien de l’effet sur la biodiversité.",
+    "shortMethod": "Attaque le pont précis entre la prémisse et la conclusion : ici, plus d’individus d’une espèce peut nuire à la variété des espèces.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "raisonnement-extrapolation",
+        "label": "Inconvénient pratique hors cible",
+        "explanation": "La crainte des piqûres est un argument contre les ruches en entreprise, mais elle ne contredit en rien la thèse précise sur la biodiversité."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-112",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-hypothese-implicite",
+    "difficulty": 2,
+    "prompt": "« Notre compagnie d’assurance accorde désormais une remise de 10 % sur la prime annuelle aux assurés qui installent une serrure connectée certifiée, car ce dispositif réduit le nombre de cambriolages. Cette offre commerciale améliorera donc la rentabilité de notre portefeuille habitation. »\n\nSur quelle hypothèse implicite repose nécessairement ce raisonnement ?",
+    "choices": [
+      "Les économies d’indemnisation obtenues grâce à la baisse des cambriolages dépasseront le manque à gagner lié à la remise de 10 %.",
+      "Les serrures connectées certifiées empêchent la totalité des cambriolages dans les logements équipés.",
+      "La remise de 10 % est réservée aux seuls assurés qui installent une serrure certifiée.",
+      "Les assurés achètent leur serrure connectée auprès d’un fournisseur partenaire de la compagnie.",
+      "L’ensemble des assurés habitation de la compagnie s’équiperont d’une serrure connectée dès la première année."
+    ],
+    "correctIndex": 0,
+    "hint": "La mesure réduit à la fois les recettes (remise) et les dépenses (indemnisations) : que faut-il pour que le solde soit positif ?",
+    "explanation": "La rentabilité dépend de l’écart entre recettes et coûts : accorder une remise de 10 % baisse les primes encaissées, donc l’opération n’est rentable que si la baisse des indemnisations compense et dépasse cette remise. Exiger zéro cambriolage ou une adoption par 100 % des assurés est beaucoup trop fort ; rappeler la condition de certification répète la prémisse, et l’identité du fournisseur est hors sujet.",
+    "shortMethod": "Quand une conclusion porte sur la rentabilité ou le solde net, l’hypothèse manquante compare toujours le gain attendu au coût de la mesure.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-extrapolation",
+        "label": "Exigence absolue inutile",
+        "explanation": "Il n’est pas nécessaire d’éliminer 100 % des cambriolages : une réduction partielle suffit si elle économise plus que les 10 % de remise."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Prémisse reformulée",
+        "explanation": "Cette phrase ne fait que répéter une condition déjà explicite dans l’énoncé."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-113",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-conclusion",
+    "difficulty": 2,
+    "prompt": "« On affirme souvent qu’une petite ligne ferroviaire rurale ne peut jamais être rentable parce que ses recettes de billetterie ne couvrent pas ses frais d’exploitation. Certes, le bilan comptable direct de la ligne est déficitaire. Toutefois, en évitant l’élargissement d’une route nationale saturée et en réduisant les coûts liés aux accidents et aux embouteillages, la ligne génère pour la collectivité un gain nettement supérieur à son déficit d’exploitation. Il serait donc erroné de juger son utilité économique à ses seules recettes de billetterie. »\n\nQuel rôle joue la phrase « Certes, le bilan comptable direct de la ligne est déficitaire » dans ce raisonnement ?",
+    "choices": [
+      "Elle constitue l’argument principal en faveur du maintien de la ligne ferroviaire.",
+      "Elle énonce la conclusion finale que l’auteur cherche à démontrer.",
+      "Elle contredit l’idée que la ligne procure un gain global à la collectivité.",
+      "Elle concède un fait avancé par les détracteurs afin de montrer qu’il ne suffit pas à fonder leur jugement.",
+      "Elle prouve que le prix des billets de cette ligne a été fixé trop bas."
+    ],
+    "correctIndex": 3,
+    "hint": "Observe le couple de connecteurs « Certes, … Toutefois, … » pour repérer la fonction de cette phrase.",
+    "explanation": "Introduite par « Certes » et aussitôt nuancée par « Toutefois », cette phrase accorde le constat comptable des opposants pour mieux en limiter la portée : ce déficit direct ne suffit pas à juger l’utilité économique globale, qui est la vraie conclusion finale. Elle ne sert donc ni de preuve directe pour la ligne, ni de conclusion, et ne contredit pas le gain collectif élargi ; la question du tarif des billets est absente du texte.",
+    "shortMethod": "« Certes X, toutefois Y » signale toujours une concession : l’auteur admet X pour montrer que Y l’emporte.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Concession prise pour la conclusion",
+        "explanation": "La conclusion arrive après « donc » à la fin du texte ; la phrase en « Certes » n’est qu’un point concédé à la thèse adverse."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-114",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-renforcer",
+    "difficulty": 2,
+    "prompt": "« Lors de fouilles dans une cité portuaire antique, des archéologues ont découvert de nombreuses amphores d’huile originaires d’une île éloignée, datées du IIe siècle. Ils en concluent que cette cité importait directement son huile par voie maritime depuis cette île. »\n\nQuelle découverte renforcerait le plus cette conclusion ?",
+    "choices": [
+      "Des amphores identiques ont également été retrouvées dans plusieurs villes intérieures situées le long d’une route terrestre voisine.",
+      "Des registres douaniers du IIe siècle retrouvés dans le port mentionnent des navires immatriculés sur cette île déchargeant régulièrement des cargaisons d’huile.",
+      "Les amphores de cette région étaient fréquemment réutilisées vides par des marchands locaux pour stocker des céréales.",
+      "L’île en question produisait également du vin et de la vaisselle fine dès le Ier siècle.",
+      "Les quais de la cité portuaire pouvaient accueillir des navires de fort tonnage."
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche un indice qui établit à la fois le transport maritime direct depuis l’île et le contenu d’huile, sans intermédiaire.",
+    "explanation": "Des registres douaniers attestant l’arrivée régulière de navires de l’île chargés d’huile confirment directement l’importation maritime sans intermédiaire, écartant le commerce terrestre ou la simple réutilisation d’amphores vides. Retrouver les mêmes amphores sur une route terrestre ou savoir qu’elles étaient réutilisées affaiblirait plutôt la conclusion ; la production d’autres biens ou la taille des quais ne prouvent aucun lien avec cette île.",
+    "shortMethod": "Un bon élément de renforcement ferme les explications alternatives (intermédiaire, réutilisation) et confirme directement le lien visé.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "raisonnement-extrapolation",
+        "label": "Condition de possibilité trop faible",
+        "explanation": "Pouvoir accueillir de grands navires rend le commerce maritime possible, mais ne prouve aucunement un trafic direct avec cette île précise."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-115",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-jugement",
+    "difficulty": 2,
+    "prompt": "Un atelier d’usinage dispose d’un budget exceptionnel de 45 000 € pour l’année. Il fait face à deux problèmes : la machine M1 subit de petites pannes fréquentes qui coûtent 18 000 € par an, et sa remise à neuf coûte 25 000 € ; la machine M2 fonctionne normalement aujourd’hui mais son variateur approche de sa fin de vie, et sa rupture entraînerait trois semaines d’arrêt complet pour un coût estimé à 140 000 €, alors qu’un remplacement préventif coûte 35 000 €.\n\nQuelle affectation du budget est la mieux fondée ?",
+    "choices": [
+      "Remettre à neuf M1 dès cette année et reporter M2 à l’an prochain, car M2 ne présente encore aucune panne.",
+      "Partager le budget en deux parts égales de 22 500 € entre M1 et M2 afin de traiter les deux machines à parité.",
+      "Conserver les 45 000 € en réserve pour couvrir les pertes si M2 venait à tomber en panne.",
+      "Réduire de moitié la cadence de production de l’atelier toute l’année pour limiter l’usure des deux machines.",
+      "Remplacer en priorité le variateur de M2 pour 35 000 € afin d’écarter le risque d’arrêt majeur, et consacrer les 10 000 € restants à des réparations ciblées sur M1 en attendant le budget suivant."
+    ],
+    "correctIndex": 4,
+    "hint": "Compare la gravité des deux risques (18 000 € contre 140 000 €) et vérifie ce que les 45 000 € permettent réellement de financer.",
+    "explanation": "Le budget de 45 000 € ne permet pas de financer les deux opérations (60 000 € au total), mais il suffit à neutraliser le risque critique sur M2 (140 000 € de pertes potentielles pour 35 000 €) tout en gardant 10 000 € pour limiter les pannes de M1. Prioriser M1 laisse l’atelier exposé à un arrêt catastrophique, couper le budget en deux parts de 22 500 € ne finance complètement aucune des deux opérations, garder 45 000 € en réserve ne couvrirait pas un tiers du sinistre de M2, et diviser la cadence par deux détruirait inutilement le chiffre d’affaires.",
+    "shortMethod": "Dans un arbitrage sous contrainte budgétaire, couvre d’abord le risque critique disproportionné et vérifie que la solution choisie est financièrement réalisable.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-extrapolation",
+        "label": "Biais du présent (problème visible préféré au risque majeur)",
+        "explanation": "Tu as traité la panne déjà visible sur M1 en négligeant un risque presque huit fois plus coûteux sur M2."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-extrapolation",
+        "label": "Compromis inefficace",
+        "explanation": "22 500 € ne suffisent ni pour M1 (25 000 €) ni pour M2 (35 000 €) : diviser également empêche de résoudre le moindre problème en entier."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-116",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-raisonnement-parallele",
+    "difficulty": 3,
+    "prompt": "« Un dossier de bourse est automatiquement prioritaire si le candidat réside en zone rurale ou s’il justifie d’une mention Très Bien. Or le dossier de Lucas ne mentionne pas de résidence en zone rurale. Il ne sera donc pas automatiquement prioritaire. »\n\nQuel raisonnement présente la même faille logique ?",
+    "choices": [
+      "L’alarme du laboratoire se déclenche dès qu’une fenêtre s’ouvre ou que la température dépasse 30 °C. Comme toutes les fenêtres sont fermées, l’alarme ne se déclenchera pas.",
+      "Pour entrer en salle blanche, il faut porter une combinaison et un masque. Or Nadia ne porte pas de combinaison ; elle ne peut donc pas entrer.",
+      "Un billet est remboursé si le train est annulé ou retardé de plus de deux heures. Ce billet n’a pas été remboursé ; le train n’a donc été ni annulé ni retardé de plus de deux heures.",
+      "Si la chaussée est verglacée, le bus roule au pas. Or le bus roule au pas ; la chaussée est donc verglacée.",
+      "L’abonnement annuel donne accès à la piscine ou à la patinoire. Comme Paul va à la piscine, il n’a pas accès à la patinoire."
+    ],
+    "correctIndex": 0,
+    "hint": "Repère la structure exacte : « si A ou B, alors C ; or non A ; donc non C ». Quel choix oublie lui aussi la seconde condition suffisante ?",
+    "explanation": "L’argument part d’une règle à deux conditions suffisantes séparées par « ou » (A ou B → C), constate l’absence de A et conclut à tort « non C », alors que B (la mention Très Bien) peut suffire. L’alarme du laboratoire reproduit exactement ce défaut : des fenêtres fermées n’empêchent pas la température de dépasser 30 °C. La salle blanche repose sur un « et » (déduction valide), le billet de train applique une contraposée valide, le bus inverse une implication simple, et la piscine confond « ou » inclusif et exclusif sur le résultat.",
+    "shortMethod": "Lorsque la règle dit « si A ou B, alors C », l’absence de A ne permet jamais de conclure « non C » tant que B reste possible.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Confusion entre « et » et « ou »",
+        "explanation": "Dans la salle blanche, les deux conditions sont réunies par « et » : l’absence d’une seule suffit bien à interdire l’entrée, le raisonnement est donc valide."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Contraposée valide prise pour une faille",
+        "explanation": "Pour le train, on part de « non C » (non remboursé), ce qui implique bien « non A et non B » : ce raisonnement est valide."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-117",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-affaiblir-objection",
+    "difficulty": 3,
+    "prompt": "« Depuis l’introduction d’un test sanguin capable de détecter une maladie chronique trois ans avant l’apparition des premiers symptômes, la durée moyenne de vie des patients après le diagnostic est passée de 6 ans à 9 ans. Ce dépistage précoce prolonge donc de trois ans la vie des malades. »\n\nQuelle information affaiblit le plus cette conclusion ?",
+    "choices": [
+      "Le nouveau test sanguin coûte nettement plus cher que l’examen clinique pratiqué auparavant.",
+      "Une partie des patients éligibles refuse de passer le test par crainte de recevoir un diagnostic anxiogène.",
+      "L’âge moyen au décès des personnes atteintes de cette maladie n’a pas varié : le test se borne à avancer la date du diagnostic de trois ans sans retarder l’issue.",
+      "Cette maladie chronique touche principalement des personnes âgées de plus de soixante ans.",
+      "Le laboratoire qui commercialise le test a financé des conférences d’information auprès des médecins."
+    ],
+    "correctIndex": 2,
+    "hint": "Demande-toi ce qui arrive à la durée mesurée « après le diagnostic » si l’on déclenche le chronomètre trois ans plus tôt sans changer la date de fin.",
+    "explanation": "Si l’âge moyen au décès reste inchangé, le gain apparent de 6 à 9 ans vient uniquement du fait que la maladie est repérée trois ans plus tôt : on a allongé la période connue de maladie, pas la vie elle-même (biais d’avance au diagnostic). Le coût du test, le refus de certains patients, l’âge moyen d’apparition ou le financement de conférences ne remettent pas en cause la signification du passage de 6 à 9 ans.",
+    "shortMethod": "Quand un dépistage plus précoce augmente la « survie après diagnostic », vérifie toujours que le point de départ du calcul n’a pas simplement été avancé.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-extrapolation",
+        "label": "Limite de déploiement sans effet sur le chiffre cité",
+        "explanation": "Le fait que certains refusent le test n’explique pas pourquoi la durée de vie après diagnostic passe de 6 à 9 ans chez ceux qui sont diagnostiqués."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "raisonnement-extrapolation",
+        "label": "Soupçon d’intérêt substitué à une réfutation",
+        "explanation": "L’existence d’un financement commercial ne démontre pas à elle seule que l’effet médical annoncé est faux."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-118",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-faille",
+    "difficulty": 3,
+    "prompt": "« Notre groupe a déjà investi 14 millions d’euros en trois ans dans le développement de ce logiciel interne. Or une solution du marché, immédiatement disponible, coûte 2 millions d’euros et offre de meilleures performances, alors qu’il faudrait encore 5 millions d’euros pour achever notre logiciel. Abandonner notre projet maintenant nous ferait perdre les 14 millions déjà dépensés ; il faut donc investir les 5 millions supplémentaires pour le terminer. »\n\nQuelle faille logique majeure entache ce raisonnement ?",
+    "choices": [
+      "Il contredit sa propre prémisse en prétendant que la solution du marché est moins performante.",
+      "Il confond une variation en pourcentage avec une variation en valeur absolue.",
+      "Il rejette la solution du marché uniquement à cause de la réputation de son éditeur.",
+      "Il omet de préciser si les 14 millions déjà dépensés avaient été validés par le conseil d’administration.",
+      "Il traite les 14 millions déjà dépensés comme une perte évitable, alors que cette somme est irrécupérable quelle que soit la décision et que seules les dépenses futures doivent être comparées."
+    ],
+    "correctIndex": 4,
+    "hint": "Une fois dépensés, les 14 millions reviennent-ils dans la caisse si le groupe dépense encore 5 millions ?",
+    "explanation": "Les 14 millions d’euros sont déjà dépensés et ne seront récupérés dans aucun des deux scénarios (biais des coûts irrécupérables). La seule comparaison rationnelle porte sur l’avenir : dépenser 2 millions pour une solution immédiate et meilleure plutôt que 5 millions pour un logiciel moins performant. Les quatre autres critiques inventent des défauts absents du texte (contradiction, pourcentage, attaque personnelle) ou sans pertinence économique (validation passée).",
+    "shortMethod": "Les sommes déjà dépensées et irrécupérables ne doivent jamais peser dans un choix : compare uniquement les coûts et bénéfices à venir.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "raisonnement-extrapolation",
+        "label": "Question de procédure hors sujet",
+        "explanation": "Que la dépense passée ait été validée ou non ne change rien : cet argent est déjà sorti et ne peut plus être sauvé en dépensant davantage."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-119",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "difficulty": 3,
+    "prompt": "Quatre candidats (Lina, Mehdi, Noé et Olga) attendent le résultat d’une unique bourse d’excellence, attribuée à un seul d’entre eux. Chacun formule une affirmation :\n• Lina : « C’est Mehdi qui obtiendra la bourse. »\n• Mehdi : « C’est Olga qui obtiendra la bourse. »\n• Noé : « Ce n’est pas moi qui obtiendrai la bourse. »\n• Olga : « Mehdi se trompe. »\nUne seule de ces quatre affirmations est vraie ; les trois autres sont fausses.\n\nQui obtient nécessairement la bourse ?",
+    "choices": [
+      "Mehdi",
+      "Noé",
+      "Olga",
+      "Lina",
+      "On ne peut pas le déterminer avec ces seules informations."
+    ],
+    "correctIndex": 1,
+    "hint": "Repère d’abord deux affirmations qui se contredisent directement : l’une des deux est forcément la seule affirmation vraie.",
+    "explanation": "Mehdi (« C’est Olga ») et Olga (« Mehdi se trompe ») s’opposent directement : l’une de ces deux phrases est nécessairement vraie et l’autre fausse. Comme une seule affirmation sur quatre est vraie, celles de Lina et de Noé sont forcément fausses. Puisque Noé dit faux en affirmant « Ce n’est pas moi », c’est nécessairement Noé qui obtient la bourse (on vérifie bien que seule Olga dit vrai, alors que tout autre lauréat rendrait deux ou trois affirmations vraies).",
+    "shortMethod": "Dans un problème de vrai/faux avec une seule phrase vraie, repère une paire contradictoire : toutes les phrases hors de cette paire sont forcément fausses.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Personne véridique confondue avec le lauréat",
+        "explanation": "Tu as peut-être identifié qu’Olga est la seule à dire la vérité, mais elle dit justement que ce n’est pas elle qui obtient la bourse."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Hypothèse non vérifiée sur les quatre phrases",
+        "explanation": "Si Mehdi obtenait la bourse, Lina, Noé et Olga diraient tous les trois la vérité, ce qui contredit la règle d’une seule affirmation vraie."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-120",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-explication-paradoxe",
+    "difficulty": 3,
+    "prompt": "Une mutuelle santé a réduit de 15 % les cotisations de ses contrats pour attirer davantage de jeunes actifs réputés peu coûteux en soins. Un an plus tard, le nombre total d’adhérents a effectivement bondi de 30 %, mais la dépense moyenne de remboursement par adhérent a nettement augmenté.\n\nQuel fait résout le mieux ce paradoxe apparent ?",
+    "choices": [
+      "La mutuelle a simplifié son formulaire d’adhésion en ligne au début de l’année.",
+      "Les tarifs des consultations médicales n’ont pas été revalorisés durant cette période.",
+      "La mutuelle a maintenu exactement le même taux de remboursement sur toutes ses garanties.",
+      "La baisse de tarif a surtout attiré des assurés ayant d’importants frais de santé prévisibles qui comparaient activement les offres, tandis que les jeunes actifs peu consommateurs de soins ont rarement changé de mutuelle.",
+      "Les anciens adhérents ont eux aussi bénéficié de la réduction de 15 % sur leur cotisation annuelle."
+    ],
+    "correctIndex": 3,
+    "hint": "Demande-toi qui a réellement réagi à la baisse de tarif : la cible espérée ou un public aux dépenses médicales plus élevées ?",
+    "explanation": "L’objectif était d’attirer des jeunes actifs peu coûteux, mais une baisse de prix attire en priorité ceux qui surveillent leur budget santé parce qu’ils prévoient des soins importants (phénomène d’antisélection) : le nombre d’adhérents grimpe tout en tirant la dépense moyenne vers le haut. Simplifier le formulaire n’explique pas la hausse du coût par adhérent, des tarifs médicaux et taux de remboursement stables rendent le paradoxe encore plus étonnant, et accorder la baisse aux anciens réduit les recettes sans augmenter les remboursements versés.",
+    "shortMethod": "Quand une offre commerciale atteint son objectif de volume mais dégrade le résultat moyen, vérifie si elle n’a pas attiré un public différent de la cible visée.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Confusion entre baisse des recettes et hausse des remboursements",
+        "explanation": "Réduire les cotisations des anciens adhérents diminue les recettes de la mutuelle, mais n’explique pas pourquoi la dépense moyenne de remboursement par adhérent a augmenté."
+      }
+    ]
   }
 ]

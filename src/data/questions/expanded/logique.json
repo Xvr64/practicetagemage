@@ -7708,5 +7708,1805 @@
         "explanation": "Le carré bleu se trouve déjà sur la diagonale montante (haut-droite) : il ne change donc pas de case."
       }
     ]
+  },
+  {
+    "id": "TR-LOG-101",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 1,
+    "prompt": "Double série (intersection) :\n• Série 1 : 144 — 236 — 339\n• Série 2 : 507 — 524 — 581\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "515",
+      "527",
+      "428",
+      "539",
+      "248"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare le produit des deux premiers chiffres avec le troisième dans la Série 1, puis repère le point commun immédiat de la Série 2.",
+    "explanation": "Dans la Série 1, le produit des deux premiers chiffres égale le troisième (1 × 4 = 4, 2 × 3 = 6, 3 × 3 = 9). Dans la Série 2, tous les nombres commencent par le chiffre 5. Seul 515 vérifie les deux règles (commence par 5 et 5 × 1 = 5), tandis que 527 additionne les deux premiers chiffres au lieu de les multiplier.",
+    "shortMethod": "Dans une double série, filtre d’abord par le critère le plus rapide (ici le premier chiffre) avant de tester la relation arithmétique.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "logique-intersection-partielle",
+        "label": "Addition au lieu de multiplication",
+        "explanation": "527 commence bien par 5, mais 5 + 2 = 7 alors que la Série 1 impose le produit (5 × 2 ≠ 7)."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-intersection-partielle",
+        "label": "Seule la Série 1 est vérifiée",
+        "explanation": "428 vérifie 4 × 2 = 8, mais ne commence pas par 5 comme les nombres de la Série 2."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-102",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 642 — 853 — 936\n• Série 2 : 145 — 380 — 615\nQuel nombre vérifie simultanément la règle de la Série 1 et celle de la Série 2 ?",
+    "choices": [
+      "734",
+      "725",
+      "635",
+      "845",
+      "927"
+    ],
+    "correctIndex": 1,
+    "hint": "Dans la Série 1, additionne les deux derniers chiffres ; dans la Série 2, observe le chiffre des unités.",
+    "explanation": "Dans la Série 1, le chiffre des centaines est égal à la somme des deux chiffres suivants (6 = 4 + 2, 8 = 5 + 3, 9 = 3 + 6). Dans la Série 2, tous les nombres sont divisibles par 5 (ils se terminent par 0 ou 5). Seul 725 cumule les deux conditions (7 = 2 + 5 et terminaison par 5), alors que 734 n’est pas multiple de 5.",
+    "shortMethod": "Élimine vite les choix qui échouent au critère de divisibilité (terminaison 0 ou 5) puis contrôle la somme des chiffres.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-intersection-partielle",
+        "label": "Critère de la Série 2 oublié",
+        "explanation": "734 vérifie bien 7 = 3 + 4, mais il ne se termine ni par 0 ni par 5."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-intersection-partielle",
+        "label": "Critère de la Série 1 oublié",
+        "explanation": "635 est bien divisible par 5, mais 3 + 5 = 8 et non 6."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-103",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : C3F — G2I — M4Q\n• Série 2 : A6K — E5P — U4Z\nQuel code appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "P5U",
+      "O4T",
+      "O5T",
+      "E4J",
+      "I6N"
+    ],
+    "correctIndex": 2,
+    "hint": "Compte le nombre de rangs alphabétiques entre les deux lettres dans la Série 1, et regarde la nature de la première lettre dans la Série 2.",
+    "explanation": "Dans la Série 1, le chiffre central indique l’écart exact entre la première et la seconde lettre dans l’alphabet (C + 3 = F, G + 2 = I, M + 4 = Q). Dans la Série 2, chaque code commence par une voyelle (A, E, U). Seul O5T réunit une voyelle initiale et un écart exact (O est la 15e lettre, 15 + 5 = 20, soit T), alors que P5U commence par une consonne.",
+    "shortMethod": "Sur un code lettre-chiffre-lettre, convertis chaque lettre en rang alphabétique (A = 1, O = 15, T = 20) pour éviter une erreur d’un cran.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-intersection-partielle",
+        "label": "Consonne en première position",
+        "explanation": "P5U respecte bien l’écart P + 5 = U, mais P n’est pas une voyelle."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "logique-critere-incomplet",
+        "label": "Erreur d’un cran sur l’écart alphabétique",
+        "explanation": "O4T commence par une voyelle, mais O + 4 donne S et non T (il faut +5)."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-104",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : MAISON — CAHIER — POULET\n• Série 2 : TALENT — SURSIS — REVOIR\nQuel mot de six lettres appartient simultanément aux deux séries ?",
+    "choices": [
+      "MOUTON",
+      "SALONS",
+      "COUSIN",
+      "NATION",
+      "TENANT"
+    ],
+    "correctIndex": 3,
+    "hint": "Compte les voyelles dans les mots de la Série 1, puis compare la première et la dernière lettre des mots de la Série 2.",
+    "explanation": "Tous les mots de la Série 1 comportent exactement 3 voyelles (A-I-O, A-I-E, O-U-E). Tous les mots de la Série 2 commencent et finissent par la même lettre (T…T, S…S, R…R). Seul NATION combine les deux propriétés (N…N et 3 voyelles : A, I, O), alors que SALONS et TENANT n’ont que 2 voyelles.",
+    "shortMethod": "Face à des séries de mots, teste systématiquement les extrémités (première/dernière lettre) et le décompte voyelles/consonnes.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-intersection-partielle",
+        "label": "Extrémités différentes",
+        "explanation": "MOUTON contient bien 3 voyelles (O, U, O), mais commence par M et finit par N."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "logique-intersection-partielle",
+        "label": "Nombre de voyelles insuffisant",
+        "explanation": "SALONS commence et finit bien par S, mais ne compte que 2 voyelles (A et O) au lieu de 3."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-105",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 3,
+    "prompt": "Double série (intersection) :\n• Série 1 : 4123 — 7568 — 6427\n• Série 2 : 3546 — 1827 — 5292\nQuel nombre à quatre chiffres vérifie à la fois la règle de la Série 1 et celle de la Série 2 ?",
+    "choices": [
+      "4246",
+      "5184",
+      "8243",
+      "7191",
+      "6183"
+    ],
+    "correctIndex": 4,
+    "hint": "Dans la Série 1, multiplie les deux chiffres extrêmes et lis le nombre au centre ; dans la Série 2, additionne les quatre chiffres.",
+    "explanation": "Dans la Série 1, le produit du premier et du dernier chiffre forme le nombre central à deux chiffres (4 × 3 = 12, 7 × 8 = 56, 6 × 7 = 42). Dans la Série 2, la somme des quatre chiffres vaut toujours 18 (3+5+4+6 = 18, 1+8+2+7 = 18, 5+2+9+2 = 18). Seul 6183 satisfait les deux règles (6 × 3 = 18 et 6 + 1 + 8 + 3 = 18), alors que 4246 donne une somme de 16.",
+    "shortMethod": "Sur des nombres à quatre chiffres, pense à grouper les deux chiffres du milieu face aux deux chiffres extrêmes.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-intersection-partielle",
+        "label": "Somme des chiffres différente de 18",
+        "explanation": "4246 respecte bien 4 × 6 = 24 au centre, mais la somme de ses chiffres vaut 16 et non 18."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "logique-intersection-partielle",
+        "label": "Produit des extrêmes inexact",
+        "explanation": "5184 a bien une somme de chiffres égale à 18, mais 5 × 4 = 20 et non 18."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-106",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 3,
+    "prompt": "Double série (intersection) :\n• Série 1 : C18 — F36 — H48\n• Série 2 : K14 — R35 — M56\nQuel bloc appartient simultanément aux deux séries ?",
+    "choices": [
+      "G42",
+      "I54",
+      "G49",
+      "H42",
+      "E30"
+    ],
+    "correctIndex": 0,
+    "hint": "Divise chaque nombre de la Série 1 par le rang alphabétique de sa lettre, puis cherche le diviseur commun aux nombres de la Série 2.",
+    "explanation": "Dans la Série 1, le nombre vaut exactement 6 fois le rang alphabétique de la lettre (C = 3 → 18, F = 6 → 36, H = 8 → 48). Dans la Série 2, tous les nombres sont des multiples de 7 (14, 35, 56). Seul G42 vérifie les deux critères (G est la 7e lettre, 7 × 6 = 42 et 42 est multiple de 7), tandis que I54 échoue à la divisibilité par 7.",
+    "shortMethod": "Quand un bloc associe lettre et nombre, cherche d’abord un rapport constant entre le nombre et le rang de la lettre.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "logique-intersection-partielle",
+        "label": "Non multiple de 7",
+        "explanation": "I54 vérifie bien 9 × 6 = 54, mais 54 n’est pas divisible par 7."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-intersection-partielle",
+        "label": "Multiple de 7 sans le facteur 6",
+        "explanation": "G49 est bien multiple de 7, mais G = 7 impose 7 × 6 = 42 et non 49."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-107",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-categorie-chiffres",
+    "difficulty": 1,
+    "prompt": "Parmi ces cinq nombres à trois chiffres, quatre partagent une même propriété sur la somme de leurs chiffres. Quel est l’intrus ?",
+    "choices": [
+      "475",
+      "638",
+      "826",
+      "916",
+      "583"
+    ],
+    "correctIndex": 1,
+    "hint": "Additionne les trois chiffres de chaque nombre et repère la somme qui diffère des quatre autres.",
+    "explanation": "Quatre nombres ont une somme des chiffres égale à 16 : 4 + 7 + 5 = 16, 8 + 2 + 6 = 16, 9 + 1 + 6 = 16 et 5 + 8 + 3 = 16. Seul 638 fait exception avec 6 + 3 + 8 = 17. Un choix comme 475 peut piéger si tu regardes uniquement la parité, qui n’isole aucun intrus (deux impairs, trois pairs).",
+    "shortMethod": "Pour un intrus numérique, vérifie vite la somme des chiffres avant de chercher une règle plus complexe.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Erreur de calcul mental",
+        "explanation": "4 + 7 + 5 vaut bien 16, comme 826, 916 et 583 : ce n’est pas l’intrus."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-108",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-categorie-chiffres",
+    "difficulty": 2,
+    "prompt": "Les codes 2536 — 4964 — 1625 — 3649 appartiennent tous à la même famille. Quel code complète cette famille ?",
+    "choices": [
+      "1636",
+      "8164",
+      "6481",
+      "2549",
+      "4972"
+    ],
+    "correctIndex": 2,
+    "hint": "Coupe chaque code en deux nombres de deux chiffres et reconnais une famille arithmétique célèbre.",
+    "explanation": "Chaque code accole deux carrés parfaits consécutifs dans l’ordre croissant : 25|36 (5² et 6²), 49|64 (7² et 8²), 16|25 (4² et 5²) et 36|49 (6² et 7²). Seul 6481 respecte ce schéma avec 8² = 64 suivi de 9² = 81. Le piège 8164 inverse l’ordre croissant, et 1636 saute le carré 25.",
+    "shortMethod": "Devant des codes à quatre chiffres riches en 16, 25, 36, 49, 64 ou 81, découpe-les en deux blocs de deux chiffres.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Carrés non consécutifs",
+        "explanation": "16 et 36 sont bien des carrés parfaits (4² et 6²), mais ils ne sont pas consécutifs."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "logique-critere-incomplet",
+        "label": "Ordre décroissant au lieu de croissant",
+        "explanation": "81 et 64 sont deux carrés consécutifs (9² et 8²), mais placés dans le sens inverse des exemples."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-109",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-serie-ecarts",
+    "difficulty": 1,
+    "prompt": "Une suite décroissante débute par 85 — 81 — 75 — 67 — 57 — ?. Quel entier occupe le sixième rang ?",
+    "choices": [
+      "47",
+      "46",
+      "43",
+      "45",
+      "49"
+    ],
+    "correctIndex": 3,
+    "hint": "Calcule les retraits successifs entre deux termes voisins et repère comment ils évoluent.",
+    "explanation": "Les écarts entre deux termes consécutifs valent −4, −6, −8 puis −10 : le retrait augmente de 2 à chaque pas. Le saut suivant est donc −12, ce qui donne 57 − 12 = 45. Le piège 47 correspond à une répétition du dernier écart (−10).",
+    "shortMethod": "Lorsque la suite décroît de plus en plus vite, écris la ligne des écarts négatifs pour lire la raison constante entre eux.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Dernier écart répété",
+        "explanation": "47 vaut 57 − 10 : tu as répété le retrait précédent au lieu de passer à −12."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-110",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-serie-ecarts",
+    "difficulty": 2,
+    "prompt": "Quel nombre prolonge la suite : 7 — 8 — 12 — 21 — 37 — ?",
+    "choices": [
+      "53",
+      "58",
+      "60",
+      "61",
+      "62"
+    ],
+    "correctIndex": 4,
+    "hint": "Calcule les différences entre termes consécutifs : tu vas reconnaître une suite de nombres très familière.",
+    "explanation": "Les écarts entre deux termes successifs sont +1, +4, +9 et +16, soit les carrés successifs 1², 2², 3² et 4². L’écart suivant est donc 5² = +25. On obtient 37 + 25 = 62, alors que 53 se contente de répéter le dernier écart (+16).",
+    "shortMethod": "Écris toujours la ligne des écarts sous la suite : les carrés parfaits (1, 4, 9, 16, 25) y sautent aux yeux.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Répétition du dernier écart",
+        "explanation": "53 vaut 37 + 16 : tu as réutilisé 4² au lieu de passer à 5² = 25."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-111",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-serie-operations",
+    "difficulty": 3,
+    "prompt": "Quel entier complète la suite : 4 — 9 — 20 — 43 — 90 — ?",
+    "choices": [
+      "185",
+      "184",
+      "180",
+      "186",
+      "179"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare chaque terme au double du précédent et observe ce qu’il manque à chaque étape.",
+    "explanation": "Chaque terme s’obtient en doublant le précédent puis en ajoutant un entier qui augmente de 1 à chaque pas : 4 × 2 + 1 = 9, 9 × 2 + 2 = 20, 20 × 2 + 3 = 43, 43 × 2 + 4 = 90. Le terme suivant vaut donc 90 × 2 + 5 = 185 (ce que confirment les écarts +5, +11, +23, +47, +95). Le distracteur 184 oublie d’incrémenter l’ajout de +4 à +5.",
+    "shortMethod": "Quand les termes croissent un peu plus vite que ×2, teste la forme « ×2 + k » en observant l’évolution de k.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "logique-critere-incomplet",
+        "label": "Ajout constant au lieu de croissant",
+        "explanation": "184 vaut 90 × 2 + 4 : tu as gardé l’ajout +4 de l’étape précédente au lieu de passer à +5."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-112",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-entrelacement",
+    "difficulty": 2,
+    "prompt": "Deux suites indépendantes sont alternées : 128 — 11 — 64 — 15 — 32 — 21 — 16 — 29 — 8 — ? Quel nombre occupe la dixième position ?",
+    "choices": [
+      "37",
+      "39",
+      "4",
+      "41",
+      "18"
+    ],
+    "correctIndex": 1,
+    "hint": "Sépare les rangs impairs des rangs pairs : la dixième position appartient à la seconde sous-suite.",
+    "explanation": "Les rangs impairs (1, 3, 5, 7, 9) forment une division par 2 : 128, 64, 32, 16, 8. Les rangs pairs (2, 4, 6, 8, 10) progressent par écarts croissants de +2 : 11 (+4) 15 (+6) 21 (+8) 29, donc le 10e terme vaut 29 + 10 = 39. Le choix 4 prolonge la mauvaise sous-suite (11e rang) et 37 répète +8 au lieu de +10.",
+    "shortMethod": "Quand une suite alterne grands et petits nombres, isole immédiatement un terme sur deux et repère la parité du rang demandé.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Écart non incrémenté",
+        "explanation": "37 vaut 29 + 8 : tu as répété le dernier écart au lieu d’ajouter +10."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-critere-incomplet",
+        "label": "Mauvaise sous-suite prolongée",
+        "explanation": "4 vaut 8 ÷ 2 : c’est le terme du 11e rang (sous-suite impaire), pas du 10e."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-113",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-mouvement",
+    "difficulty": 1,
+    "prompt": "Le point bleu périphérique se déplace régulièrement autour de l’hexagone fixe. Quelle figure complète logiquement la série ?",
+    "visual": {
+      "layout": "sequence",
+      "promptTiles": [
+        {
+          "kind": "nestedShape",
+          "outer": "hexagon",
+          "outerFill": "none",
+          "outerRotation": 0,
+          "inner": "dot",
+          "innerFill": "ink",
+          "satellite": "NE",
+          "satelliteColor": "cobalt",
+          "ariaLabel": "Figure 1 : hexagone vide, point noir au centre, point satellite bleu au nord-est"
+        },
+        {
+          "kind": "nestedShape",
+          "outer": "hexagon",
+          "outerFill": "none",
+          "outerRotation": 0,
+          "inner": "dot",
+          "innerFill": "ink",
+          "satellite": "SE",
+          "satelliteColor": "cobalt",
+          "ariaLabel": "Figure 2 : hexagone vide, point noir au centre, point satellite bleu au sud-est"
+        },
+        {
+          "kind": "nestedShape",
+          "outer": "hexagon",
+          "outerFill": "none",
+          "outerRotation": 0,
+          "inner": "dot",
+          "innerFill": "ink",
+          "satellite": "SW",
+          "satelliteColor": "cobalt",
+          "ariaLabel": "Figure 3 : hexagone vide, point noir au centre, point satellite bleu au sud-ouest"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "none",
+        "outerRotation": 0,
+        "inner": "dot",
+        "innerFill": "ink",
+        "satellite": "SE",
+        "satelliteColor": "cobalt",
+        "ariaLabel": "Figure A : hexagone vide, point noir au centre, point satellite bleu au sud-est"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "none",
+        "outerRotation": 0,
+        "inner": "dot",
+        "innerFill": "ink",
+        "satellite": "W",
+        "satelliteColor": "cobalt",
+        "ariaLabel": "Figure B : hexagone vide, point noir au centre, point satellite bleu à l’ouest"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "none",
+        "outerRotation": 0,
+        "inner": "dot",
+        "innerFill": "ink",
+        "satellite": "NW",
+        "satelliteColor": "cobalt",
+        "ariaLabel": "Figure C : hexagone vide, point noir au centre, point satellite bleu au nord-ouest"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "none",
+        "outerRotation": 0,
+        "inner": "dot",
+        "innerFill": "ink",
+        "satellite": "NW",
+        "satelliteColor": "ink",
+        "ariaLabel": "Figure D : hexagone vide, point noir au centre, point satellite noir au nord-ouest"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "none",
+        "outerRotation": 0,
+        "inner": "dot",
+        "innerFill": "ink",
+        "satellite": "NE",
+        "satelliteColor": "cobalt",
+        "ariaLabel": "Figure E : hexagone vide, point noir au centre, point satellite bleu au nord-est"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 2,
+    "hint": "Suis le déplacement du point satellite bleu d’un coin diagonal au suivant dans le sens des aiguilles d’une montre.",
+    "explanation": "Le point satellite bleu tourne d’un quart de tour (90°) dans le sens horaire à chaque image : nord-est, puis sud-est, puis sud-ouest. Il arrive donc au nord-ouest tout en restant bleu, ce qui correspond à la Figure C. La Figure D place bien le satellite au nord-ouest mais change sa couleur en noir.",
+    "shortMethod": "Vérifie d’abord le sens et l’amplitude de la rotation, puis contrôle que les éléments fixes (couleur, centre) ne changent pas.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-sens-rotation",
+        "label": "Sens de rotation inversé",
+        "explanation": "Passer du sud-ouest au sud-est revient en arrière (sens antihoraire) au lieu de poursuivre vers le nord-ouest."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "logique-critere-incomplet",
+        "label": "Couleur du satellite modifiée",
+        "explanation": "La position nord-ouest est exacte, mais le point satellite reste bleu sur toute la série."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-114",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-mouvement",
+    "difficulty": 2,
+    "prompt": "Sur ces cadrans, l’aiguille noire et le secteur grisé suivent chacun leur propre mouvement régulier. Quelle figure poursuit la série ?",
+    "visual": {
+      "layout": "sequence",
+      "promptTiles": [
+        {
+          "kind": "clockDial",
+          "primaryPos": 7,
+          "shadedSector": 0,
+          "centerFill": "none",
+          "ariaLabel": "Cadran 1 : aiguille noire au nord-ouest, secteur nord grisé, centre vide"
+        },
+        {
+          "kind": "clockDial",
+          "primaryPos": 6,
+          "shadedSector": 2,
+          "centerFill": "none",
+          "ariaLabel": "Cadran 2 : aiguille noire à l’ouest, secteur est grisé, centre vide"
+        },
+        {
+          "kind": "clockDial",
+          "primaryPos": 5,
+          "shadedSector": 4,
+          "centerFill": "none",
+          "ariaLabel": "Cadran 3 : aiguille noire au sud-ouest, secteur sud grisé, centre vide"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "clockDial",
+        "primaryPos": 6,
+        "shadedSector": 6,
+        "centerFill": "none",
+        "ariaLabel": "Figure A : aiguille noire à l’ouest, secteur ouest grisé, centre vide"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 4,
+        "shadedSector": 2,
+        "centerFill": "none",
+        "ariaLabel": "Figure B : aiguille noire au sud, secteur est grisé, centre vide"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 4,
+        "shadedSector": 5,
+        "centerFill": "none",
+        "ariaLabel": "Figure C : aiguille noire au sud, secteur sud-ouest grisé, centre vide"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 4,
+        "shadedSector": 6,
+        "centerFill": "none",
+        "ariaLabel": "Figure D : aiguille noire au sud, secteur ouest grisé, centre vide"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 4,
+        "shadedSector": 6,
+        "centerFill": "cobalt",
+        "ariaLabel": "Figure E : aiguille noire au sud, secteur ouest grisé, centre bleu"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 3,
+    "hint": "Analyse l’aiguille noire et le secteur grisé séparément : ils ne tournent ni dans le même sens ni à la même vitesse.",
+    "explanation": "L’aiguille noire recule d’un huitième de tour dans le sens antihoraire à chaque étape (nord-ouest → ouest → sud-ouest → sud). En parallèle, le secteur grisé avance d’un quart de tour dans le sens horaire (nord → est → sud → ouest) et le centre demeure vide. Seule la Figure D réunit ces trois conditions, tandis que la Figure E remplit le centre en bleu.",
+    "shortMethod": "Sur un cadran à plusieurs éléments mobiles, isole chaque élément un par un (sens + pas) pour éliminer rapidement les distracteurs.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-sens-rotation",
+        "label": "Sens de l’aiguille inversé",
+        "explanation": "Le secteur est bien à l’ouest, mais l’aiguille noire est remontée vers l’ouest au lieu de descendre vers le sud."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-critere-incomplet",
+        "label": "Pas du secteur sous-estimé",
+        "explanation": "L’aiguille noire est bien au sud, mais le secteur grisé avance d’un quart de tour (vers l’ouest), pas d’un huitième."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-115",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-comptage",
+    "difficulty": 1,
+    "prompt": "Les deux moitiés de ces dominos verticaux évoluent chacune selon une progression numérique constante. Quel domino complète la série ?",
+    "visual": {
+      "layout": "sequence",
+      "promptTiles": [
+        {
+          "kind": "splitTile",
+          "orientation": "vertical",
+          "first": {
+            "shape": "dots",
+            "count": 6,
+            "fill": "ink"
+          },
+          "second": {
+            "shape": "dots",
+            "count": 0,
+            "fill": "cobalt"
+          },
+          "ariaLabel": "Domino 1 : vertical, 6 points noirs à gauche, 0 point bleu à droite"
+        },
+        {
+          "kind": "splitTile",
+          "orientation": "vertical",
+          "first": {
+            "shape": "dots",
+            "count": 5,
+            "fill": "ink"
+          },
+          "second": {
+            "shape": "dots",
+            "count": 2,
+            "fill": "cobalt"
+          },
+          "ariaLabel": "Domino 2 : vertical, 5 points noirs à gauche, 2 points bleus à droite"
+        },
+        {
+          "kind": "splitTile",
+          "orientation": "vertical",
+          "first": {
+            "shape": "dots",
+            "count": 4,
+            "fill": "ink"
+          },
+          "second": {
+            "shape": "dots",
+            "count": 4,
+            "fill": "cobalt"
+          },
+          "ariaLabel": "Domino 3 : vertical, 4 points noirs à gauche, 4 points bleus à droite"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "splitTile",
+        "orientation": "vertical",
+        "first": {
+          "shape": "dots",
+          "count": 3,
+          "fill": "ink"
+        },
+        "second": {
+          "shape": "dots",
+          "count": 5,
+          "fill": "cobalt"
+        },
+        "ariaLabel": "Figure A : vertical, 3 points noirs à gauche, 5 points bleus à droite"
+      },
+      {
+        "kind": "splitTile",
+        "orientation": "vertical",
+        "first": {
+          "shape": "dots",
+          "count": 2,
+          "fill": "ink"
+        },
+        "second": {
+          "shape": "dots",
+          "count": 6,
+          "fill": "cobalt"
+        },
+        "ariaLabel": "Figure B : vertical, 2 points noirs à gauche, 6 points bleus à droite"
+      },
+      {
+        "kind": "splitTile",
+        "orientation": "horizontal",
+        "first": {
+          "shape": "dots",
+          "count": 3,
+          "fill": "ink"
+        },
+        "second": {
+          "shape": "dots",
+          "count": 6,
+          "fill": "cobalt"
+        },
+        "ariaLabel": "Figure C : horizontal, 3 points noirs en haut, 6 points bleus en bas"
+      },
+      {
+        "kind": "splitTile",
+        "orientation": "vertical",
+        "first": {
+          "shape": "dots",
+          "count": 5,
+          "fill": "ink"
+        },
+        "second": {
+          "shape": "dots",
+          "count": 6,
+          "fill": "cobalt"
+        },
+        "ariaLabel": "Figure D : vertical, 5 points noirs à gauche, 6 points bleus à droite"
+      },
+      {
+        "kind": "splitTile",
+        "orientation": "vertical",
+        "first": {
+          "shape": "dots",
+          "count": 3,
+          "fill": "ink"
+        },
+        "second": {
+          "shape": "dots",
+          "count": 6,
+          "fill": "cobalt"
+        },
+        "ariaLabel": "Figure E : vertical, 3 points noirs à gauche, 6 points bleus à droite"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 4,
+    "hint": "Traduis les deux moitiés en deux suites chiffrées indépendantes : une décroissante à gauche, une croissante à droite.",
+    "explanation": "La moitié gauche (points noirs) diminue de 1 à chaque étape : 6 → 5 → 4 → 3. La moitié droite (points bleus) augmente de 2 à chaque étape : 0 → 2 → 4 → 6, tout en conservant l’orientation verticale. La Figure E est donc l’unique bonne réponse (la Figure C a les bons nombres mais pivote le domino à l’horizontale).",
+    "shortMethod": "Face à des dominos, écris chaque figure comme un couple (gauche ; droite) et vérifie aussi l’orientation constante.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Pas de droite sous-estimé",
+        "explanation": "Tu as ajouté +1 à droite (4 → 5) alors que les points bleus progressent de +2 (0 → 2 → 4 → 6)."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-critere-incomplet",
+        "label": "Orientation du domino modifiée",
+        "explanation": "Les totaux 3 et 6 sont justes, mais tous les dominos de la suite sont verticaux."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-116",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-comptage",
+    "difficulty": 2,
+    "prompt": "Dans cette matrice 2 × 2, le passage de la grille de gauche à celle de droite obéit à une même règle numérique sur chaque type de symbole. Quelle grille complète la deuxième ligne ?",
+    "visual": {
+      "layout": "matrix2x2",
+      "promptTiles": [
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 0,
+              "token": "square-cobalt"
+            },
+            {
+              "row": 1,
+              "col": 1,
+              "token": "cross-ink"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "token": "square-cobalt"
+            }
+          ],
+          "ariaLabel": "Case 1 : deux carrés bleus et une croix noire"
+        },
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 0,
+              "token": "square-cobalt"
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "token": "square-cobalt"
+            },
+            {
+              "row": 1,
+              "col": 0,
+              "token": "cross-ink"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "token": "cross-ink"
+            },
+            {
+              "row": 2,
+              "col": 0,
+              "token": "square-cobalt"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "token": "square-cobalt"
+            }
+          ],
+          "ariaLabel": "Case 2 : quatre carrés bleus et deux croix noires"
+        },
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "token": "dot-cobalt"
+            },
+            {
+              "row": 1,
+              "col": 0,
+              "token": "dot-hollow"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "token": "dot-hollow"
+            },
+            {
+              "row": 2,
+              "col": 1,
+              "token": "dot-hollow"
+            }
+          ],
+          "ariaLabel": "Case 3 : un point bleu et trois cercles vides"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-hollow"
+          }
+        ],
+        "ariaLabel": "Figure A : deux points bleus et six cercles vides"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-hollow"
+          }
+        ],
+        "ariaLabel": "Figure B : deux points bleus et quatre cercles vides"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-hollow"
+          }
+        ],
+        "ariaLabel": "Figure C : trois points bleus et cinq cercles vides"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "dot-ink"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "token": "dot-ink"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-ink"
+          }
+        ],
+        "ariaLabel": "Figure D : deux points bleus et six points noirs pleins"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 1,
+            "token": "dot-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 1,
+            "col": 1,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "dot-hollow"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-hollow"
+          }
+        ],
+        "ariaLabel": "Figure E : un point bleu et six cercles vides"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 0,
+    "hint": "Compte séparément chaque sorte de symbole dans les deux grilles de la première ligne pour trouver le facteur multiplicatif.",
+    "explanation": "Sur la première ligne, l’effectif de chaque symbole double de gauche à droite : 2 carrés bleus deviennent 4 carrés bleus, et 1 croix noire devient 2 croix noires. En appliquant ce doublement à la deuxième ligne, 1 point bleu donne 2 points bleus et 3 cercles vides donnent 6 cercles vides. Seule la Figure A présente ce décompte exact avec les bons symboles (la Figure B ajoute +1 aux cercles vides au lieu de doubler).",
+    "shortMethod": "Dans une matrice de comptage, distingue bien un ajout constant (+k) d’une multiplication (×2) en testant les deux types de symboles.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "logique-critere-incomplet",
+        "label": "Ajout de +1 au lieu de ×2",
+        "explanation": "Tu as ajouté +1 à chaque effectif (1 → 2 et 3 → 4), ce qui ne correspond pas à la première ligne (2 → 4 carrés bleus)."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "logique-critere-incomplet",
+        "label": "Type de symbole altéré",
+        "explanation": "Les effectifs 2 et 6 sont exacts, mais les cercles vides ont été remplacés par des points noirs pleins."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-117",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-matrice",
+    "difficulty": 2,
+    "prompt": "Dans cette matrice 2 × 2, la figure de droite résulte d’une même transformation combinée appliquée à la figure de gauche. Quelle figure complète la deuxième ligne ?",
+    "visual": {
+      "layout": "matrix2x2",
+      "promptTiles": [
+        {
+          "kind": "nestedShape",
+          "outer": "square",
+          "outerFill": "none",
+          "outerRotation": 0,
+          "inner": "circle",
+          "innerFill": "ink",
+          "barCount": 1,
+          "ariaLabel": "Case 1 : carré vide, cercle intérieur noir, 1 trait en bas"
+        },
+        {
+          "kind": "nestedShape",
+          "outer": "square",
+          "outerFill": "striped",
+          "outerRotation": 0,
+          "inner": "circle",
+          "innerFill": "cobalt",
+          "barCount": 3,
+          "ariaLabel": "Case 2 : carré rayé, cercle intérieur bleu, 3 traits en bas"
+        },
+        {
+          "kind": "nestedShape",
+          "outer": "hexagon",
+          "outerFill": "none",
+          "outerRotation": 0,
+          "inner": "diamond",
+          "innerFill": "cobalt",
+          "barCount": 2,
+          "ariaLabel": "Case 3 : hexagone vide, losange intérieur bleu, 2 traits en bas"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "striped",
+        "outerRotation": 0,
+        "inner": "diamond",
+        "innerFill": "cobalt",
+        "barCount": 4,
+        "ariaLabel": "Figure A : hexagone rayé, losange intérieur bleu, 4 traits en bas"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "striped",
+        "outerRotation": 0,
+        "inner": "diamond",
+        "innerFill": "ink",
+        "barCount": 4,
+        "ariaLabel": "Figure B : hexagone rayé, losange intérieur noir, 4 traits en bas"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "striped",
+        "outerRotation": 0,
+        "inner": "diamond",
+        "innerFill": "ink",
+        "barCount": 3,
+        "ariaLabel": "Figure C : hexagone rayé, losange intérieur noir, 3 traits en bas"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "hexagon",
+        "outerFill": "cobalt",
+        "outerRotation": 0,
+        "inner": "diamond",
+        "innerFill": "ink",
+        "barCount": 4,
+        "ariaLabel": "Figure D : hexagone bleu plein, losange intérieur noir, 4 traits en bas"
+      },
+      {
+        "kind": "nestedShape",
+        "outer": "square",
+        "outerFill": "striped",
+        "outerRotation": 0,
+        "inner": "diamond",
+        "innerFill": "ink",
+        "barCount": 4,
+        "ariaLabel": "Figure E : carré rayé, losange intérieur noir, 4 traits en bas"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 1,
+    "hint": "Liste les trois changements entre les deux figures du haut : remplissage extérieur, couleur intérieure et nombre de traits.",
+    "explanation": "De gauche à droite sur la première ligne, les formes extérieure et intérieure restent identiques, le contour extérieur passe de vide à rayé, la couleur intérieure s’inverse (noir ↔ bleu) et le nombre de traits augmente de +2 (1 → 3). Appliquée à la deuxième ligne, cette règle donne un hexagone rayé, un losange intérieur noir et 2 + 2 = 4 traits : c’est la Figure B. La Figure A oublie d’inverser la couleur du losange.",
+    "shortMethod": "Dans une matrice à formes imbriquées, coche un par un chaque attribut (extérieur, intérieur, traits) pour ne rater aucune inversion.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-critere-incomplet",
+        "label": "Couleur intérieure non inversée",
+        "explanation": "L’hexagone rayé et les 4 traits sont justes, mais le losange bleu doit devenir noir."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-critere-incomplet",
+        "label": "Ajout d’un seul trait au lieu de deux",
+        "explanation": "La première ligne passe de 1 à 3 traits (+2) : à partir de 2 traits, il en faut 4 et non 3."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-118",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-matrice",
+    "difficulty": 3,
+    "prompt": "Dans cette matrice 2 × 2, chaque grille de droite dérive de celle de gauche par une même transformation géométrique et chromatique. Quelle grille complète la matrice ?",
+    "visual": {
+      "layout": "matrix2x2",
+      "promptTiles": [
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 0,
+              "token": "dot-ink"
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "token": "square-cobalt"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "token": "dot-cobalt"
+            }
+          ],
+          "ariaLabel": "Case 1 : point noir en haut-gauche, carré bleu en haut-droite, point bleu au milieu-droite"
+        },
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 0,
+              "token": "square-ink"
+            },
+            {
+              "row": 0,
+              "col": 1,
+              "token": "dot-ink"
+            },
+            {
+              "row": 2,
+              "col": 0,
+              "token": "dot-cobalt"
+            }
+          ],
+          "ariaLabel": "Case 2 : carré noir en haut-gauche, point noir en haut-milieu, point bleu en bas-gauche"
+        },
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "token": "square-ink"
+            },
+            {
+              "row": 2,
+              "col": 0,
+              "token": "dot-cobalt"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "token": "square-cobalt"
+            }
+          ],
+          "ariaLabel": "Case 3 : carré noir en haut-milieu, point bleu en bas-gauche, carré bleu en bas-droite"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "dot-ink"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "square-ink"
+          }
+        ],
+        "ariaLabel": "Figure A : point noir en haut-gauche, carré bleu au milieu-droite, carré noir en bas-gauche"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 2,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "square-ink"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-cobalt"
+          }
+        ],
+        "ariaLabel": "Figure B : carré bleu en haut-droite, carré noir au milieu-gauche, point bleu en bas-droite"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 2,
+            "token": "square-ink"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-ink"
+          }
+        ],
+        "ariaLabel": "Figure C : carré noir en haut-droite, carré bleu au milieu-gauche, point noir en bas-droite"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 1,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "square-ink"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "dot-ink"
+          }
+        ],
+        "ariaLabel": "Figure D : carré bleu en haut-milieu, carré noir en bas-gauche, point noir en bas-droite"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "square-ink"
+          },
+          {
+            "row": 0,
+            "col": 2,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "square-cobalt"
+          }
+        ],
+        "ariaLabel": "Figure E : carré noir en haut-gauche, point noir en haut-droite, carré bleu en bas-milieu"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 2,
+    "hint": "Suis le carré en haut-droite de la Case 1 : il passe en haut-gauche tout en changeant de couleur.",
+    "explanation": "De gauche à droite, la grille entière pivote d’un quart de tour (90°) dans le sens antihoraire et chaque symbole inverse sa couleur (noir ↔ bleu). Sur la deuxième ligne : le carré noir en haut-milieu passe au milieu-gauche en devenant bleu, le point bleu en bas-gauche passe en bas-droite en devenant noir, et le carré bleu en bas-droite passe en haut-droite en devenant noir. C’est exactement la Figure C (la Figure A tourne dans le sens horaire et la Figure B oublie l’inversion de couleur).",
+    "shortMethod": "Pour repérer une rotation de grille combinée à un changement de couleur, suis un seul symbole asymétrique (un bord, pas un coin) avant de vérifier les autres.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-sens-rotation",
+        "label": "Rotation horaire au lieu d’antihoraire",
+        "explanation": "Tu as bien inversé les couleurs, mais tu as tourné la grille de 90° dans le sens horaire au lieu du sens antihoraire."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "logique-critere-incomplet",
+        "label": "Couleurs non inversées",
+        "explanation": "Les positions après rotation antihoraire sont justes, mais noir et bleu doivent s’échanger."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-119",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-symetrie",
+    "difficulty": 2,
+    "prompt": "Sur la première ligne de cette matrice 2 × 2, la grille de droite est l’image miroir de celle de gauche selon un axe fixe. Quelle grille complète la deuxième ligne ?",
+    "visual": {
+      "layout": "matrix2x2",
+      "promptTiles": [
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 0,
+              "token": "triangle-ink"
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "token": "dot-cobalt"
+            },
+            {
+              "row": 1,
+              "col": 1,
+              "token": "cross-ink"
+            },
+            {
+              "row": 2,
+              "col": 1,
+              "token": "square-ink"
+            }
+          ],
+          "ariaLabel": "Case 1 : triangle en haut-gauche, point bleu en haut-droite, croix au centre, carré noir en bas-milieu"
+        },
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "token": "square-ink"
+            },
+            {
+              "row": 1,
+              "col": 1,
+              "token": "cross-ink"
+            },
+            {
+              "row": 2,
+              "col": 0,
+              "token": "triangle-ink"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "token": "dot-cobalt"
+            }
+          ],
+          "ariaLabel": "Case 2 : carré noir en haut-milieu, croix au centre, triangle en bas-gauche, point bleu en bas-droite"
+        },
+        {
+          "kind": "grid3x3",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "token": "square-cobalt"
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "token": "cross-ink"
+            },
+            {
+              "row": 1,
+              "col": 0,
+              "token": "dot-ink"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "token": "triangle-ink"
+            }
+          ],
+          "ariaLabel": "Case 3 : carré bleu en haut-milieu, croix en haut-droite, point noir au milieu-gauche, triangle en bas-droite"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "cross-ink"
+          },
+          {
+            "row": 0,
+            "col": 1,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "triangle-ink"
+          }
+        ],
+        "ariaLabel": "Figure A : croix en haut-gauche, carré bleu en haut-milieu, point noir au milieu-droite, triangle en bas-gauche"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 0,
+            "token": "triangle-ink"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "cross-ink"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "square-cobalt"
+          }
+        ],
+        "ariaLabel": "Figure B : triangle en haut-gauche, point noir au milieu-droite, croix en bas-gauche, carré bleu en bas-milieu"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 2,
+            "token": "triangle-ink"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "cross-ink"
+          }
+        ],
+        "ariaLabel": "Figure C : triangle en haut-droite, point noir au milieu-droite, carré bleu en bas-milieu, croix en bas-droite"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 2,
+            "token": "triangle-ink"
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "token": "dot-ink"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "cross-ink"
+          }
+        ],
+        "ariaLabel": "Figure D : triangle en haut-droite, point noir au milieu-gauche, carré bleu en bas-milieu, croix en bas-droite"
+      },
+      {
+        "kind": "grid3x3",
+        "cells": [
+          {
+            "row": 0,
+            "col": 1,
+            "token": "dot-ink"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "token": "square-cobalt"
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "token": "triangle-ink"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "token": "cross-ink"
+          }
+        ],
+        "ariaLabel": "Figure E : point noir en haut-milieu, carré bleu au milieu-droite, triangle en bas-gauche, croix en bas-droite"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 3,
+    "hint": "Sur la première ligne, les colonnes ne changent pas mais la rangée du haut et celle du bas s’échangent.",
+    "explanation": "La transformation est une symétrie par rapport à l’axe horizontal central : la rangée du haut et la rangée du bas s’échangent sans modifier les colonnes, tandis que la rangée du milieu reste fixe. Sur la deuxième ligne, le carré bleu et la croix passent en bas, le triangle monte en haut-droite, et le point noir au milieu-gauche ne bouge pas : c’est la Figure D. La Figure C déplace à tort le point noir situé sur l’axe.",
+    "shortMethod": "Pour une symétrie axiale, repère d’abord les éléments posés sur l’axe : ils restent rigoureusement immobiles.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-sens-rotation",
+        "label": "Axe vertical au lieu d’horizontal",
+        "explanation": "Tu as échangé la gauche et la droite au lieu d’échanger le haut et le bas."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-critere-incomplet",
+        "label": "Point sur l’axe déplacé",
+        "explanation": "Le point noir est sur la rangée centrale (l’axe horizontal) : il doit rester au milieu-gauche et non passer à droite."
+      }
+    ]
+  },
+  {
+    "id": "TR-LOG-120",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-spatiale",
+    "family": "log-spatial-symetrie",
+    "difficulty": 3,
+    "prompt": "Dans cette matrice 2 × 2, le cadran de droite est obtenu par symétrie axiale par rapport à la ligne horizontale 3 h–9 h. Quel cadran complète la deuxième ligne ?",
+    "visual": {
+      "layout": "matrix2x2",
+      "promptTiles": [
+        {
+          "kind": "clockDial",
+          "primaryPos": 1,
+          "secondaryPos": 5,
+          "shadedSector": 0,
+          "centerFill": "ink",
+          "ariaLabel": "Case 1 : aiguille noire au nord-est, aiguille bleue au sud-ouest, secteur nord grisé, centre noir"
+        },
+        {
+          "kind": "clockDial",
+          "primaryPos": 3,
+          "secondaryPos": 7,
+          "shadedSector": 4,
+          "centerFill": "ink",
+          "ariaLabel": "Case 2 : aiguille noire au sud-est, aiguille bleue au nord-ouest, secteur sud grisé, centre noir"
+        },
+        {
+          "kind": "clockDial",
+          "primaryPos": 7,
+          "secondaryPos": 2,
+          "shadedSector": 3,
+          "centerFill": "cobalt",
+          "ariaLabel": "Case 3 : aiguille noire au nord-ouest, aiguille bleue à l’est, secteur sud-est grisé, centre bleu"
+        }
+      ]
+    },
+    "choiceVisuals": [
+      {
+        "kind": "clockDial",
+        "primaryPos": 1,
+        "secondaryPos": 6,
+        "shadedSector": 5,
+        "centerFill": "cobalt",
+        "ariaLabel": "Figure A : aiguille noire au nord-est, aiguille bleue à l’ouest, secteur sud-ouest grisé, centre bleu"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 3,
+        "secondaryPos": 6,
+        "shadedSector": 7,
+        "centerFill": "cobalt",
+        "ariaLabel": "Figure B : aiguille noire au sud-est, aiguille bleue à l’ouest, secteur nord-ouest grisé, centre bleu"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 5,
+        "secondaryPos": 2,
+        "shadedSector": 3,
+        "centerFill": "cobalt",
+        "ariaLabel": "Figure C : aiguille noire au sud-ouest, aiguille bleue à l’est, secteur sud-est grisé, centre bleu"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 5,
+        "secondaryPos": 6,
+        "shadedSector": 1,
+        "centerFill": "cobalt",
+        "ariaLabel": "Figure D : aiguille noire au sud-ouest, aiguille bleue à l’ouest, secteur nord-est grisé, centre bleu"
+      },
+      {
+        "kind": "clockDial",
+        "primaryPos": 5,
+        "secondaryPos": 2,
+        "shadedSector": 1,
+        "centerFill": "cobalt",
+        "ariaLabel": "Figure E : aiguille noire au sud-ouest, aiguille bleue à l’est, secteur nord-est grisé, centre bleu"
+      }
+    ],
+    "choices": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "correctIndex": 4,
+    "hint": "Un miroir horizontal 3 h–9 h échange le haut (Nord) et le bas (Sud) sans toucher à la gauche (Ouest) ni à la droite (Est).",
+    "explanation": "La symétrie d’axe 3 h–9 h échange Nord et Sud tout en laissant Est et Ouest invariants : l’aiguille noire passe du nord-ouest au sud-ouest, le secteur grisé passe du sud-est au nord-est, et l’aiguille bleue placée à l’est (sur l’axe) reste fixe. Seule la Figure E vérifie ces trois points (la Figure D renvoie à tort l’aiguille bleue vers l’ouest et la Figure C oublie de refléter le secteur grisé).",
+    "shortMethod": "Dans un miroir horizontal 3 h–9 h, inverse uniquement Nord et Sud et garde intact tout élément pointant vers 3 h ou 9 h.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-sens-rotation",
+        "label": "Miroir vertical au lieu d’horizontal",
+        "explanation": "Tu as inversé Est et Ouest (axe 12 h–6 h) au lieu d’inverser Nord et Sud (axe 3 h–9 h)."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-critere-incomplet",
+        "label": "Secteur grisé non reflété",
+        "explanation": "Les deux aiguilles sont bien placées, mais le secteur grisé doit passer du sud-est au nord-est."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "logique-critere-incomplet",
+        "label": "Aiguille sur l’axe déplacée",
+        "explanation": "L’aiguille bleue pointe à 3 h, exactement sur l’axe de symétrie : elle ne doit pas passer à 9 h."
+      }
+    ]
   }
 ]

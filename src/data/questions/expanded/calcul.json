@@ -1888,5 +1888,613 @@
     "explanation": "Sur une distance d, les vitesses au sol sont d/2 et d/3. Leur différence est deux fois le courant, soit 4 km/h. Donc d/6 = 4 et d = 24 km.",
     "shortMethod": "Exprimer l’écart entre les vitesses au sol de deux façons.",
     "family": "calc-mise-en-equation"
+  },
+  {
+    "id": "TR-CALC-101",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-prix-initial",
+    "difficulty": 1,
+    "prompt": "Un appareil électroménager est vendu 780 € TTC, avec une TVA de 20 % appliquée au prix hors taxes. Quel est le montant de la TVA incluse dans ce prix ?",
+    "choices": [
+      "130 €",
+      "140 €",
+      "150 €",
+      "156 €",
+      "160 €"
+    ],
+    "correctIndex": 0,
+    "hint": "Le prix TTC de 780 € représente 120 % du prix hors taxes : retrouve d’abord le prix hors taxes.",
+    "explanation": "Le prix TTC vaut 1,20 fois le prix hors taxes, donc le prix hors taxes est de 780 / 1,20 = 650 €. La TVA incluse vaut alors 780 − 650 = 130 €. Appliquer 20 % directement aux 780 € donne 156 €, ce qui est faux car la TVA s’applique au prix hors taxes.",
+    "shortMethod": "Avec une TVA à 20 %, la taxe représente 1/6 du prix TTC (ici 780 / 6 = 130 €).",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "TVA calculée sur le prix TTC",
+        "explanation": "Tu as calculé 20 % de 780 € (156 €), alors que le taux de 20 % s’applique au prix hors taxes et non au prix TTC."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-102",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-prix-initial",
+    "difficulty": 2,
+    "prompt": "Après une remise exceptionnelle de 35 %, une montre est affichée à 169 €. Quel était son prix initial ?",
+    "choices": [
+      "204 €",
+      "228,15 €",
+      "240 €",
+      "250 €",
+      "260 €"
+    ],
+    "correctIndex": 4,
+    "hint": "Après une baisse de 35 %, le prix affiché correspond à 65 % du prix initial.",
+    "explanation": "Il reste 100 % − 35 % = 65 % du prix initial P, soit 0,65 × P = 169. Comme 169 = 13 × 13 et 65 = 13 × 5, on simplifie : P = 169 / 0,65 = (13 × 100) / 5 = 260 €. Ajouter 35 % à 169 € donne 228,15 €, ce qui utilise la mauvaise base.",
+    "shortMethod": "Pour remonter avant une remise de t %, divise le prix final par (1 − t / 100).",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Pourcentage appliqué au prix soldé",
+        "explanation": "Tu as calculé 169 × 1,35 = 228,15 € au lieu de diviser 169 € par 0,65."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-103",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-proportion-base",
+    "difficulty": 1,
+    "prompt": "Lors d’une élection associative, 180 votants se sont exprimés et 27 bulletins ont été déclarés nuls. Quel pourcentage des votants représentent les bulletins nuls ?",
+    "choices": [
+      "12 %",
+      "15 %",
+      "17,6 %",
+      "18 %",
+      "20 %"
+    ],
+    "correctIndex": 1,
+    "hint": "Simplifie la fraction 27 / 180 par 9 avant de la convertir en pourcentage.",
+    "explanation": "La part des bulletins nuls parmi les 180 votants vaut 27 / 180 = 3 / 20 = 15 / 100, soit 15 %. Le choix 17,6 % provient du rapport 27 / 153 aux seuls bulletins valides, alors que la question porte sur l’ensemble des votants.",
+    "shortMethod": "Simplifie la fraction part / total jusqu’à un dénominateur simple (20 ou 100) pour lire le pourcentage.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Division par les bulletins valides",
+        "explanation": "Tu as divisé 27 par 153 (les bulletins valides) au lieu de diviser par le total des 180 votants."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-104",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-proportion-base",
+    "difficulty": 2,
+    "prompt": "Un libraire possède un stock de 160 livres, dont 25 % sont des romans policiers. Combien de romans policiers doit-il acheter, sans vendre aucun livre, pour que les romans policiers représentent exactement 40 % de son stock ?",
+    "choices": [
+      "20",
+      "24",
+      "32",
+      "40",
+      "48"
+    ],
+    "correctIndex": 3,
+    "hint": "Repère la quantité qui ne change pas : les autres livres, qui représentent 75 % au départ puis 60 % à l’arrivée.",
+    "explanation": "Le stock compte 160 × 0,75 = 120 autres livres, et ce nombre reste fixe. À l’arrivée, ces 120 livres doivent représenter 60 % du nouveau stock, donc le stock total atteint 120 / 0,60 = 200 livres. Il faut donc acheter 200 − 160 = 40 romans policiers ; prendre 15 % de 160 (24) oublie que le total augmente aussi.",
+    "shortMethod": "Raisonne sur la catégorie dont l’effectif reste constant pour trouver directement le nouveau total.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Oubli de l’augmentation du total",
+        "explanation": "Tu as calculé 15 % de 160 (soit 24), mais ajouter des romans policiers augmente aussi le nombre total de livres en stock."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-105",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-ratio-partage",
+    "difficulty": 1,
+    "prompt": "Pour préparer un enduit, un maçon mélange du ciment, du sable et du gravier dans le ratio 2 : 3 : 5 en masse. Quelle masse de sable contient un mélange total de 350 kg ?",
+    "choices": [
+      "70 kg",
+      "95 kg",
+      "105 kg",
+      "140 kg",
+      "175 kg"
+    ],
+    "correctIndex": 2,
+    "hint": "Additionne les trois nombres du ratio pour connaître le nombre total de parts.",
+    "explanation": "Le mélange comprend 2 + 3 + 5 = 10 parts égales. Une part pèse 350 / 10 = 35 kg. Le sable correspond à 3 parts, soit 3 × 35 = 105 kg (70 kg est la masse de ciment et 175 kg celle de gravier).",
+    "shortMethod": "Dans un ratio a : b : c, divise le total par (a + b + c) puis multiplie par le nombre de parts voulu.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "ratio-confusion-part-total",
+        "label": "Confusion entre ciment et sable",
+        "explanation": "70 kg correspond aux 2 parts de ciment (2 × 35 kg) et non aux 3 parts de sable."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Confusion entre gravier et sable",
+        "explanation": "175 kg correspond aux 5 parts de gravier (5 × 35 kg) et non aux 3 parts de sable."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-106",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-ratio-partage",
+    "difficulty": 3,
+    "prompt": "Trois investisseurs, Paul, Claire et Marc, se partagent un bénéfice de 4 200 €. Le ratio entre la part de Paul et celle de Claire est de 2 pour 3, et le ratio entre la part de Claire et celle de Marc est de 4 pour 5. Quelle somme reçoit Paul ?",
+    "choices": [
+      "960 €",
+      "1 050 €",
+      "1 120 €",
+      "1 200 €",
+      "1 440 €"
+    ],
+    "correctIndex": 0,
+    "hint": "Mets la part commune de Claire sur un même nombre (12) pour réunir les deux ratios en un seul.",
+    "explanation": "On aligne Claire sur 12 parts : Paul / Claire = 2 / 3 = 8 / 12 et Claire / Marc = 4 / 5 = 12 / 15. Le ratio global est donc 8 : 12 : 15, soit 35 parts au total. Chaque part vaut 4 200 / 35 = 120 €, donc Paul reçoit 8 × 120 = 960 € (1 440 € est la part de Claire).",
+    "shortMethod": "Pour fusionner deux ratios qui partagent un terme pivot, ramène ce pivot au PPCM de ses deux valeurs.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Confusion entre la part de Claire et celle de Paul",
+        "explanation": "1 440 € correspond aux 12 parts de Claire (12 × 120 €) et non aux 8 parts de Paul."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-107",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-pourcentages-successifs",
+    "family": "calc-variations-successives",
+    "difficulty": 2,
+    "prompt": "Lors des soldes, un canapé subit deux démarques successives de 30 % puis de 20 %, suivies d’une remise fidélité de 10 % en caisse. Quel est le pourcentage global de réduction par rapport au prix initial ?",
+    "choices": [
+      "46,4 %",
+      "49,6 %",
+      "50,4 %",
+      "54 %",
+      "60 %"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiplie les trois coefficients multiplicateurs (0,70, 0,80 et 0,90) pour connaître la part restante du prix.",
+    "explanation": "Après les trois remises, le prix payé vaut 0,70 × 0,80 × 0,90 = 0,56 × 0,90 = 0,504 du prix initial, soit 50,4 %. La réduction globale est donc de 100 % − 50,4 % = 49,6 %. Additionner les taux (60 %) est faux car chaque remise s’applique au prix déjà réduit.",
+    "shortMethod": "Enchaîne les coefficients (1 − t), puis retranche le produit à 1 pour obtenir la baisse globale.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "pourcentage-addition-variations",
+        "label": "Addition des remises successives",
+        "explanation": "Tu as additionné 30 % + 20 % + 10 % = 60 %, alors que chaque remise porte sur le prix déjà réduit."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Confusion entre part payée et réduction",
+        "explanation": "50,4 % représente la proportion du prix initial que l’acheteur paie encore, pas le taux de réduction."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-108",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-pourcentages-successifs",
+    "family": "calc-variations-successives",
+    "difficulty": 3,
+    "prompt": "Après une baisse de 20 % en janvier, le prix d’un billet d’avion doit finalement dépasser de 8 % son tarif initial en février. De quel pourcentage doit-il augmenter entre janvier et février ?",
+    "choices": [
+      "25 %",
+      "28 %",
+      "30 %",
+      "32 %",
+      "35 %"
+    ],
+    "correctIndex": 4,
+    "hint": "Pars d’un tarif fictif de 100 € : il tombe à 80 € en janvier et doit atteindre 108 € en février.",
+    "explanation": "Avec une base 100, le prix passe à 80 en janvier et vise 108 en février, soit un gain de 28 sur une base de 80. Le taux de hausse vaut 28 / 80 = 7 / 20 = 35 % (0,80 × 1,35 = 1,08). Répondre 28 % revient à additionner −20 % et +28 % sans changer de base.",
+    "shortMethod": "Pose une base 100 et calcule (Cible − Intermédiaire) / Intermédiaire.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "pourcentage-addition-variations",
+        "label": "Addition directe des variations",
+        "explanation": "Tu as cherché −20 % + 28 % = +8 %, mais la hausse de février s’applique au prix réduit (base 80) et non au tarif initial."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Simple retour au prix initial",
+        "explanation": "Une hausse de 25 % ramène 80 à 100 (le tarif initial), sans atteindre les +8 % demandés."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-109",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "difficulty": 2,
+    "prompt": "Un concours comporte 30 questions. Chaque bonne réponse rapporte 4 points, chaque mauvaise réponse retire 1 point et aucune question n’est laissée sans réponse. Un candidat obtient 85 points. Combien de bonnes réponses a-t-il données ?",
+    "choices": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare le score obtenu au score maximal de 120 points : chaque erreur fait perdre 5 points par rapport au maximum.",
+    "explanation": "Avec 30 bonnes réponses, le score serait de 30 × 4 = 120 points. Chaque mauvaise réponse prive le candidat de 4 points et en retire 1, soit un écart de 5 points. L’écart total est de 120 − 85 = 35 points, donc il a fait 35 / 5 = 7 erreurs et donné 30 − 7 = 23 bonnes réponses.",
+    "shortMethod": "Dans un barème à points négatifs, divise l’écart au score maximal par la perte unitaire (gain + pénalité).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "equation-inversion-rapport",
+        "label": "Oubli des points retirés",
+        "explanation": "21 vient d’une division approximative de 85 par 4, en oubliant que les mauvaises réponses retirent chacune 1 point."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-110",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "difficulty": 3,
+    "prompt": "Une solution saline de 60 kg contient 10 % de sel en masse. Combien de kilogrammes d’eau pure faut-il faire évaporer pour obtenir une solution contenant 15 % de sel ?",
+    "choices": [
+      "3 kg",
+      "12 kg",
+      "15 kg",
+      "20 kg",
+      "40 kg"
+    ],
+    "correctIndex": 3,
+    "hint": "La masse de sel (6 kg) ne change pas pendant l’évaporation : cherche la masse totale dont 6 kg représentent 15 %.",
+    "explanation": "La solution contient 60 × 0,10 = 6 kg de sel, qui restent intégralement dans le récipient. Pour que ces 6 kg représentent 15 % de la masse finale, celle-ci doit valoir 6 / 0,15 = 40 kg. Il faut donc évaporer 60 − 40 = 20 kg d’eau (40 kg est la masse restante, pas la masse évaporée).",
+    "shortMethod": "Conserve la masse du composant invariant, déduis la masse finale, puis fais la différence avec la masse initiale.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Confusion entre masse finale et masse évaporée",
+        "explanation": "40 kg est la masse totale de la solution concentrée à 15 %, pas la masse d’eau évaporée (60 − 40 = 20 kg)."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Application directe de l’écart de 5 %",
+        "explanation": "Tu as calculé 5 % de 60 kg (3 kg), alors que la concentration passe de 10 % à 15 % en réduisant la masse totale d’un tiers."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-111",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-vitesses-debits",
+    "difficulty": 2,
+    "prompt": "Deux villes A et B sont distantes de 340 km. À 9 h, une voiture quitte A vers B à 80 km/h. À 9 h 30, un camion quitte B vers A à 70 km/h. À quelle distance de la ville B les deux véhicules se croisent-ils ?",
+    "choices": [
+      "140 km",
+      "150 km",
+      "160 km",
+      "170 km",
+      "200 km"
+    ],
+    "correctIndex": 0,
+    "hint": "Calcule d’abord la distance parcourue par la voiture entre 9 h et 9 h 30, puis additionne les deux vitesses sur la distance restante.",
+    "explanation": "En 30 minutes, la voiture parcourt 80 × 0,5 = 40 km : il reste 340 − 40 = 300 km entre eux à 9 h 30. Ils se rapprochent alors à 80 + 70 = 150 km/h et se croisent après 300 / 150 = 2 heures. Le camion parcourt donc 70 × 2 = 140 km depuis B (200 km est la distance depuis A).",
+    "shortMethod": "Ramène les deux mobiles au même instant de départ, puis divise la distance restante par la somme des vitesses.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "equation-inversion-rapport",
+        "label": "Distance calculée depuis la mauvaise ville",
+        "explanation": "200 km est la distance parcourue par la voiture depuis la ville A, alors que la question demande la distance depuis la ville B."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-112",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-vitesses-debits",
+    "difficulty": 3,
+    "prompt": "Deux robinets remplissent une citerne respectivement en 4 heures et en 6 heures. Une vanne de vidange, ouverte seule, vide entièrement la citerne pleine en 12 heures. Si les deux robinets et la vanne sont ouverts simultanément alors que la citerne est vide, en combien de minutes est-elle remplie ?",
+    "choices": [
+      "120 min",
+      "144 min",
+      "150 min",
+      "160 min",
+      "180 min"
+    ],
+    "correctIndex": 4,
+    "hint": "Exprime chaque débit en fraction de citerne par heure, en soustrayant le débit de la vanne de vidange.",
+    "explanation": "En une heure, les robinets remplissent 1/4 et 1/6 de la citerne, tandis que la vanne en vide 1/12. Le débit net vaut 1/4 + 1/6 − 1/12 = 3/12 + 2/12 − 1/12 = 4/12 = 1/3 de citerne par heure. Le remplissage prend donc 3 heures, soit 180 minutes (120 min correspond à l’erreur d’additionner +1/12).",
+    "shortMethod": "Convertis toujours les durées en débits (1 / T), additionne les entrées et soustrais les sorties.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "equation-inversion-rapport",
+        "label": "Addition du débit de vidange",
+        "explanation": "Tu as additionné 1/4 + 1/6 + 1/12 = 1/2 (soit 120 min) au lieu de soustraire 1/12 pour la vanne de vidange."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "equation-inversion-rapport",
+        "label": "Oubli de la vanne de vidange",
+        "explanation": "144 min (2 h 24) est le temps de remplissage des deux robinets seuls, sans tenir compte de la vanne ouverte."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-113",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-moyennes",
+    "difficulty": 1,
+    "prompt": "La moyenne d’âge des 8 joueurs d’une équipe est de 24 ans. Le capitaine, âgé de 31 ans, quitte l’équipe. Quelle est la nouvelle moyenne d’âge des 7 joueurs restants ?",
+    "choices": [
+      "20 ans",
+      "21 ans",
+      "22 ans",
+      "23 ans",
+      "23,5 ans"
+    ],
+    "correctIndex": 3,
+    "hint": "Calcule la somme totale des âges des 8 joueurs, retranche 31 ans, puis divise par 7.",
+    "explanation": "La somme initiale des âges est de 8 × 24 = 192 ans. Après le départ du capitaine, il reste 192 − 31 = 161 ans pour 7 joueurs, soit une moyenne de 161 / 7 = 23 ans. On peut aussi voir que le capitaine avait 7 ans de plus que la moyenne, ce qui fait baisser celle des 7 autres de 7 / 7 = 1 an.",
+    "shortMethod": "Passe toujours par la somme (effectif × moyenne) ou répartis l’écart à la moyenne sur les membres restants.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "equation-inversion-rapport",
+        "label": "Soustraction directe d’un écart mal divisé",
+        "explanation": "L’écart de 7 ans du capitaine se répartit entre les 7 joueurs restants (−1 an chacun), pas −3 ans."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-114",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-moyennes",
+    "difficulty": 2,
+    "prompt": "Dans une entreprise de 60 salariés, le salaire mensuel moyen des cadres est de 3 600 € et celui des non-cadres est de 2 100 €. Le salaire mensuel moyen de l’ensemble des salariés est de 2 600 €. Combien l’entreprise compte-t-elle de cadres ?",
+    "choices": [
+      "15",
+      "20",
+      "25",
+      "30",
+      "40"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare les écarts à la moyenne globale (2 600 €) : 1 000 € côté cadres et 500 € côté non-cadres.",
+    "explanation": "Un cadre dépasse la moyenne de 1 000 € alors qu’un non-cadre est 500 € en dessous : il faut donc deux non-cadres pour équilibrer un cadre. Les cadres représentent 1 part sur 3, soit 60 / 3 = 20 salariés (40 est le nombre de non-cadres).",
+    "shortMethod": "Méthode du barycentre : les effectifs sont inversement proportionnels aux écarts à la moyenne globale.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "equation-inversion-rapport",
+        "label": "Inversion du rapport des effectifs",
+        "explanation": "40 est le nombre de non-cadres : comme la moyenne globale (2 600 €) est plus proche de 2 100 € que de 3 600 €, les cadres sont minoritaires."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-115",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-nombres",
+    "difficulty": 2,
+    "prompt": "Quel est le chiffre des unités du nombre 2²⁰²⁶ ?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "hint": "Observe les chiffres des unités des premières puissances de 2 (2¹, 2², 2³, 2⁴, 2⁵…) pour repérer un cycle.",
+    "explanation": "Les chiffres des unités des puissances successives de 2 suivent le cycle de longueur 4 : 2, 4, 8, 6. Comme 2 026 = 4 × 506 + 2, l’exposant laisse un reste de 2 dans la division par 4 : on tombe donc sur le deuxième terme du cycle, soit 4 (6 correspond à un multiple exact de 4).",
+    "shortMethod": "Trouve la longueur du cycle des chiffres des unités, puis prends le reste de l’exposant par cette longueur.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "equation-inversion-rapport",
+        "label": "Erreur sur le reste de la division par 4",
+        "explanation": "6 correspond aux exposants multiples de 4 (comme 2 024), alors que 2 026 laisse un reste de 2."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-116",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-nombres",
+    "difficulty": 3,
+    "prompt": "Quel est le plus petit entier strictement supérieur à 3 qui laisse un reste de 3 lorsqu’on le divise par 6, par 8 ou par 10 ?",
+    "choices": [
+      "117",
+      "123",
+      "183",
+      "243",
+      "483"
+    ],
+    "correctIndex": 1,
+    "hint": "Si un entier N laisse un reste de 3 dans ces trois divisions, alors N − 3 est un multiple commun de 6, 8 et 10.",
+    "explanation": "L’entier N − 3 doit être le plus petit multiple commun non nul de 6, 8 et 10. En décomposant (6 = 2 × 3, 8 = 2³, 10 = 2 × 5), le PPCM vaut 2³ × 3 × 5 = 120. On obtient donc N = 120 + 3 = 123 (483 utilise le produit brut 6 × 8 × 10 au lieu du PPCM, et 117 soustrait 3 au lieu de l’ajouter).",
+    "shortMethod": "Pour un reste commun r, calcule PPCM(diviseurs) + r.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "equation-inversion-rapport",
+        "label": "Soustraction du reste au lieu de l’addition",
+        "explanation": "117 vaut 120 − 3 : sa division par 10 laisse un reste de 7 et non de 3."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "equation-inversion-rapport",
+        "label": "Produit des diviseurs au lieu du PPCM",
+        "explanation": "483 = 6 × 8 × 10 + 3 vérifie bien les trois restes, mais ce n’est pas le plus petit entier possible."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-117",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-denombrement",
+    "difficulty": 1,
+    "prompt": "Pour composer un code d’accès à 3 caractères, un utilisateur choisit une lettre parmi 5 voyelles distinctes, suivie de deux chiffres distincts choisis parmi 1, 2, 3 et 4. Combien de codes différents peut-il former ?",
+    "choices": [
+      "12",
+      "20",
+      "30",
+      "45",
+      "60"
+    ],
+    "correctIndex": 4,
+    "hint": "Compte le nombre de choix possibles pour chaque position, puis multiplie-les entre eux.",
+    "explanation": "Il y a 5 choix pour la voyelle, puis 4 choix pour le premier chiffre et 3 choix restants pour le second chiffre (puisqu’ils doivent être distincts). Le nombre total de codes est donc 5 × 4 × 3 = 60. Le choix 30 divise par 2 à tort, car l’ordre des deux chiffres compte dans un code.",
+    "shortMethod": "Multiplie les possibilités étape par étape en réduisant de 1 à chaque tirage sans remise.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "ratio-confusion-part-total",
+        "label": "Oubli de l’ordre des chiffres",
+        "explanation": "30 vient de 5 × 6 (en comptant des paires non ordonnées), mais dans un code les suites 12 et 21 sont différentes."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-118",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-denombrement",
+    "difficulty": 2,
+    "prompt": "On lance simultanément deux dés équilibrés à six faces, numérotées de 1 à 6. Quelle est la probabilité que le produit des deux nombres obtenus soit impair ?",
+    "choices": [
+      "25 %",
+      "30 %",
+      "35 %",
+      "50 %",
+      "75 %"
+    ],
+    "correctIndex": 0,
+    "hint": "Pour que le produit de deux entiers soit impair, chaque dé doit obligatoirement tomber sur un nombre impair.",
+    "explanation": "Sur chaque dé, 3 faces sur 6 sont impaires (1, 3 et 5), soit une probabilité de 1/2. Les deux lancers étant indépendants, la probabilité d’obtenir deux nombres impairs vaut (1/2) × (1/2) = 1/4 = 25 %. Répondre 50 % suppose à tort que les produits pairs et impairs sont aussi fréquents, alors que 75 % des produits sont pairs.",
+    "shortMethod": "Un produit d’entiers n’est impair que si tous ses facteurs sont impairs : multiplie leurs probabilités.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "ratio-confusion-part-total",
+        "label": "Symétrie illusoire pair / impair",
+        "explanation": "50 % est la probabilité d’obtenir une somme impaire, pas un produit impair : dès qu’un seul dé est pair, le produit devient pair."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Événement contraire",
+        "explanation": "75 % (27 cas sur 36) est la probabilité d’obtenir un produit pair, et non un produit impair."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-119",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-geometrie",
+    "family": "calc-aires-perimetres",
+    "difficulty": 2,
+    "prompt": "Un terrain rectangulaire a une diagonale de 25 m et une largeur de 7 m. Quelle est son aire ?",
+    "choices": [
+      "126 m²",
+      "154 m²",
+      "168 m²",
+      "175 m²",
+      "196 m²"
+    ],
+    "correctIndex": 2,
+    "hint": "Utilise le théorème de Pythagore dans le triangle rectangle formé par les deux côtés et la diagonale.",
+    "explanation": "Si L est la longueur du terrain, le théorème de Pythagore donne L² + 7² = 25², soit L² = 625 − 49 = 576, d’où L = 24 m (triplet pythagoricien 7-24-25). L’aire du rectangle vaut donc 24 × 7 = 168 m². Multiplier directement 25 par 7 (175 m²) confond la diagonale avec la longueur.",
+    "shortMethod": "Retrouve d’abord le côté manquant avec Pythagore (ou un triplet classique) avant de calculer l’aire.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "equation-inversion-rapport",
+        "label": "Confusion entre diagonale et longueur",
+        "explanation": "Tu as multiplié la diagonale par la largeur (25 × 7 = 175 m²) au lieu de calculer d’abord la longueur (24 m)."
+      }
+    ]
+  },
+  {
+    "id": "TR-CALC-120",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-geometrie",
+    "family": "calc-espace-angles",
+    "difficulty": 2,
+    "prompt": "Un sculpteur réalise une statue en agrandissant toutes les dimensions d’une maquette d’un facteur 3. La maquette a un volume de 0,4 litre. Quel est le volume de la statue en litres ?",
+    "choices": [
+      "1,2 L",
+      "3,6 L",
+      "7,2 L",
+      "10,8 L",
+      "12 L"
+    ],
+    "correctIndex": 3,
+    "hint": "Quand toutes les longueurs sont multipliées par k, par combien le volume est-il multiplié ?",
+    "explanation": "Un agrandissement de rapport k = 3 sur les trois dimensions multiplie le volume par k³ = 3³ = 27. Le volume de la statue vaut donc 0,4 × 27 = 10,8 L. Multiplier par 3 (1,2 L) ou par 9 (3,6 L) oublie que l’agrandissement porte sur trois dimensions.",
+    "shortMethod": "Pour un rapport d’échelle k : longueurs × k, aires × k², volumes × k³.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "equation-inversion-rapport",
+        "label": "Facteur linéaire appliqué à un volume",
+        "explanation": "Tu as multiplié 0,4 L par 3 (1,2 L), alors qu’un volume est multiplié par le cube du facteur d’échelle (3³ = 27)."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "equation-inversion-rapport",
+        "label": "Facteur d’aire appliqué à un volume",
+        "explanation": "Tu as multiplié 0,4 L par 3² = 9 (3,6 L), qui est le coefficient pour une aire et non pour un volume."
+      }
+    ]
   }
 ]

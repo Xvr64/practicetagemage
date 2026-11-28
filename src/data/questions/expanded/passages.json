@@ -167,6 +167,18 @@
     ]
   },
   {
+    "id": "PASS-TR-36",
+    "pool": "training",
+    "title": "Péages urbains : pourquoi l’efficacité économique ne suffit pas à convaincre",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "Pour les économistes des transports, le péage urbain fait figure de solution presque évidente. En faisant payer l’accès automobile aux centres congestionnés aux heures de pointe, on incite les conducteurs dont le trajet est le moins urgent à décaler leur départ, à emprunter les transports collectifs ou à partager leur véhicule. Le temps gagné par l’ensemble des usagers, y compris les bus et les livreurs, dépasse largement le montant acquitté, tout en réduisant le bruit et les émissions locales. Pourtant, malgré ce bilan théorique solide, seules quelques métropoles européennes ont franchi le pas, tandis que de nombreux projets ont été abandonnés face à la contestation.",
+      "L’expérience de Stockholm éclaire ce paradoxe. Lorsque la capitale suédoise a instauré un péage à titre d’essai en 2006, près de 70 % des habitants s’y déclaraient hostiles avant la mise en service, craignant une entrave quotidienne à leurs déplacements. Le trafic automobile a reculé d’environ 20 % dès les premières semaines, les temps de parcours se sont raccourcis et la qualité de l’air s’est améliorée. Soumis à référendum sept mois plus tard, le dispositif a finalement été approuvé par une courte majorité des électeurs de la ville. L’adhésion n’a pas précédé la mesure ; elle a suivi la preuve tangible de ses effets.",
+      "Cette réussite ne doit cependant pas masquer la principale critique adressée au péage urbain : son caractère potentiellement inéquitable. Un tarif fixe pèse proportionnellement plus lourd sur les ménages modestes habitant en grande couronne, souvent contraints d’utiliser leur voiture faute de desserte ferroviaire fiable, que sur les cadres résidant près du centre. Réduire la congestion en écartant les conducteurs les moins fortunés résout un problème technique au prix d’une fracture territoriale que les élus redoutent à juste titre, d’autant que les catégories les plus exposées s’estiment déjà tenues à l’écart des décisions métropolitaines.",
+      "L’échec ou le succès d’un péage urbain se joue donc moins sur son principe tarifaire que sur l’usage de ses recettes. À mon sens, une telle mesure ne devient politiquement défendable que si les investissements dans les transports en commun la précèdent et si les sommes perçues y sont intégralement affectées. Sans alternative crédible offerte avant le premier euro prélevé, le péage apparaît non comme un outil de régulation, mais comme une sanction fiscale de plus."
+    ]
+  },
+  {
     "id": "PASS-LIB-37",
     "pool": "training",
     "title": "Une ligne à blanc",
@@ -174,6 +186,42 @@
     "paragraphs": [
       "Dans son poème, Lise laisse une ligne blanche entre le départ du car et le retour du voyageur. Le maquettiste croit gagner de la place en la supprimant. À lecture haute, les deux événements semblent désormais se suivre dans la même matinée.",
       "Lise demande qu’on rétablisse le blanc. Elle ne veut surtout pas écrire « vingt ans plus tard » : elle tient à ce que chacun éprouve la durée avant de chercher à la compter."
+    ]
+  },
+  {
+    "id": "PASS-TR-37",
+    "pool": "training",
+    "title": "Résistance aux antibiotiques : une impasse économique autant que biologique",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "La montée de l’antibiorésistance est généralement présentée comme une course biologique entre la science médicale et l’évolution des bactéries. À chaque traitement, les souches les plus vulnérables disparaissent tandis que les rares bactéries porteuses de mutations protectrices survivent et se multiplient, transmettant parfois leurs gènes de résistance à des espèces voisines. L’usage massif d’antibiotiques en médecine humaine comme en élevage a accéléré ce mécanisme naturel. Ce diagnostic est exact, mais il laisse dans l’ombre une autre raison pour laquelle l’arsenal thérapeutique s’épuise : la découverte de nouvelles molécules n’est plus rentable.",
+      "Le modèle économique du médicament repose en effet sur le volume des ventes : un laboratoire engage plusieurs centaines de millions d’euros en recherche et en essais cliniques, puis rentabilise cet investissement en vendant largement le traitement pendant la durée du brevet. Or un nouvel antibiotique efficace contre des bactéries multirésistantes obéit à la logique inverse. Pour éviter qu’il ne perde à son tour son efficacité, les hôpitaux le réservent aux cas graves en dernier recours et en limitent strictement la prescription, souvent à quelques jours par patient. Plus le médicament est précieux pour la santé publique, moins il se vend.",
+      "Les conséquences de ce paradoxe sont déjà visibles. Plusieurs grands groupes pharmaceutiques ont fermé leurs départements de recherche sur les antibactériens au cours des quinze dernières années, préférant concentrer leurs capitaux sur les maladies chroniques ou l’oncologie, où les traitements sont prescrits longtemps et à prix élevé. Quant aux jeunes entreprises de biotechnologie qui parviennent à mettre un nouvel antibiotique sur le marché, certaines ont fait faillite peu après l’autorisation de mise sur le marché, faute de recettes suffisantes pour couvrir leurs coûts fixes de production et de distribution.",
+      "Face à cette défaillance du marché, quelques pays expérimentent un mécanisme de découplage. Le Royaume-Uni rémunère désormais certains laboratoires par un forfait annuel fixe, calculé selon l’utilité clinique estimée de la molécule et non selon le nombre de boîtes vendues. Je crois que cette logique d’abonnement, comparable à une assurance incendie que l’on paie en espérant ne jamais s’en servir, indique la seule voie viable. Sans refonte du mode de financement, même les avancées biologiques les plus prometteuses resteront dans les tiroirs."
+    ]
+  },
+  {
+    "id": "PASS-TR-38",
+    "pool": "training",
+    "title": "De la lecture à voix haute au silence de la page",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "Dans l’Antiquité gréco-romaine, les manuscrits ignoraient presque toujours les espaces entre les mots. Les lettres s’enchaînaient en lignes continues, sans ponctuation régulière, selon un usage appelé scriptio continua. Déchiffrer un tel texte exigeait de prononcer les syllabes à mi-voix afin que l’oreille découpe ce que l’œil percevait comme un ruban uniforme, au prix d’une préparation patiente avant toute lecture publique. Lire était alors une activité sonore, souvent collective, et la lecture silencieuse restait si rare que saint Augustin s’étonna, dans ses Confessions, de voir l’évêque Ambroise parcourir une page sans remuer les lèvres.",
+      "La transformation décisive ne vint pas des grands centres méditerranéens, pourtant riches en bibliothèques et en écoles de rhétorique, mais des monastères irlandais et anglo-saxons des VIIe et VIIIe siècles. Confrontés au latin comme à une langue étrangère, les copistes insulaires prirent l’habitude de séparer les mots par des blancs et d’introduire des signes de ponctuation pour faciliter le déchiffrage. Cette innovation pratique, conçue pour aider des lecteurs non natifs, gagna peu à peu le continent européen, grâce aux échanges entre abbayes, et s’imposa dans les universités médiévales à partir du XIIe siècle.",
+      "En allégeant l’effort de décodage oral, la séparation des mots permit à l’œil de saisir directement le sens. La lecture devint plus rapide, plus silencieuse et surtout plus analytique : on pouvait désormais comparer plusieurs passages d’un même traité, revenir en arrière sans perdre le fil, constituer des index et annoter les marges. Certains historiens soulignent aussi qu’une lecture à l’abri des oreilles voisines favorisa l’examen critique et l’expression de pensées hétérodoxes, plus difficiles à contrôler lorsqu’elles ne résonnent plus dans une salle commune.",
+      "Il serait toutefois excessif d’attribuer à quelques millimètres d’espace blanc l’essor de l’esprit critique ou de l’individu moderne ; les mutations religieuses, juridiques et scolaires ont pesé d’un poids au moins comparable dans cette évolution lente. Il me semble néanmoins que cet épisode rappelle une vérité souvent oubliée : la forme matérielle d’un texte n’est jamais un simple emballage neutre. La manière dont les signes sont disposés sur un support oriente déjà la façon dont nous pensons ce que nous lisons."
+    ]
+  },
+  {
+    "id": "PASS-TR-39",
+    "pool": "training",
+    "title": "Architecture vernaculaire et chaleur urbaine : s’inspirer sans idéaliser",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "À mesure que les canicules s’allongent, architectes et urbanistes redécouvrent les savoir-faire bâtis des régions chaudes et arides. Des ruelles étroites des médinas maghrébines aux patios ombragés d’Andalousie, en passant par les murs épais en terre crue et les tours à vent iraniennes, les sociétés anciennes ont conçu des dispositifs passifs capables de maintenir une fraîcheur relative sans énergie mécanique. L’intérêt contemporain pour cette architecture dite vernaculaire répond à une urgence réelle : la climatisation électrique, en rejetant de la chaleur dans la rue, aggrave l’îlot de chaleur urbain qu’elle prétend combattre et alourdit les pics de demande énergétique.",
+      "Les principes physiques mobilisés par ces constructions sont remarquablement cohérents. Les murs massifs absorbent la chaleur durant la journée et la restituent la nuit, lorsqu’une ventilation traversante permet de l’évacuer. Les tours à vent, appelées badgirs en Iran, captent les brises en altitude pour les diriger vers les pièces basses, parfois au-dessus d’un bassin qui rafraîchit l’air par évaporation. Quant aux façades blanchies à la chaux et aux ruelles serrées, elles limitent l’ensoleillement direct des parois et créent des microclimats praticables même en plein été.",
+      "Transposer tels quels ces modèles dans les métropoles actuelles se heurte pourtant à des obstacles majeurs. La plupart de ces dispositifs exigent des nuits suffisamment fraîches pour décharger les murs, condition qui disparaît lorsque le bitume et le béton maintiennent des températures nocturnes élevées. En outre, les tours à vent et les maisons à patio s’accordent mal avec les fortes densités verticales, les normes acoustiques ou les impératifs d’accessibilité des immeubles collectifs contemporains. Leur efficacité reposait aussi sur des modes de vie adaptés, où l’on changeait de pièce selon l’heure du jour et où l’on acceptait des écarts thermiques plus marqués qu’aujourd’hui.",
+      "L’architecture vernaculaire ne fournit donc pas un catalogue de formes à copier par nostalgie. À mes yeux, sa valeur réside dans une méthode : concevoir d’abord le bâtiment en fonction du climat local, de l’orientation solaire et des courants d’air, avant de recourir aux équipements mécaniques. En combinant cette sobriété passive avec des matériaux modernes et une végétalisation réfléchie, les villes contemporaines peuvent réduire nettement leur dépendance à la climatisation sans prétendre ressusciter un passé révolu."
     ]
   },
   {
