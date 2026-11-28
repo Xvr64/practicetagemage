@@ -11,7 +11,10 @@ import {
   QUESTION_MAP,
   TRAINING_QUESTIONS,
 } from "../src/data/questions";
+import { FAMILIES } from "../src/data/questions/families";
 import { SKILL_MAP, SKILLS } from "../src/data/skills";
+import { extractPassageQuotes } from "../src/lib/annotations";
+import { verifyAdditionalCalcul } from "./quantitative-checks";
 
 const errors: string[] = [];
 
@@ -32,8 +35,8 @@ check(
   `Expected >= 90 exam questions, got ${EXAM_QUESTIONS.length}`,
 );
 check(
-  TRAINING_QUESTIONS.length >= 36,
-  `Expected >= 36 training questions, got ${TRAINING_QUESTIONS.length}`,
+  TRAINING_QUESTIONS.length >= 600,
+  `Expected >= 600 training questions, got ${TRAINING_QUESTIONS.length}`,
 );
 check(
   DIAGNOSTIC_QUESTIONS.length === 12,
@@ -63,7 +66,7 @@ for (const sub of OFFICIAL_SUBTESTS) {
   const trCount = TRAINING_QUESTIONS.filter((q) => q.subtest === sub.id).length;
   const dgCount = DIAGNOSTIC_QUESTIONS.filter((q) => q.subtest === sub.id).length;
   check(exCount === 15, `Exam ${sub.id}: expected 15, got ${exCount}`);
-  check(trCount >= 6, `Training ${sub.id}: expected >= 6, got ${trCount}`);
+  check(trCount >= 100, `Training ${sub.id}: expected >= 100, got ${trCount}`);
   check(dgCount === 2, `Diagnostic ${sub.id}: expected 2, got ${dgCount}`);
 }
 
@@ -128,6 +131,13 @@ for (const q of ALL_QUESTIONS) {
     );
   }
 
+  if (q.pool === "training") {
+    check(
+      Boolean(q.family && FAMILIES[q.family]),
+      `${q.id}: training question missing valid family (${q.family ?? "none"})`,
+    );
+  }
+
   if (q.subtest === "comprehension") {
     check(Boolean(q.passageId), `${q.id}: comprehension missing passageId`);
     if (q.passageId) {
@@ -144,6 +154,12 @@ for (const q of ALL_QUESTIONS) {
       Boolean(q.passageEvidence && q.passageEvidence.trim().length > 8),
       `${q.id}: comprehension missing passageEvidence`,
     );
+    if (q.pool === "training") {
+      check(
+        extractPassageQuotes(q).length > 0,
+        `${q.id}: comprehension training question has no extractable passage quote`,
+      );
+    }
   }
 
   if (q.visual) {
@@ -211,6 +227,11 @@ for (const [id, expected, parser] of calcChecks) {
       `${id}: math mismatch! expected ${expected}, choice[${q.correctIndex}] = "${q.choices[q.correctIndex]}" (parsed ${actual})`,
     );
   }
+}
+
+// 6. Programmatic arithmetic & unit verification of TR-CALC-11..100
+for (const err of verifyAdditionalCalcul(QUESTION_MAP)) {
+  errors.push(err);
 }
 
 if (errors.length > 0) {

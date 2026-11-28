@@ -268,12 +268,25 @@ export function selectNextFeedQuestion(
   for (const item of feed.retryQueue) {
     if (feed.stepCount < item.dueAtStep) continue;
     if (filter.kind !== "skill" && item.skillId === lastSkillId) continue;
-    const retryMatch = candidates.find(
+    const missedQ =
+      item.excludeQuestionIds.length > 0
+        ? QUESTION_MAP[item.excludeQuestionIds[item.excludeQuestionIds.length - 1]]
+        : undefined;
+    const matchingSkill = candidates.filter(
       (q) =>
         q.skillId === item.skillId &&
         !item.excludeQuestionIds.includes(q.id) &&
         matchesFilter(q, filter),
     );
+    // Prefer a targeted variant (same variantGroup or same family) before falling back to any unseen question on the skill
+    const retryMatch =
+      (missedQ?.variantGroup
+        ? matchingSkill.find((q) => q.variantGroup === missedQ.variantGroup)
+        : undefined) ??
+      (missedQ?.family
+        ? matchingSkill.find((q) => q.family === missedQ.family)
+        : undefined) ??
+      matchingSkill[0];
     if (retryMatch) {
       return {
         question: retryMatch,
@@ -323,10 +336,45 @@ export function selectNextFeedQuestion(
   const skillMetrics = computeAllSkillMetrics(state.attempts, nowMs);
 
   const recentSkills = feed.recentSkillIds.slice(-3);
-  const recentSubtests = feed.recentQuestionIds
-    .slice(-2)
-    .map((id) => QUESTION_MAP[id]?.subtest)
-    .filter((s): s is SubtestId => Boolean(s));
+  const trailIds = [
+    ...feed.recentQuestionIds,
+    ...(currentQuestionId &&
+    feed.recentQuestionIds[feed.recentQuestionIds.length - 1] !== currentQuestionId
+      ? [currentQuestionId]
+      : []),
+  ];
+  const recentTrailQuestions = trailIds
+    .slice(-12)
+    .map((id) => QUESTION_MAP[id])
+    .filter((q): q is Question => Boolean(q));
+
+  const recentSubtests = recentTrailQuestions.slice(-2).map((q) => q.subtest);
+  const lastFamily = lastQuestion?.family ?? null;
+  const recentFamilies3 = recentTrailQuestions
+    .slice(-3)
+    .map((q) => q.family)
+    .filter((f): f is string => Boolean(f));
+  const familyRecentCounts = new Map<string, number>();
+  for (const rq of recentTrailQuestions) {
+    if (rq.family) {
+      familyRecentCounts.set(rq.family, (familyRecentCounts.get(rq.family) ?? 0) + 1);
+    }
+  }
+
+  const lastPassageId = lastQuestion?.passageId ?? null;
+  const recentPassageIds = new Set(
+    recentTrailQuestions
+      .slice(-5)
+      .map((q) => q.passageId)
+      .filter((p): p is string => Boolean(p)),
+  );
+  const recentVariantGroups = new Set(
+    recentTrailQuestions
+      .slice(-6)
+      .map((q) => q.variantGroup)
+      .filter((g): g is string => Boolean(g)),
+  );
+  const lastTwoDifficulties = recentTrailQuestions.slice(-2).map((q) => q.difficulty);
 
   let best: Question = candidates[0];
   let bestScore = -Infinity;
@@ -336,8 +384,12 @@ export function selectNextFeedQuestion(
     const m = skillMetrics[q.skillId];
     let score = 0;
 
-    // Real priorities from recommendation engine
-    score += recWeights.get(q.skillId) ?? 0;
+    // Real priorities from recommendation engine (in "for_me" mode; inside a single subtest, let variety lead!)
+    if (filter.kind === "for_me") {
+      score += recWeights.get(q.skillId) ?? 0;
+    } else {
+      score += Math.round((recWeights.get(q.skillId) ?? 0) * 0.25);
+    }
 
     // If a retry is already scheduled for a few steps ahead, hold off slightly so it lands at the planned spacing
     if (filter.kind === "for_me" && pendingFutureRetrySkills.has(q.skillId)) {
@@ -355,11 +407,11 @@ export function selectNextFeedQuestion(
     const len = exerciseLengthCategory(q);
     if (filter.kind !== "subtest" || filter.subtest !== "comprehension") {
       if (len === "short") {
-        score += sessionCardIndex === 0 ? 24 : sessionCardIndex === 1 ? 12 : 5;
+        score += sessionCardIndex === 0 ? 18 : sessionCardIndex === 1 ? 8 : 2;
       } else if (len === "medium") {
-        score += sessionCardIndex === 0 ? 8 : 2;
+        score += sessionCardIndex === 0 ? 6 : 1;
       } else {
-        score += sessionCardIndex === 0 ? -18 : sessionCardIndex === 1 ? -6 : 0;
+        score += sessionCardIndex === 0 ? -16 : sessionCardIndex === 1 ? -5 : 0;
       }
     }
 
@@ -373,10 +425,35 @@ export function selectNextFeedQuestion(
       else if (recentSubtests.includes(q.subtest)) score -= 10;
     }
 
-    // Gentle difficulty curve on unfamiliar skills
-    if (m.totalAttempts === 0) {
-      if (q.difficulty === 1) score += 5;
+    // Fine-grained reasoning family variety (prevents monotonous streaks inside a subtest)
+    if (q.family) {
+      if (q.family === lastFamily) score -= 65;
+      else if (recentFamilies3.includes(q.family)) score -= 30;
+      const famCount = familyRecentCounts.get(q.family) ?? 0;
+      if (famCount > 0) score -= famCount * 14;
+    }
+
+    // Space out questions sharing the same reading passage in Compréhension
+    if (q.passageId) {
+      if (q.passageId === lastPassageId) score -= 90;
+      else if (recentPassageIds.has(q.passageId)) score -= 55;
+    }
+
+    // Space out numeric/structural variants belonging to the same variantGroup
+    if (q.variantGroup && recentVariantGroups.has(q.variantGroup)) {
+      score -= 70;
+    }
+
+    // Gentle difficulty curve on entry, then natural variation across 1 / 2 / 3
+    if (sessionCardIndex === 0 && m.totalAttempts === 0) {
+      if (q.difficulty === 1) score += 6;
       else if (q.difficulty === 2) score += 2;
+    } else if (
+      lastTwoDifficulties.length === 2 &&
+      lastTwoDifficulties[0] === q.difficulty &&
+      lastTwoDifficulties[1] === q.difficulty
+    ) {
+      score -= 12;
     }
 
     // If cycling back through previously skipped items, bring oldest-skipped first

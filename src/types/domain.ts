@@ -109,6 +109,8 @@ export interface Question {
   isDiagnostic?: boolean; // true for the 12 diagnostic questions (2 per subtest)
   subtest: SubtestId;
   skillId: string;
+  /** Reasoning family (finer than skillId) used to vary problems and space out variants */
+  family?: string;
   difficulty: Difficulty;
   /** Optional reading passage ID (for Compréhension de textes) */
   passageId?: string;

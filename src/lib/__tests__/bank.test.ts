@@ -15,15 +15,15 @@ import {
 import { SKILL_MAP, SKILLS } from "@/data/skills";
 
 describe("Question bank integrity & mathematical verification", () => {
-  it("contains 90 exam-only questions and 60 distinct training questions (12 diagnostic)", () => {
+  it("contains 90 exam-only questions and at least 600 distinct training questions (100+ per subtest, 12 diagnostic)", () => {
     expect(EXAM_QUESTIONS).toHaveLength(90);
-    expect(TRAINING_QUESTIONS).toHaveLength(60);
+    expect(TRAINING_QUESTIONS.length).toBeGreaterThanOrEqual(600);
     expect(DIAGNOSTIC_QUESTIONS).toHaveLength(12);
-    expect(ALL_QUESTIONS).toHaveLength(150);
+    expect(ALL_QUESTIONS).toHaveLength(EXAM_QUESTIONS.length + TRAINING_QUESTIONS.length);
 
     for (const sub of OFFICIAL_SUBTESTS) {
       expect(EXAM_QUESTIONS.filter((q) => q.subtest === sub.id)).toHaveLength(15);
-      expect(TRAINING_QUESTIONS.filter((q) => q.subtest === sub.id)).toHaveLength(10);
+      expect(TRAINING_QUESTIONS.filter((q) => q.subtest === sub.id).length).toBeGreaterThanOrEqual(100);
       expect(DIAGNOSTIC_QUESTIONS.filter((q) => q.subtest === sub.id)).toHaveLength(2);
     }
   });

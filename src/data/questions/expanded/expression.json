@@ -1,0 +1,2309 @@
+[
+  {
+    "id": "TR-EXPR-11",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-relatif",
+    "difficulty": 2,
+    "prompt": "Complétez la phrase. « La passerelle au pied … les barques attendent sera repeinte. »",
+    "choices": [
+      "dont",
+      "duquel",
+      "à laquelle",
+      "où",
+      "de laquelle"
+    ],
+    "correctIndex": 4,
+    "hint": "Rétablis le groupe « au pied de la passerelle ».",
+    "explanation": "La locution « au pied de » conserve sa préposition. Le relatif composé s’accorde au féminin singulier avec « passerelle ».",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-12",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-condition-necessaire",
+    "difficulty": 2,
+    "prompt": "« Seuls les dossiers datés peuvent être relus en séance. » Que garantit cette règle ?",
+    "choices": [
+      "Tout dossier daté sera relu en séance.",
+      "Tout dossier relu en séance porte une date.",
+      "Aucun dossier daté ne sera écarté.",
+      "Il suffit de dater un dossier pour obtenir sa relecture.",
+      "Les dossiers sans date seront relus en dernier."
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche ce que tu peux affirmer à partir d’une relecture effective.",
+    "explanation": "« Seuls » fait de la date une condition nécessaire. Il ne promet de relecture à aucun dossier.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-13",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-reprise",
+    "difficulty": 1,
+    "prompt": "« Léa a emprunté une lampe et deux réflecteurs. … diffusent la lumière sur les côtés de la scène. » Quelle reprise désigne précisément les réflecteurs ?",
+    "choices": [
+      "Cette dernière",
+      "L’ensemble de ce matériel",
+      "L’un d’eux",
+      "Ces deux accessoires",
+      "Celle-ci"
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie le nombre d’objets désignés et l’accord du verbe.",
+    "explanation": "« Ces deux accessoires » reprend les deux réflecteurs et commande le pluriel « diffusent ». L’ensemble du matériel inclurait la lampe.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-14",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-paronyme",
+    "difficulty": 1,
+    "prompt": "Dans une note sur le bruit, quel verbe signifie exactement « rendre moins intense » ? « Les rideaux épais peuvent … la résonance. »",
+    "choices": [
+      "atténuer",
+      "atteindre",
+      "attester",
+      "attiser",
+      "anticiper"
+    ],
+    "correctIndex": 0,
+    "hint": "Imagine l’effet recherché sur le volume sonore.",
+    "explanation": "Atténuer une résonance consiste à en diminuer l’intensité. Attiser exprimerait l’effet inverse.",
+    "shortMethod": "Vérifie le sens précis du mot dans son contexte et élimine paronymes, impropriétés et pléonasmes.",
+    "family": "expr-lexique"
+  },
+  {
+    "id": "TR-EXPR-15",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-quantificateur",
+    "difficulty": 2,
+    "prompt": "« Les restaurateurs n’ont pas tous accepté le report. » Quelle formulation garde exactement la portée de la négation ?",
+    "choices": [
+      "Aucun restaurateur n’a accepté le report.",
+      "Un seul restaurateur a refusé le report.",
+      "La plupart ont accepté le report.",
+      "Au moins un restaurateur n’a pas accepté le report.",
+      "Quelques restaurateurs ont nécessairement accepté le report."
+    ],
+    "correctIndex": 3,
+    "hint": "Place la négation sur « tous ».",
+    "explanation": "Nier un accord unanime garantit au moins une non-acceptation. Le nombre d’accords peut même être nul.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-16",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-concession",
+    "difficulty": 2,
+    "prompt": "Le bilan oppose une faiblesse à un résultat inattendu. « … un tirage limité, cette revue a touché des lecteurs sur trois continents. »",
+    "choices": [
+      "Malgré",
+      "Grâce exclusivement à",
+      "Par suite de",
+      "À proportion de",
+      "Faute de"
+    ],
+    "correctIndex": 0,
+    "hint": "Le premier groupe présente ce qui aurait pu limiter le résultat.",
+    "explanation": "« Malgré » introduit l’obstacle dont le résultat déjoue l’effet attendu. Un lien causal changerait le sens annoncé.",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-17",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-accord-participe",
+    "difficulty": 3,
+    "prompt": "Choisissez la forme qui complète « Voici les empreintes que les techniciennes ont … sur le métal ».",
+    "choices": [
+      "relevé",
+      "relevés",
+      "relevées",
+      "relevée",
+      "relever"
+    ],
+    "correctIndex": 2,
+    "hint": "Demande-toi ce que les techniciennes ont relevé et où ce complément se trouve.",
+    "explanation": "Le complément direct « que » représente les empreintes et précède « ont relevées ». Le participe passé prend le féminin pluriel.",
+    "shortMethod": "Repère d’abord le sujet ou le COD placé avant le verbe, puis applique la règle d’accord sans te fier au mot le plus proche.",
+    "family": "expr-accords"
+  },
+  {
+    "id": "TR-EXPR-18",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-chronologie",
+    "difficulty": 1,
+    "prompt": "« À peine le rideau s’était-il levé que le projecteur s’est éteint. » Quelle phrase respecte l’ordre et le délai ?",
+    "choices": [
+      "Le rideau s’est levé dès que le projecteur s’est éteint.",
+      "Le projecteur s’éteignait déjà depuis longtemps au lever du rideau.",
+      "Le rideau s’est levé pour que le projecteur s’éteigne.",
+      "Le rideau ne s’est jamais levé.",
+      "Le projecteur s’est éteint juste après le lever du rideau."
+    ],
+    "correctIndex": 4,
+    "hint": "Distingue l’événement initial et celui qui le suit immédiatement.",
+    "explanation": "« À peine… que » place l’extinction immédiatement après le lever du rideau et n’indique aucune intention.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-19",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-progression",
+    "difficulty": 2,
+    "prompt": "Trois phrases décrivent un tirage photographique. P « On plonge ensuite la feuille dans le révélateur. » Q « L’image ainsi apparue reste fragile. » R « Dans l’obscurité, on expose d’abord le papier sensible. » Quel ordre respecte les reprises ?",
+    "choices": [
+      "P, R, Q",
+      "R, P, Q",
+      "Q, R, P",
+      "R, Q, P",
+      "Q, P, R"
+    ],
+    "correctIndex": 1,
+    "hint": "Relie « ainsi apparue » à l’étape qui fait apparaître l’image.",
+    "explanation": "« D’abord » impose R en tête. Le révélateur de P fait apparaître l’image que reprend Q.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-20",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-construction-verbale",
+    "difficulty": 2,
+    "prompt": "Quelle phrase conserve le sens de « permettre aux apprentis d’accéder à l’atelier » avec une construction correcte du verbe « autoriser » ?",
+    "choices": [
+      "On autorise aux apprentis d’accéder à l’atelier.",
+      "On autorise aux apprentis à accéder à l’atelier.",
+      "On autorise les apprentis d’accéder à l’atelier.",
+      "On autorise des apprentis que d’accéder à l’atelier.",
+      "On autorise les apprentis à accéder à l’atelier."
+    ],
+    "correctIndex": 4,
+    "hint": "Rétablis les deux compléments du verbe.",
+    "explanation": "On autorise quelqu’un à faire quelque chose. Le premier complément est direct et l’infinitif est introduit par « à ».",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-21",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-modalite",
+    "difficulty": 2,
+    "prompt": "Le rapport indique que « la fuite pourrait provenir du joint ». Quelle reformulation garde le même degré de certitude ?",
+    "choices": [
+      "La fuite provient sans doute aucun du joint.",
+      "Le joint est une origine possible de la fuite.",
+      "La fuite ne peut provenir que du joint.",
+      "La fuite proviendra du joint.",
+      "Une fuite du joint a été écartée."
+    ],
+    "correctIndex": 1,
+    "hint": "Distingue une hypothèse d’un diagnostic établi.",
+    "explanation": "Le conditionnel présente une possibilité. Il n’impose ni cause unique, ni constat, ni prédiction certaine.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-22",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-rectification",
+    "difficulty": 2,
+    "prompt": "« Le copiste a conservé chaque rature. … : il a même dessiné le pâté d’encre au bas du feuillet. » Quelle transition annonce un degré supplémentaire de fidélité ?",
+    "choices": [
+      "Il a pourtant simplifié sa tâche",
+      "Il a changé de modèle",
+      "Il a donc effacé ces traces",
+      "Il est allé plus loin",
+      "Il s’est arrêté là"
+    ],
+    "correctIndex": 3,
+    "hint": "Cherche le lien entre la conservation des ratures et l’imitation d’une tache.",
+    "explanation": "Le second fait pousse la fidélité plus loin. « Même » signale cette progression.",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-23",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-accord-sujet",
+    "difficulty": 2,
+    "prompt": "Complétez « Au fond du tiroir, sous trois enveloppes, … la clef et le jeton ».",
+    "choices": [
+      "se trouvent",
+      "se trouve",
+      "se trouvant",
+      "se trouvait",
+      "se trouver"
+    ],
+    "correctIndex": 0,
+    "hint": "Replace le sujet avant le verbe.",
+    "explanation": "La clef et le jeton forment un sujet pluriel. Les compléments de lieu en tête de phrase ne commandent aucun accord.",
+    "shortMethod": "Repère d’abord le sujet ou le COD placé avant le verbe, puis applique la règle d’accord sans te fier au mot le plus proche.",
+    "family": "expr-accords"
+  },
+  {
+    "id": "TR-EXPR-24",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-restriction",
+    "difficulty": 3,
+    "prompt": "« Pour cette édition, la gratuité est limitée à la consultation sur place des plans. » Quelle information peut figurer sur l’affiche ?",
+    "choices": [
+      "Tous les usages des plans sont gratuits sur place.",
+      "Les plans sont gratuits à emporter pour cette édition.",
+      "Seule la consultation des plans sur place est gratuite pour cette édition.",
+      "Consulter gratuitement les plans exige de les emprunter.",
+      "La consultation sur place restera gratuite pour les éditions suivantes."
+    ],
+    "correctIndex": 2,
+    "hint": "Conserve ensemble le lieu, l’usage et la limite temporelle.",
+    "explanation": "Le texte limite la gratuité à une activité, à un lieu et à l’édition en cours. Il ne s’engage sur aucune édition future.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-25",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-connecteur-condition",
+    "difficulty": 1,
+    "prompt": "Le conservateur impose une condition préalable. « Le prêt sera accordé … le musée fournisse une caisse climatisée. »",
+    "choices": [
+      "à condition que",
+      "bien que",
+      "depuis que",
+      "si bien que",
+      "après que"
+    ],
+    "correctIndex": 0,
+    "hint": "Identifie le rapport demandé avant de tester le mode du verbe.",
+    "explanation": "« À condition que » introduit l’exigence préalable et se construit avec le subjonctif « fournisse ».",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-26",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-precision-lexicale",
+    "difficulty": 1,
+    "prompt": "Quel mot nomme la personne à laquelle une lettre est envoyée ?",
+    "choices": [
+      "Le signataire",
+      "L’expéditeur",
+      "Le destinataire",
+      "Le mandataire",
+      "Le dépositaire"
+    ],
+    "correctIndex": 2,
+    "hint": "Distingue celui qui envoie, celui qui signe et celui à qui l’on écrit.",
+    "explanation": "Le destinataire est la personne à qui l’envoi est destiné. Le signataire signe et l’expéditeur envoie.",
+    "shortMethod": "Vérifie le sens précis du mot dans son contexte et élimine paronymes, impropriétés et pléonasmes.",
+    "family": "expr-lexique"
+  },
+  {
+    "id": "TR-EXPR-27",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-comparaison",
+    "difficulty": 2,
+    "prompt": "« Le grand four consomme moins par pièce, mais davantage par fournée. » Quelle phrase préserve les deux comparaisons ?",
+    "choices": [
+      "Le grand four consomme moins quelle que soit l’unité retenue.",
+      "Chaque pièce exige davantage d’énergie dans le grand four.",
+      "Une fournée du grand four consomme moins malgré des pièces plus coûteuses à cuire.",
+      "Le grand four réduit seulement le nombre de fournées.",
+      "Avec le grand four, le coût énergétique unitaire baisse, tandis que la consommation de toute une fournée augmente, à prix de l’énergie constant."
+    ],
+    "correctIndex": 4,
+    "hint": "Garde le bon dénominateur pour chacune des deux comparaisons.",
+    "explanation": "À prix de l’énergie constant, moins d’énergie par pièce réduit le coût énergétique unitaire. La fournée complète reste plus gourmande.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-28",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-exemple",
+    "difficulty": 1,
+    "prompt": "« Certaines décisions de restauration sont réversibles. …, un cadre de maintien simplement vissé peut être retiré. » Quel lien annonce le cas particulier ?",
+    "choices": [
+      "Au contraire",
+      "Par exemple",
+      "En définitive seulement",
+      "En dépit de cela",
+      "Pour cette seule raison"
+    ],
+    "correctIndex": 1,
+    "hint": "La seconde phrase illustre une propriété de la première.",
+    "explanation": "Le cadre démontable constitue un exemple de décision réversible. Il ne contredit pas la première phrase.",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-29",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-relatif",
+    "difficulty": 3,
+    "prompt": "Fusionnez « Le comité s’oppose à cette mesure. La mesure sera discutée demain. » en gardant le verbe « s’opposer ».",
+    "choices": [
+      "La mesure que le comité s’oppose sera discutée demain.",
+      "La mesure dont le comité s’oppose sera discutée demain.",
+      "La mesure à qui le comité s’oppose à elle sera discutée demain.",
+      "La mesure à laquelle le comité s’oppose sera discutée demain.",
+      "La mesure pour laquelle s’oppose le comité à sera discutée demain."
+    ],
+    "correctIndex": 3,
+    "hint": "Le relatif doit conserver la préposition exigée par « s’opposer ».",
+    "explanation": "On s’oppose à une mesure. La préposition « à » et « laquelle » reprennent ce complément féminin.",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-30",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-attribution",
+    "difficulty": 3,
+    "prompt": "« Selon la fabricante, le défaut serait lié au transport. » Quelle note de synthèse conserve la source et la réserve ?",
+    "choices": [
+      "Le transporteur reconnaît avoir causé le défaut.",
+      "La fabricante avance l’hypothèse d’un dommage lié au transport.",
+      "Un expert confirme que le transport a provoqué le défaut.",
+      "La fabricante exclut la responsabilité du transport.",
+      "Le défaut impose à la fabricante de changer de transporteur."
+    ],
+    "correctIndex": 1,
+    "hint": "Garde la personne qui parle et la force de son affirmation.",
+    "explanation": "La fabricante formule une hypothèse. Aucun avis du transporteur, aucune expertise indépendante et aucune décision ne sont rapportés.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-31",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-ellipse",
+    "difficulty": 2,
+    "prompt": "« Le premier thermomètre mesure l’air ambiant, le second, la température du bain. » Quel élément manque volontairement après « le second » ?",
+    "choices": [
+      "refroidit",
+      "est plongé dans",
+      "corrige",
+      "mesure",
+      "annonce une hausse de"
+    ],
+    "correctIndex": 3,
+    "hint": "Restitue le verbe commun aux deux propositions parallèles.",
+    "explanation": "La virgule marque l’ellipse de « mesure ». Les deux thermomètres se distinguent par la grandeur observée.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-32",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-ambiguite",
+    "difficulty": 3,
+    "prompt": "Le message doit attribuer sans ambiguïté l’agenda à Nadia. Quelle rédaction convient ?",
+    "choices": [
+      "Nadia confie à Zoé l’agenda qui appartient à Nadia.",
+      "Nadia confie son agenda à Zoé, qui le cherchait.",
+      "Nadia rejoint Zoé avec son agenda.",
+      "Nadia remet à Zoé l’agenda de cette dernière.",
+      "Nadia montre à Zoé un agenda trouvé chez elle."
+    ],
+    "correctIndex": 0,
+    "hint": "Une reprise possessive peut changer de référent selon le contexte.",
+    "explanation": "Le complément « qui appartient à Nadia » nomme explicitement la propriétaire. Les autres formulations laissent une interprétation ouverte ou désignent Zoé.",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-33",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-homophone",
+    "difficulty": 1,
+    "prompt": "« Il faut vérifier … le frein tient avant de déplacer la presse. » Quel mot introduit ici une interrogation indirecte ?",
+    "choices": [
+      "s’y",
+      "ci",
+      "si",
+      "sitôt",
+      "soit"
+    ],
+    "correctIndex": 2,
+    "hint": "Transforme la subordonnée en question directe.",
+    "explanation": "La question directe est « Le frein tient-il ? ». « Si » introduit cette interrogation indirecte appelant oui ou non.",
+    "shortMethod": "Vérifie le sens précis du mot dans son contexte et élimine paronymes, impropriétés et pléonasmes.",
+    "family": "expr-lexique"
+  },
+  {
+    "id": "TR-EXPR-34",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-consequence",
+    "difficulty": 1,
+    "prompt": "« La nouvelle toile est translucide. …, il faut masquer les câbles placés derrière elle. » Quel connecteur introduit la conséquence pratique ?",
+    "choices": [
+      "En revanche",
+      "À l’inverse",
+      "À titre de comparaison",
+      "Pourtant",
+      "Par conséquent"
+    ],
+    "correctIndex": 4,
+    "hint": "Demande-toi si la seconde phrase découle de la première.",
+    "explanation": "Comme les câbles risquent de se voir à travers la toile, il faut les masquer. « Par conséquent » annonce cette décision.",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-35",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-seuil",
+    "difficulty": 2,
+    "prompt": "Un règlement impose une présence « au plus tard dix minutes avant le départ ». Pour un départ à 14 h, que signifie la consigne ?",
+    "choices": [
+      "Arriver entre 13 h 50 et 14 h.",
+      "Être présent à 14 h 10 au plus tard.",
+      "Être présent à 13 h 50 ou avant.",
+      "Arriver exactement à 13 h 50.",
+      "Arriver après 13 h 50 uniquement."
+    ],
+    "correctIndex": 2,
+    "hint": "Repère la dernière heure autorisée et le sens de l’inégalité.",
+    "explanation": "Dix minutes avant 14 h donnent 13 h 50. « Au plus tard » autorise toute arrivée antérieure.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-36",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-discours-indirect",
+    "difficulty": 3,
+    "prompt": "La veilleuse demande « À quelle heure part le dernier bac ? » Quelle transcription au discours indirect respecte la syntaxe écrite ?",
+    "choices": [
+      "Elle demande à quelle heure est-ce que le dernier bac part.",
+      "Elle demande que à quelle heure le dernier bac part.",
+      "Elle demande si à quelle heure part-il.",
+      "Elle demande à quelle heure le dernier bac part-il ?",
+      "Elle demande à quelle heure le dernier bac part."
+    ],
+    "correctIndex": 4,
+    "hint": "Une interrogation intégrée à une phrase déclarative perd ses marques de question directe.",
+    "explanation": "La question intégrée conserve « à quelle heure ». L’ordre sujet-verbe convient et la phrase déclarative se termine par un point.",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-37",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-point-de-vue",
+    "difficulty": 2,
+    "prompt": "Une chronique fait d’abord parler les partisans d’une fermeture puis leurs contradicteurs. Quelle phrase marque clairement le changement de voix ?",
+    "choices": [
+      "En somme, concluent les partisans de la fermeture.",
+      "Les riverains qui s’y opposent avancent, eux, un autre argument.",
+      "Ils répètent donc leur proposition initiale.",
+      "Les mêmes signataires précisent leur demande.",
+      "Autrement dit, le premier porte-parole insiste."
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche le groupe nouvellement introduit dans le débat.",
+    "explanation": "« Qui s’y opposent » identifie les contradicteurs et « eux » souligne le changement de locuteur.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-38",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-approximation",
+    "difficulty": 1,
+    "prompt": "Le carnet donne « une cinquantaine de tessons ». Quelle légende reproduit le degré de précision ?",
+    "choices": [
+      "Exactement cinquante tessons",
+      "Au moins cinquante tessons",
+      "Moins de cinquante tessons",
+      "Environ cinquante tessons",
+      "Cinquante tessons de plus"
+    ],
+    "correctIndex": 3,
+    "hint": "Une estimation arrondie donne-t-elle une borne ou une valeur exacte ?",
+    "explanation": "« Une cinquantaine » donne un ordre de grandeur autour de cinquante, sans indiquer une limite basse ou haute.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-39",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-participe-detache",
+    "difficulty": 3,
+    "prompt": "Une stagiaire tient la loupe. Quelle phrase rattache correctement le groupe initial à la personne qui observe ?",
+    "choices": [
+      "Tenant la loupe à deux mains, la stagiaire examine la fibre.",
+      "Tenant la loupe à deux mains, la fibre apparaît nettement.",
+      "Tenant la loupe à deux mains, l’échantillon se révèle fragile.",
+      "Tenant la loupe à deux mains, la table reçoit plus de lumière.",
+      "Tenant la loupe à deux mains, le défaut est visible."
+    ],
+    "correctIndex": 0,
+    "hint": "Identifie le sujet grammatical qui suit immédiatement le groupe détaché.",
+    "explanation": "C’est la stagiaire qui tient la loupe et qui examine la fibre. Dans les autres phrases, le sujet désigne un objet ou un défaut.",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-40",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-reprise",
+    "difficulty": 2,
+    "prompt": "« Deux plans sont en concurrence. Le premier prévoit une cour. Le second conserve le jardin. » Quelle suite attribue sans équivoque une qualité au plan qui conserve le jardin ?",
+    "choices": [
+      "La première solution garderait aussi le tilleul.",
+      "Tous deux renoncent au jardin.",
+      "Ces deux solutions sont la même.",
+      "Ce second projet garderait aussi le tilleul.",
+      "Celui qui prévoit une cour garderait aussi le tilleul."
+    ],
+    "correctIndex": 3,
+    "hint": "Associe chaque reprise au bon rang dans l’énumération.",
+    "explanation": "« Ce second projet » désigne le plan qui conserve le jardin. « Premier » ou « prévoit une cour » désigneraient l’autre.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-41",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-concession",
+    "difficulty": 2,
+    "prompt": "« Si lourde soit-elle, la cloche peut être déplacée. » Quelle formulation conserve le rapport logique ?",
+    "choices": [
+      "Bien qu’elle soit lourde, on peut déplacer la cloche.",
+      "On peut déplacer la cloche à condition qu’elle soit lourde.",
+      "On déplace la cloche parce qu’elle est lourde.",
+      "La cloche est lourde depuis qu’on l’a déplacée.",
+      "Plus la cloche est lourde, plus on la déplace aisément."
+    ],
+    "correctIndex": 0,
+    "hint": "Distingue un obstacle surmonté d’une condition préalable.",
+    "explanation": "Le poids pourrait gêner le déplacement sans le rendre impossible. « Bien que » restitue la concession.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-42",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-nombre",
+    "difficulty": 2,
+    "prompt": "Quelle graphie du nombre convient dans « La collection comprend … affiches » ?",
+    "choices": [
+      "quatres-vingts",
+      "quatre-vingtes",
+      "quatre-vingts",
+      "quatre-vingtent",
+      "quatres-vingt"
+    ],
+    "correctIndex": 2,
+    "hint": "Vérifie quel élément du nombre peut porter le pluriel.",
+    "explanation": "Dans quatre-vingts, « quatre » reste invariable et « vingt », multiplié et en fin de nombre, prend un s.",
+    "shortMethod": "Repère d’abord le sujet ou le COD placé avant le verbe, puis applique la règle d’accord sans te fier au mot le plus proche.",
+    "family": "expr-accords"
+  },
+  {
+    "id": "TR-EXPR-43",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-ponctuation",
+    "difficulty": 2,
+    "prompt": "Dans « Trois objets manquent au retour de prêt [signe] une règle, un compas et une équerre », quel signe annonce explicitement l’énumération ?",
+    "choices": [
+      "Le point d’interrogation",
+      "Les points de suspension suivis d’un point final",
+      "Le point d’exclamation",
+      "La barre oblique",
+      "Les deux-points"
+    ],
+    "correctIndex": 4,
+    "hint": "Repère le groupe général puis les éléments qui le détaillent.",
+    "explanation": "Les deux-points relient « trois objets » à l’énumération de ces objets.",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-44",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-obligation",
+    "difficulty": 3,
+    "prompt": "« Vous êtes dispensé de joindre une enveloppe. » Quelle instruction a la même portée ?",
+    "choices": [
+      "Vous devez expédier l’enveloppe séparément.",
+      "Joindre une enveloppe est facultatif pour vous.",
+      "Il vous est interdit de joindre une enveloppe.",
+      "Vous devez joindre une enveloppe vide.",
+      "Votre envoi ne pourra pas contenir d’enveloppe."
+    ],
+    "correctIndex": 1,
+    "hint": "Une dispense lève une obligation. Que reste-t-il permis ?",
+    "explanation": "La dispense autorise l’absence d’enveloppe et laisse libre d’en joindre une.",
+    "shortMethod": "Confronte le degré de certitude et les quantificateurs : ni durcissement ni affaiblissement de la phrase initiale.",
+    "family": "expr-nuance-modalite"
+  },
+  {
+    "id": "TR-EXPR-45",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-paronyme",
+    "difficulty": 2,
+    "prompt": "Dans « La panne de la sirène est … à une infiltration », quel adjectif attribue la panne à sa cause ?",
+    "choices": [
+      "impartiale",
+      "imminente",
+      "impraticable",
+      "impérative",
+      "imputable"
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche l’adjectif qui se construit avec « à » pour indiquer une cause.",
+    "explanation": "Une panne « imputable à » une infiltration peut lui être attribuée.",
+    "shortMethod": "Vérifie le sens précis du mot dans son contexte et élimine paronymes, impropriétés et pléonasmes.",
+    "family": "expr-lexique"
+  },
+  {
+    "id": "TR-EXPR-46",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-progression",
+    "difficulty": 3,
+    "prompt": "Un rapport introduit une mesure, en explique la limite puis propose un remède. P « Il faudrait donc aussi peser les rebuts. » Q « L’équipe compte aujourd’hui les pièces produites. » R « Ce chiffre ignore toutefois les pièces inutilisables. » Quel ordre convient ?",
+    "choices": [
+      "Q, P, R",
+      "Q, R, P",
+      "P, Q, R",
+      "R, P, Q",
+      "R, Q, P"
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche l’antécédent de « ce chiffre » et la conséquence de « donc ».",
+    "explanation": "Q introduit le comptage que R critique. P propose de compléter la mesure en réaction à cette limite.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-47",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-reciprocite",
+    "difficulty": 2,
+    "prompt": "« Les deux ateliers se prêtent réciproquement leurs outils. » Quelle phrase en garde le sens ?",
+    "choices": [
+      "Les deux ateliers prêtent leurs outils à un troisième.",
+      "Un seul des deux ateliers fournit tous les outils.",
+      "Les deux ateliers achètent nécessairement leurs outils ensemble.",
+      "Chacun des deux ateliers prête des outils à l’autre.",
+      "Chaque atelier répare les outils de son voisin."
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie l’action effectuée dans chaque sens.",
+    "explanation": "« Réciproquement » décrit deux prêts de sens opposés entre les mêmes ateliers.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-48",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-pronom",
+    "difficulty": 2,
+    "prompt": "Remplacez uniquement « à cette hypothèse » dans « Elle tient à cette hypothèse ».",
+    "choices": [
+      "Elle y tient.",
+      "Elle en tient.",
+      "Elle la tient.",
+      "Elle lui en tient.",
+      "Elle s’en tient."
+    ],
+    "correctIndex": 0,
+    "hint": "Conserve la préposition portée par le complément pronominalisé.",
+    "explanation": "« Y » reprend ici « à cette hypothèse ». « Elle la tient » donnerait au verbe un autre sens.",
+    "shortMethod": "Contrôle la préposition exigée par le verbe et le mode attendu dans la subordonnée avant de trancher.",
+    "family": "expr-syntaxe-construction"
+  },
+  {
+    "id": "TR-EXPR-49",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-correction-portee",
+    "difficulty": 3,
+    "prompt": "Un avis annonce « La salle sera fermée toute la semaine ». La mairie publie un rectificatif limitant la fermeture au lundi. Quelle première phrase du rectificatif convient ?",
+    "choices": [
+      "La fermeture annoncée commencera bien lundi.",
+      "La fermeture du lundi s’ajoute à celle des autres jours.",
+      "La fermeture annoncée concernera uniquement la journée de lundi.",
+      "La fermeture hebdomadaire sera prolongée lundi.",
+      "La salle restera également fermée lundi."
+    ],
+    "correctIndex": 2,
+    "hint": "Une rectification doit retirer les jours annoncés à tort.",
+    "explanation": "« Uniquement » limite la fermeture au lundi. Les autres phrases maintiennent ou prolongent l’information initiale.",
+    "shortMethod": "Appuie-toi sur les reprises anaphoriques et la progression argumentative pour assurer la continuité du paragraphe.",
+    "family": "expr-suite-discours"
+  },
+  {
+    "id": "TR-EXPR-50",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-comparaison",
+    "difficulty": 3,
+    "prompt": "« Les dépenses augmentent moins vite que les recettes. » Quelle reformulation est strictement fidèle ?",
+    "choices": [
+      "Les deux montants progressent et le rythme de progression des dépenses est inférieur à celui des recettes.",
+      "Le montant des dépenses est inférieur au montant des recettes.",
+      "Les dépenses diminuent tandis que les recettes augmentent.",
+      "Les recettes dépasseront forcément les dépenses dès demain.",
+      "Les dépenses restent stables au niveau de l’an dernier."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare-t-on des niveaux ou des rythmes ?",
+    "explanation": "« Moins vite » compare deux progressions. Les montants de départ et les niveaux absolus restent inconnus.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-51",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-terminologie",
+    "difficulty": 1,
+    "prompt": "Dans un inventaire, quel terme désigne précisément l’inscription qui accompagne une photographie pour en préciser le sujet ?",
+    "choices": [
+      "Une légation",
+      "Une reliure",
+      "Une légende",
+      "Une rature",
+      "Un signet"
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche le nom du texte associé à une image.",
+    "explanation": "La légende permet d’identifier ou d’expliquer le sujet de la photographie.",
+    "shortMethod": "Vérifie le sens précis du mot dans son contexte et élimine paronymes, impropriétés et pléonasmes.",
+    "family": "expr-lexique"
+  },
+  {
+    "id": "TR-EXPR-52",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-alternative",
+    "difficulty": 1,
+    "prompt": "Un guichet offre exactement deux possibilités. Quelle phrase construit une alternative complète et symétrique ?",
+    "choices": [
+      "Vous pouvez à la fois retirer le billet, faute de le faire envoyer.",
+      "Vous pouvez retirer le billet parce que le faire envoyer.",
+      "Vous pouvez le faire envoyer, bien que retirer le billet.",
+      "Vous pouvez tant retirer le billet que faute de l’envoyer.",
+      "Vous pouvez soit retirer le billet, soit le faire envoyer."
+    ],
+    "correctIndex": 4,
+    "hint": "Les deux branches doivent présenter deux actions de même statut.",
+    "explanation": "« Soit… soit… » coordonne deux groupes infinitifs qui représentent les deux possibilités offertes.",
+    "shortMethod": "Identifie la relation logique exacte entre les deux propositions (cause, concession, conséquence, condition) avant de choisir le connecteur.",
+    "family": "expr-connecteurs"
+  },
+  {
+    "id": "TR-EXPR-53",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "variantGroup": "expr-but",
+    "difficulty": 2,
+    "prompt": "« Le plan a été agrandi de façon à faciliter la lecture des cotes. » Quelle reformulation exprime le but sans garantir son succès ?",
+    "choices": [
+      "L’agrandissement prouve que toutes les cotes sont lisibles.",
+      "On a agrandi le plan pour rendre les cotes plus lisibles.",
+      "Les cotes étaient déjà lisibles, ce qui a agrandi le plan.",
+      "Lire les cotes était une condition préalable à l’agrandissement.",
+      "Les cotes s’effaceront si le plan est agrandi."
+    ],
+    "correctIndex": 1,
+    "hint": "Un objectif énonce l’effet recherché.",
+    "explanation": "La tournure « pour rendre » restitue l’intention de faciliter la lecture. Elle ne certifie pas que chaque cote se lit bien.",
+    "shortMethod": "Une reformulation fidèle conserve le lien logique, la portée et la nuance de la phrase d’origine sans rien ajouter.",
+    "family": "expr-reformulation-fidele"
+  },
+  {
+    "id": "TR-EXPR-54",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "variantGroup": "expr-orthographe",
+    "difficulty": 2,
+    "prompt": "Complétez « … soient les dimensions de la vitre, mesurez l’ouverture ».",
+    "choices": [
+      "Quelques",
+      "Quelque",
+      "Quelle que",
+      "Quelles que",
+      "Quels que"
+    ],
+    "correctIndex": 3,
+    "hint": "Accorde l’attribut avec le sujet qui suit « soient ».",
+    "explanation": "La construction est « quelles que soient les dimensions ». « Quelles » s’accorde avec le féminin pluriel « dimensions ».",
+    "shortMethod": "Repère d’abord le sujet ou le COD placé avant le verbe, puis applique la règle d’accord sans te fier au mot le plus proche.",
+    "family": "expr-accords"
+  },
+  {
+    "id": "TR-EXPR-55",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "variantGroup": "expr-definition",
+    "difficulty": 2,
+    "prompt": "Un cartel doit définir le mot « fac-similé » pour un lecteur qui l’ignore. Quelle phrase remplit cette fonction ?",
+    "choices": [
+      "Ce fac-similé a été placé près de la fenêtre.",
+      "Un fac-similé est une reproduction qui cherche à restituer fidèlement l’aspect d’un original.",
+      "Le visiteur peut tourner les pages du fac-similé.",
+      "Ce fac-similé est arrivé au musée vendredi.",
+      "Le musée possède trois autres fac-similés."
+    ],
+    "correctIndex": 1,
+    "hint": "Une définition donne la catégorie de l’objet et son trait distinctif.",
+    "explanation": "La reproduction est la catégorie et la fidélité à l’aspect de l’original le trait distinctif. Les autres phrases décrivent un exemplaire.",
+    "shortMethod": "Adapte le niveau de langue au destinataire et au contexte tout en gardant un propos précis et sobre.",
+    "family": "expr-registre-ton"
+  },
+  {
+    "id": "TR-EXPR-56",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 1,
+    "prompt": "Dans ce message d’une assistante, quelle phrase contient une faute d’accord du participe passé ?",
+    "choices": [
+      "Les badges, je les ai imprimés ce matin.",
+      "La salle, je l’ai réservée jusqu’à 18 h.",
+      "Les plateaux-repas, je les ai commandé hier soir.",
+      "Quant aux invitations, elles ont été envoyées lundi.",
+      "Les affiches, Paul les a déjà installées dans le hall."
+    ],
+    "correctIndex": 2,
+    "hint": "Pour chaque participe employé avec « avoir », cherche le COD et vérifie s’il est placé avant le verbe.",
+    "explanation": "Avec « avoir », le participe s’accorde avec le COD placé avant lui. En C, « les » reprend « les plateaux-repas » (masculin pluriel) et précède le verbe : il faut « commandés ». A, B et E appliquent correctement la règle (« les » = les badges, « l’ » = la salle, « les » = les affiches), et D emploie « être », qui accorde « envoyées » avec le sujet « elles ».",
+    "shortMethod": "Pronom COD (« le », « la », « les ») placé avant « avoir » : le participe prend son genre et son nombre.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Accord correct jugé fautif",
+        "explanation": "L’apostrophe masque le genre, mais « l’ » reprend « la salle », féminin : « réservée » est juste."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-57",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 1,
+    "prompt": "Quel mot complète correctement ce message ?\n« Le nouveau planning devrait remédier … retards de livraison constatés en mai. »",
+    "choices": [
+      "aux",
+      "les",
+      "des",
+      "contre les",
+      "sur les"
+    ],
+    "correctIndex": 0,
+    "hint": "Demande-toi quelle préposition le verbe « remédier » impose à son complément.",
+    "explanation": "« Remédier » est transitif indirect et se construit avec « à » : on remédie à un problème, d’où « aux retards » (à + les). « Les » est le piège le plus courant, par confusion avec « pallier », qui se construit sans préposition. « Des », « contre les » et « sur les » donnent au verbe une préposition qu’il n’admet pas.",
+    "shortMethod": "On remédie à quelque chose, mais on pallie quelque chose.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Construction directe empruntée à « pallier »",
+        "explanation": "Tu as construit « remédier » comme « pallier », sans préposition ; or « remédier » exige « à »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-58",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 1,
+    "prompt": "Quel adjectif complète exactement ce message ?\n« Le départ de la navette est … : rejoins vite le quai. »",
+    "choices": [
+      "éminent",
+      "immanent",
+      "proéminent",
+      "imminent",
+      "inhérent"
+    ],
+    "correctIndex": 3,
+    "hint": "Le message exprime une urgence : cherche l’adjectif qui parle du moment, pas de la valeur.",
+    "explanation": "« Imminent » qualifie ce qui va se produire très prochainement, d’où l’ordre de rejoindre vite le quai. Son paronyme « éminent » signifie « remarquable, supérieur » (un éminent spécialiste) et ne dit rien du moment. « Immanent » (contenu dans la nature d’un être), « proéminent » (en saillie) et « inhérent » (lié par nature) sont hors sujet.",
+    "shortMethod": "Imminent = sur le point d’arriver ; éminent = remarquable.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme éminent / imminent",
+        "explanation": "« Éminent » se dit d’une personne ou d’une qualité remarquable ; il ne peut pas annoncer un départ tout proche."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-59",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Quels mots complètent correctement ce message ?\n« La plupart des participants … déjà leur badge, mais chacun d’eux … encore signer la feuille de présence. »",
+    "choices": [
+      "a reçu / doit",
+      "ont reçu / doit",
+      "ont reçu / doivent",
+      "a reçu / doivent",
+      "ont reçus / doit"
+    ],
+    "correctIndex": 1,
+    "hint": "Traite les deux sujets séparément : « la plupart des participants » d’un côté, « chacun » de l’autre.",
+    "explanation": "« La plupart » suivi d’un complément pluriel commande le pluriel : « ont reçu ». « Chacun » est un pronom singulier, même suivi de « d’eux » : « doit ». En C, le second verbe s’accorde par attraction avec « eux », le mot le plus proche ; en E, « reçus » s’accorde à tort alors que le COD « leur badge » est placé après le verbe.",
+    "shortMethod": "« La plupart des… » : verbe au pluriel ; « chacun », même suivi d’un complément pluriel : verbe au singulier.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "expression-accord-fautif",
+        "label": "Accord par attraction avec « eux »",
+        "explanation": "Le sujet de « doit » est « chacun », singulier ; « d’eux » n’est que son complément."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "« La plupart » traité comme un singulier",
+        "explanation": "« La plupart des participants » désigne plusieurs personnes : le verbe se met au pluriel."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-60",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 2,
+    "prompt": "Quelle phrase de ce compte rendu est construite correctement ?",
+    "choices": [
+      "Nous avons opté le second devis après comparaison.",
+      "Le responsable a incité chacun de signer la charte.",
+      "Je me suis permis à relancer le fournisseur hier.",
+      "Ce retard risque de compromettre à la livraison finale.",
+      "L’équipe a recouru à un prestataire pour la traduction."
+    ],
+    "correctIndex": 4,
+    "hint": "Pour chaque verbe, demande-toi quelle préposition il exige devant son complément.",
+    "explanation": "« Recourir » se construit avec « à » et se conjugue avec « avoir » : E est correcte. Ailleurs : on opte pour un devis (A), on incite quelqu’un à faire quelque chose (B), on se permet de faire (C) et l’on compromet quelque chose, sans préposition (D). Le piège le plus tentant est B : « inciter de » s’entend par analogie avec « conseiller de », mais « inciter » n’admet que « à ».",
+    "shortMethod": "Chaque verbe a sa préposition : opter pour, inciter à, se permettre de, recourir à, compromettre sans préposition.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "« Inciter de » au lieu d’« inciter à »",
+        "explanation": "Tu as calqué la construction de « conseiller de » ; « inciter » se construit toujours avec « à »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-61",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 2,
+    "prompt": "Quelle phrase de ce bulletin interne emploie chaque mot dans son sens exact ?",
+    "choices": [
+      "Le prix de cet abonnement est trop cher pour notre budget.",
+      "Le directeur a prononcé une courte élocution d’accueil.",
+      "Le projet a été adopté à l’unanimité moins trois voix.",
+      "Le conseil a entériné la proposition de la commission.",
+      "L’ancien entrepôt est infecté de rongeurs depuis l’été."
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie si chaque mot convient logiquement à ce qu’il qualifie ou désigne.",
+    "explanation": "« Entériner » signifie « ratifier, rendre définitif » : D est exacte. Ailleurs : un prix est élevé, c’est l’abonnement qui est cher (A) ; on prononce une allocution, l’élocution étant la manière de parler (B) ; l’unanimité exclut toute voix contre (C) ; un lieu envahi d’animaux est infesté, « infecté » signifiant « contaminé » (E). A est le piège le plus tentant, car « un prix cher » est courant à l’oral.",
+    "shortMethod": "Un prix est élevé ou bas ; c’est l’objet acheté qui est cher.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Impropriété « un prix cher »",
+        "explanation": "« Cher » qualifie ce qui coûte beaucoup ; le prix, lui, est élevé."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme infecter / infester",
+        "explanation": "Des rongeurs infestent un lieu ; « infecter » veut dire « contaminer par des germes »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-62",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Quelle phrase de ce message accorde correctement le participe passé du verbe pronominal ?",
+    "choices": [
+      "Les deux équipes se sont parlées avant la réunion.",
+      "Elles se sont rendu compte du retard dès lundi.",
+      "Les responsables se sont téléphonées hier soir.",
+      "Elles se sont aperçu de leur oubli trop tard.",
+      "Les clientes se sont plaint du bruit au guichet."
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche la fonction de « se » : COD, COI, ou partie d’un verbe qui se construit avec « de » ?",
+    "explanation": "Dans « se rendre compte », le participe reste invariable, car le COD « compte » est placé après lui : B est correcte. A et C sont fautives, car on parle et on téléphone à quelqu’un : « se » est un COI, donc « parlé » et « téléphoné » restent invariables. « S’apercevoir de » et « se plaindre de » s’accordent avec le sujet : « aperçues » (D), « plaintes » (E). Le piège le plus tentant est A, car « se parler » ressemble à un réfléchi à COD.",
+    "shortMethod": "« Se » COI (parler à, téléphoner à) : participe invariable ; s’apercevoir de, se plaindre de : accord avec le sujet.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Accord sur un « se » COI",
+        "explanation": "On parle à quelqu’un : « se » est complément indirect, il ne commande aucun accord."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "Participe de « s’apercevoir » laissé invariable",
+        "explanation": "Tu as traité « s’apercevoir de » comme « se rendre compte » ; ce verbe s’accorde avec le sujet : « aperçues »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-63",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 1,
+    "prompt": "Dans le message « Le poste que tu as envie se libère en mars », par quoi faut-il remplacer « que » ?",
+    "choices": [
+      "dont",
+      "auquel",
+      "où",
+      "lequel",
+      "à qui"
+    ],
+    "correctIndex": 0,
+    "hint": "Transforme la relative en phrase simple : « tu as envie … ce poste ».",
+    "explanation": "On a envie de quelque chose : le relatif doit reprendre un complément introduit par « de », c’est donc « dont » (« le poste dont tu as envie »). « Que » ne convient qu’à un COD ; « auquel » et « à qui » supposent la préposition « à », « où » un lieu ou un moment, et « lequel » seul ne peut pas introduire ce complément.",
+    "shortMethod": "Locution construite avec « de » (avoir envie de, avoir besoin de, se servir de) → relatif « dont ».",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Relatif en « à » pour un complément en « de »",
+        "explanation": "« Auquel » contient « à » ; or on a envie de quelque chose, pas à quelque chose."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-64",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 1,
+    "prompt": "Quelle phrase de ce message ne contient aucun pléonasme ?",
+    "choices": [
+      "Les deux services vont collaborer ensemble sur ce dossier.",
+      "Les stagiaires doivent s’entraider mutuellement.",
+      "Nous validerons le budget, puis ensuite le planning.",
+      "Je réponds tard, car en effet j’étais en congé.",
+      "Nous réunirons les deux équipes jeudi matin."
+    ],
+    "correctIndex": 4,
+    "hint": "Pour chaque phrase, supprime un mot et vois si le sens reste complet.",
+    "explanation": "Un pléonasme répète une idée déjà contenue dans un mot. E est correcte : « réunir » se suffit à lui-même. Ailleurs : « collaborer » contient déjà « ensemble », « s’entraider » contient « mutuellement », « puis » et « ensuite » marquent tous deux la succession, « car » et « en effet » tous deux la cause. Le piège le plus tentant est A, car « collaborer ensemble » est très courant à l’oral.",
+    "shortMethod": "Si un mot peut disparaître sans perte de sens, c’est qu’il faisait pléonasme.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Pléonasme « collaborer ensemble »",
+        "explanation": "Le préfixe « co- » dit déjà qu’on travaille avec d’autres : « ensemble » est redondant."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-65",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Dans ce message sur le matériel d’un salon, quelle phrase contient une faute d’accord ?",
+    "choices": [
+      "Les pochettes bleu marine sont rangées dans l’armoire.",
+      "Prévois des serviettes roses pour le buffet.",
+      "Les casquettes bleues foncées sont arrivées ce matin.",
+      "Les cordons marron iront aux intervenants.",
+      "Les affiches orange sont déjà imprimées."
+    ],
+    "correctIndex": 2,
+    "hint": "Distingue les couleurs simples, les couleurs composées et les noms employés comme couleurs.",
+    "explanation": "Un adjectif de couleur composé reste invariable : il faut « bleu foncé » (C). Les autres phrases sont justes : « bleu marine » est aussi composé (A), « marron » et « orange », noms employés comme couleurs, restent invariables (D, E), tandis que « rose » fait partie des exceptions qui s’accordent (B). B est le piège le plus tentant : « rose » vient d’un nom de fleur, mais l’usage l’accorde comme un adjectif.",
+    "shortMethod": "Couleur composée ou nom de chose : invariable ; rose, mauve, pourpre, fauve, écarlate et incarnat s’accordent.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Exception « rose » jugée fautive",
+        "explanation": "Tu as appliqué à « rose » la règle des noms de choses ; c’est une exception qui s’accorde : « des serviettes roses »."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "« Marron » invariable jugé fautif",
+        "explanation": "« Marron » est un nom de fruit employé comme couleur : il ne prend pas de s."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-66",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 1,
+    "prompt": "Quelle forme complète correctement ce message ?\n« Bien que l’équipe … fait de son mieux hier, le livrable n’est pas prêt. »",
+    "choices": [
+      "ait",
+      "a",
+      "avait",
+      "aie",
+      "ai"
+    ],
+    "correctIndex": 0,
+    "hint": "Regarde le mode qu’impose « bien que » et la personne du sujet.",
+    "explanation": "« Bien que » exprime la concession et impose le subjonctif ; l’action étant passée, on emploie le subjonctif passé : « ait fait ». « A » et « avait » sont à l’indicatif, mode que « bien que » n’admet pas. « Aie » est la forme de la première personne (« que j’aie ») et « ai » celle de l’indicatif à la première personne, alors que « l’équipe » est à la troisième.",
+    "shortMethod": "Bien que + subjonctif ; à la troisième personne : qu’il ait, qu’elle ait, jamais « aie ».",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Indicatif après « bien que »",
+        "explanation": "« A fait » est un passé composé de l’indicatif ; la concession introduite par « bien que » exige le subjonctif."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "Subjonctif de la mauvaise personne",
+        "explanation": "« Aie » appartient à « que j’aie » ; avec « l’équipe », il faut la troisième personne « ait »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-67",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 2,
+    "prompt": "Quel mot complète exactement cette note ?\n« Le mot bail a plusieurs sens ; dans son … juridique, il désigne un contrat de location. »",
+    "choices": [
+      "acceptation",
+      "exception",
+      "accession",
+      "accentuation",
+      "acception"
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche le nom qui désigne le sens particulier d’un mot, et non le fait d’accepter.",
+    "explanation": "Une « acception » est le sens particulier que prend un mot : « dans son acception juridique » est la seule formule exacte. Le piège principal est « acceptation », qui désigne le fait d’accepter (l’acceptation d’une offre). « Exception », « accession » (le fait d’accéder) et « accentuation » (la place de l’accent) n’expriment pas l’idée de sens d’un mot.",
+    "shortMethod": "Acception = sens d’un mot ; acceptation = action d’accepter.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme acception / acceptation",
+        "explanation": "Tu as choisi le mot le plus familier ; « acceptation » parle d’accord donné, pas du sens d’un mot."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-68",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Quelle phrase de ce message écrit correctement les nombres ?",
+    "choices": [
+      "Nous attendons trois cents vingt invités au gala.",
+      "Le devis du traiteur s’élève à deux milles euros.",
+      "Il manque encore quatre-vingt badges nominatifs.",
+      "La salle principale compte deux cent quatre-vingts places.",
+      "Le programme figure à la page deux cents du dossier."
+    ],
+    "correctIndex": 3,
+    "hint": "Pour « cent » et « vingt », regarde ce qui les suit et si le nombre indique une quantité ou un rang.",
+    "explanation": "« Cent » et « vingt » prennent un s quand ils sont multipliés et terminent le nombre : « deux cent » reste invariable devant « quatre-vingts », qui, lui, est final (D). Ailleurs : « trois cent vingt » (cent suivi d’un autre nombre), « deux mille » (mille ne varie jamais), « quatre-vingts badges » (vingt multiplié et final). E est le piège le plus subtil : employé comme ordinal (la deux-centième page), « page deux cent » reste invariable.",
+    "shortMethod": "Cent et vingt multipliés ne prennent un s qu’en fin de nombre et en emploi de quantité ; mille reste invariable.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "expression-accord-fautif",
+        "label": "Ordinal accordé comme une quantité",
+        "explanation": "« Page deux cent » indique un rang, pas une quantité de pages : « cent » reste sans s."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "« Cent » accordé devant un autre nombre",
+        "explanation": "Suivi de « vingt », « cent » n’est plus final : on écrit « trois cent vingt »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-69",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 2,
+    "prompt": "Dans ce message, quelle phrase construit mal l’interrogation indirecte ?",
+    "choices": [
+      "Dis-moi ce que tu penses du nouveau planning.",
+      "Peux-tu me dire qu’est-ce qui bloque la validation ?",
+      "Je me demande si la salle sera libre à 14 h.",
+      "Indique-moi pourquoi le colis n’est pas arrivé.",
+      "Elle voudrait savoir qui a validé le budget."
+    ],
+    "correctIndex": 1,
+    "hint": "Dans une question rapportée, certaines tournures de l’interrogation directe changent de forme.",
+    "explanation": "Dans une interrogation indirecte, « qu’est-ce qui » devient « ce qui » : il faut « me dire ce qui bloque la validation » (B). Le point d’interrogation final reste juste, car « Peux-tu me dire » est une vraie question. Les autres phrases emploient correctement « ce que », « si », « pourquoi » et « qui », sans « est-ce que » ni inversion du sujet.",
+    "shortMethod": "Au discours indirect : qu’est-ce que → ce que, qu’est-ce qui → ce qui, est-ce que → si.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "Absence d’inversion jugée fautive",
+        "explanation": "Dans une question rapportée, le sujet reste avant le verbe : « pourquoi le colis n’est pas arrivé » est correct ; c’est « n’est-il pas arrivé » qui serait fautif."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-70",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 2,
+    "prompt": "Quelle phrase de ce courriel est exempte d’anglicisme critiqué ?",
+    "choices": [
+      "Il faut adresser ce problème avant la clôture des comptes.",
+      "Ton argument fait sens, mais il manque des chiffres.",
+      "Ce partenariat nous permettra de mieux traiter les demandes.",
+      "Nous viendrons définitivement à la réunion de jeudi.",
+      "Ce choix n’est pas en ligne avec notre stratégie."
+    ],
+    "correctIndex": 2,
+    "hint": "Repère les mots qui imitent une expression anglaise mot pour mot.",
+    "explanation": "C emploie « traiter » dans son sens français. Ailleurs : « adresser un problème » calque « to address » (on traite ou on aborde un problème), « faire sens » calque « to make sense » (on dit « avoir du sens »), « définitivement » calque « definitely » alors qu’il signifie « de façon définitive » (il faut « certainement » ou « sans faute »), et « en ligne avec » calque « in line with » (« conforme à »). D est le piège le plus tentant, car le mot est bien français : seul son sens est emprunté.",
+    "shortMethod": "Address, make sense, definitely, in line with se disent traiter, avoir du sens, certainement, conforme à.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-faux-sens",
+        "label": "Faux ami « définitivement »",
+        "explanation": "En français, « définitivement » veut dire « pour toujours » ; pour affirmer une présence certaine, il faut « certainement »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-71",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 3,
+    "prompt": "Quelle forme complète correctement ce message ?\n« Les remarques que nous … les clients lors du salon seront transmises au service qualité. »",
+    "choices": [
+      "ont adressés",
+      "avons adressées",
+      "ont adressé",
+      "a adressées",
+      "ont adressées"
+    ],
+    "correctIndex": 4,
+    "hint": "Ne prends pas « nous » pour le sujet : cherche qui adresse les remarques.",
+    "explanation": "Le sujet est inversé : ce sont « les clients » qui ont adressé les remarques, d’où « ont » ; « nous » est un COI (adresser à nous). Le COD « que », mis pour « les remarques » (féminin pluriel), précède le participe : « adressées ». « Avons adressées » prend « nous » pour sujet, « ont adressés » accorde le participe avec le sujet au lieu du COD, « ont adressé » oublie le COD placé avant et « a adressées » met le verbe au singulier.",
+    "shortMethod": "Après « que », trouve d’abord le vrai sujet, souvent rejeté après le verbe, puis accorde le participe avec l’antécédent de « que ».",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "« Nous » pris pour le sujet",
+        "explanation": "« Nous » précède le verbe, mais ce sont les clients qui adressent les remarques : « nous » est complément."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Participe accordé avec le sujet",
+        "explanation": "Avec « avoir », le participe ne s’accorde jamais avec le sujet « les clients », mais avec le COD placé avant : « les remarques »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-72",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 3,
+    "prompt": "Dans le message « Lundi, Inès nous a écrit qu’elle a envoyé le devis le vendredi précédent », par quelle forme faut-il remplacer « a envoyé » ?",
+    "choices": [
+      "avait envoyé",
+      "enverrait",
+      "ait envoyé",
+      "enverra",
+      "envoie"
+    ],
+    "correctIndex": 0,
+    "hint": "Situe l’envoi par rapport au moment où Inès écrit : avant, pendant ou après ?",
+    "explanation": "Le verbe principal est au passé (« a écrit ») et l’envoi est antérieur à ce moment passé, comme l’indique « le vendredi précédent » : la concordance impose le plus-que-parfait, « avait envoyé ». « Enverrait », futur dans le passé, placerait l’envoi après lundi et contredirait « précédent ». « Ait envoyé » met au subjonctif un verbe qui dépend d’« écrire que », verbe de déclaration suivi de l’indicatif ; « enverra » et « envoie » ignorent la concordance.",
+    "shortMethod": "Principale au passé : antériorité → plus-que-parfait, simultanéité → imparfait, postériorité → conditionnel présent.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Postériorité au lieu d’antériorité",
+        "explanation": "Tu as bien appliqué la concordance, mais le conditionnel situe l’envoi après lundi, alors qu’il a eu lieu le vendredi d’avant."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-73",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 3,
+    "prompt": "Quelle phrase de ce message emploie correctement « quelque » ou « quel que » ?",
+    "choices": [
+      "Nous avons reçu quelques trois cents réponses en une semaine.",
+      "Quelque soit le délai retenu, préviens l’équipe.",
+      "Il nous reste quelque dossiers à traiter avant vendredi.",
+      "Quelque deux cents clients ont répondu à l’enquête.",
+      "Quel que soient les délais, préviens l’équipe."
+    ],
+    "correctIndex": 3,
+    "hint": "Demande-toi devant quoi se trouve le mot : un nombre, un nom ou le verbe « être ».",
+    "explanation": "Devant un nombre, « quelque » signifie « environ » : c’est un adverbe, donc invariable (D). A l’accorde à tort (« quelque trois cents réponses »). Devant le verbe « être », on écrit « quel que » en deux mots, « quel » s’accordant avec le sujet : « Quel que soit le délai » (B) et « Quels que soient les délais » (E). Devant un nom, au sens de « plusieurs », « quelques » s’accorde : « quelques dossiers » (C).",
+    "shortMethod": "« Quelque » + nombre = environ, invariable ; « quelques » + nom = plusieurs, accordé ; « quel que » + être, accordé avec le sujet.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Adverbe « quelque » accordé",
+        "explanation": "Devant « trois cents », « quelque » veut dire « environ » : adverbe, il reste invariable."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-74",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 3,
+    "prompt": "Quelle phrase de ce compte rendu est correctement construite ?",
+    "choices": [
+      "Nadia a préparé et participé à la réunion de lundi.",
+      "Nadia a préparé la réunion de lundi et y a participé.",
+      "Nadia a préparé la réunion de lundi et en a participé.",
+      "Nadia a participé à la réunion de lundi et l’a préparé.",
+      "Nadia a préparé et a participé la réunion de lundi."
+    ],
+    "correctIndex": 1,
+    "hint": "Vérifie que « préparer » et « participer » se construisent de la même manière.",
+    "explanation": "Deux verbes coordonnés ne peuvent partager un complément que s’ils ont la même construction : on prépare quelque chose, mais on participe à quelque chose. B reprend le complément par le pronom adapté, « y » (participer à). A, le piège le plus tentant, fait aussi dépendre « à la réunion » de « préparé », qui se construit sans préposition ; E prive « participer » de sa préposition, C emploie « en » au lieu de « y », et D oublie d’accorder « préparée » avec « l’ », mis pour « la réunion ».",
+    "shortMethod": "Deux verbes de constructions différentes ne partagent pas un complément : on le reprend par un pronom.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Complément commun à deux constructions différentes",
+        "explanation": "« Préparé » appelle un COD et « participé » un complément en « à » : un seul complément ne peut servir aux deux."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "Participe non accordé avec « l’ »",
+        "explanation": "La construction est juste, mais « l’ » reprend « la réunion », féminin, placé avant « avoir » : il faut « préparée »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-75",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 3,
+    "prompt": "Dans ce bulletin, quelle phrase contient une impropriété ?",
+    "choices": [
+      "Par acquit de conscience, j’ai relu tout le contrat.",
+      "Après la panne, Marc a recouvré l’accès à sa messagerie.",
+      "La commission a affligé une amende au transporteur.",
+      "Cette affiche est d’une facture très soignée.",
+      "Le tribunal a débouté le fournisseur de sa demande."
+    ],
+    "correctIndex": 2,
+    "hint": "Quatre phrases semblent suspectes mais sont exactes : vérifie le sens précis de chaque verbe.",
+    "explanation": "On inflige une sanction ; « affliger » signifie « attrister » ou « frapper d’un mal » et ne peut avoir « une amende » pour complément : C est fautive. Les autres phrases sont exactes malgré leur air suspect : « acquit » (et non « acquis ») est la graphie de l’expression, « recouvrer » veut dire « retrouver », « facture » désigne la manière dont une œuvre est réalisée et « débouter » signifie « rejeter la demande de quelqu’un ».",
+    "shortMethod": "On inflige une sanction, on afflige une personne ; « par acquit de conscience » s’écrit avec un t.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Expression correcte jugée fautive",
+        "explanation": "« Acquit » vient de « acquitter » (s’acquitter d’un devoir) : « par acquit de conscience » est la seule graphie correcte."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "« Recouvrer » confondu avec « recouvrir »",
+        "explanation": "« Recouvrer » signifie « retrouver ce qu’on avait perdu » : « recouvré l’accès » est exact."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-76",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 1,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« Après une … heure d’attente au guichet, le trajet en car a duré deux heures et …. »",
+    "choices": [
+      "demie- / demies",
+      "demi- / demies",
+      "demi- / demie",
+      "demie- / demie",
+      "demi- / demi"
+    ],
+    "correctIndex": 2,
+    "hint": "Vérifie la position de « demi » par rapport au nom « heure » dans chacun des deux groupes.",
+    "explanation": "Placé avant le nom, « demi » est invariable et relié par un trait d’union : « une demi-heure ». Placé après le nom, il s’accorde uniquement en genre avec « heure » (féminin) et reste au singulier : « deux heures et demie » (C). Le piège B ajoute un s à « demie » par attraction avec « deux heures ».",
+    "shortMethod": "Avant le nom, « demi- » est invariable ; après le nom, « et demi(e) » s’accorde en genre mais jamais en nombre.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Accord au pluriel de « demie »",
+        "explanation": "Tu as mis un s à « demie » à cause de « deux heures », alors qu’il ne s’agit que d’une seule moitié d’heure."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "expression-accord-fautif",
+        "label": "Accord de « demi- » placé avant le nom",
+        "explanation": "Devant un nom féminin comme « heure », « demi- » reste toujours invariable : on écrit « une demi-heure »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-77",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 1,
+    "prompt": "Quel mot complète correctement cette consigne ?\n« Le jury n’a pas encore procédé … dépouillement des bulletins. »",
+    "choices": [
+      "au",
+      "le",
+      "du",
+      "sur le",
+      "vers le"
+    ],
+    "correctIndex": 0,
+    "hint": "Demande-toi quelle préposition le verbe « procéder » exige devant son complément.",
+    "explanation": "Le verbe « procéder » est transitif indirect et se construit toujours avec la préposition « à » : on procède à une opération, donc « au dépouillement » (à + le, choix A). Le piège B (« le ») calque la construction directe de « effectuer le dépouillement », tandis que « du », « sur le » et « vers le » ne conviennent pas à ce verbe.",
+    "shortMethod": "On effectue quelque chose (direct), mais on procède à quelque chose (préposition « à »).",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Construction directe fautive de « procéder »",
+        "explanation": "Tu as construit « procéder » sans préposition comme « effectuer » ; or « procéder » demande toujours « à »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-78",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 1,
+    "prompt": "Quel adjectif complète exactement cette phrase ?\n« Cette explication paraît peu … : plusieurs chiffres se contredisent dans le tableau. »",
+    "choices": [
+      "crédule",
+      "créditrice",
+      "accréditée",
+      "croyante",
+      "crédible"
+    ],
+    "correctIndex": 4,
+    "hint": "Distingue l’adjectif qui qualifie ce que l’on peut croire de celui qui qualifie une personne trop confiante.",
+    "explanation": "« Crédible » qualifie un propos ou une explication digne d’être crue : E est le seul choix exact. Son paronyme « crédule » (A) qualifie une personne qui croit trop facilement ce qu’on lui dit, pas une explication. « Créditrice » (qui détient une créance), « accréditée » (habilitée officiellement) et « croyante » ne conviennent pas au contexte.",
+    "shortMethod": "Une personne est crédule (elle croit trop vite) ; une explication est crédible (elle peut être crue).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme crédule / crédible",
+        "explanation": "« Crédule » qualifie quelqu’un de naïf, jamais un argument ou une explication que l’on évalue."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-79",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "difficulty": 1,
+    "prompt": "Quelle phrase reformule le plus fidèlement l’énoncé suivant ?\n« À défaut de trouver un local plus vaste, l’association maintiendra ses ateliers dans la salle actuelle. »",
+    "choices": [
+      "L’association a déjà loué un local plus vaste pour déplacer ses ateliers.",
+      "Si elle ne trouve pas de local plus grand, l’association gardera la salle actuelle pour ses ateliers.",
+      "L’association refuse de chercher un local plus vaste afin de rester dans la salle actuelle.",
+      "Même si elle trouve un local plus grand, l’association conservera la salle actuelle.",
+      "Faute de participants, l’association va fermer ses ateliers dans la salle actuelle."
+    ],
+    "correctIndex": 1,
+    "hint": "Demande-toi quelle relation logique exprime la locution « à défaut de ».",
+    "explanation": "« À défaut de X » signifie « si X manque » ou « si l’on n’obtient pas X » : ici, ne pas trouver de local plus grand conduit à garder la salle actuelle (B). Le piège D transforme cette condition en concession (« même si »), et C invente un refus de chercher qui ne figure pas dans l’énoncé.",
+    "shortMethod": "« À défaut de X, Y » équivaut à « si X n’est pas obtenu, alors Y ».",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-faux-sens",
+        "label": "Condition confondue avec une concession",
+        "explanation": "« À défaut de » pose une solution de repli en cas d’échec, pas un maintien coûte que coûte (« même si »)."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-80",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-nuance-modalite",
+    "difficulty": 1,
+    "prompt": "Dans un règlement intérieur, on lit : « Le travail à distance le vendredi n’est pas interdit, mais demeure soumis à l’accord préalable du responsable de service. »\nQuelle phrase respecte exactement cette règle ?",
+    "choices": [
+      "Le travail à distance le vendredi est libre et ne demande aucune démarche.",
+      "Le responsable de service interdit systématiquement le travail à distance le vendredi.",
+      "Le travail à distance est obligatoire chaque vendredi après validation du responsable.",
+      "Le travail à distance le vendredi est autorisé à condition d’obtenir d’abord l’accord du responsable de service.",
+      "Le travail à distance le vendredi n’est permis qu’au responsable de service."
+    ],
+    "correctIndex": 3,
+    "hint": "Conserve à la fois la permission (« n’est pas interdit ») et la condition qui l’encadre (« accord préalable »).",
+    "explanation": "« N’est pas interdit » indique une possibilité autorisée, et « soumis à l’accord préalable » ajoute une condition obligatoire avant d’en bénéficier : D restitue ces deux éléments sans rien durcir. A supprime la condition, tandis que B inverse le sens en transformant l’encadrement en interdiction.",
+    "shortMethod": "« N’est pas interdit, mais soumis à X » signifie « autorisé à condition de X ».",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-faux-sens",
+        "label": "Oubli de la condition préalable",
+        "explanation": "Tu n’as retenu que l’absence d’interdiction en négligeant l’obligation d’obtenir l’accord avant."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-81",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "difficulty": 1,
+    "prompt": "Quel connecteur complète le plus logiquement cet extrait ?\n« Le capteur ne déclenche l’alarme qu’au-delà de trois minutes d’ouverture continue. …, un passage rapide par la porte de service ne fait pas retentir le système. »",
+    "choices": [
+      "Néanmoins",
+      "Autrement dit",
+      "En revanche",
+      "Pourtant",
+      "Malgré tout"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare le sens des deux phrases : la seconde s’oppose-t-elle à la première ou la reformule-t-elle concrètement ?",
+    "explanation": "Dire qu’un passage rapide ne déclenche pas le système ne contredit pas le délai de trois minutes : cela l’explicite de façon concrète. « Autrement dit » (B) introduit exactement cette reformulation. Les quatre autres choix marquent tous une opposition ou une concession, ce qui créerait une contradiction logique.",
+    "shortMethod": "Quand la seconde phrase traduit concrètement la règle de la première, emploie un connecteur de reformulation (« Autrement dit »).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-rupture-coherence",
+        "label": "Opposition posée à tort",
+        "explanation": "« Néanmoins » annoncerait une exception au fonctionnement du capteur, alors que le passage rapide confirme la règle."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-82",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "difficulty": 1,
+    "prompt": "Trois phrases décrivent l’inscription à une médiathèque.\n(1) Une fois ce justificatif vérifié, l’agent remet aussitôt la carte de lecteur.\n(2) Pour emprunter un ouvrage, il faut d’abord présenter une pièce d’identité à l’accueil.\n(3) Cette carte donne ensuite accès aux bornes de prêt en libre-service.\nDans quel ordre logique ces phrases doivent-elles s’enchaîner ?",
+    "choices": [
+      "(1), puis (2), puis (3)",
+      "(2), puis (3), puis (1)",
+      "(3), puis (2), puis (1)",
+      "(2), puis (1), puis (3)",
+      "(1), puis (3), puis (2)"
+    ],
+    "correctIndex": 3,
+    "hint": "Repère les reprises démonstratives (« ce justificatif », « cette carte ») pour retrouver quel élément doit apparaître avant l’autre.",
+    "explanation": "La phrase (2) introduit la première étape (« d’abord ») et nomme la « pièce d’identité », reprise par « ce justificatif » dans (1). La phrase (1) introduit « la carte de lecteur », reprise à son tour par « cette carte » dans (3) (« ensuite »). L’ordre unique et cohérent est donc (2), puis (1), puis (3) (D).",
+    "shortMethod": "Appuie-toi sur les reprises (« ce justificatif », « cette carte ») et les marqueurs chronologiques (« d’abord », « ensuite »).",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-rupture-coherence",
+        "label": "Reprise avant l’introduction du nom",
+        "explanation": "En plaçant (3) avant (1), « cette carte » renvoie à un objet qui n’a pas encore été mentionné."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-83",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-registre-ton",
+    "difficulty": 1,
+    "prompt": "Quelle phrase convient le mieux dans un courriel professionnel adressé à un client pour relancer une facture échue ?",
+    "choices": [
+      "Sauf erreur de notre part, la facture n° 412, arrivée à échéance le 10 mars, reste en attente de règlement.",
+      "Il serait temps de penser à régler la facture n° 412 qui traîne depuis le 10 mars.",
+      "Votre retard sur la facture n° 412 prouve un manque total de sérieux de la part de votre service.",
+      "Salut, un petit mot rapide parce que les sous de la facture n° 412 ne sont toujours pas tombés.",
+      "Nous implorons humblement la bienveillance de votre trésorerie afin qu’elle daigne honorer la facture n° 412."
+    ],
+    "correctIndex": 0,
+    "hint": "Écarte à la fois le ton familier, l’agressivité et l’emphase excessive pour garder une formule courtoise et factuelle.",
+    "explanation": "Une relance commerciale doit rester courtoise, précise et neutre : A mentionne la référence et la date tout en ménageant la possibilité d’un paiement déjà parti (« Sauf erreur de notre part »). B est désinvolte et familier (« traîne »), C est accusateur, D est relâché (« Salut », « les sous ») et E tombe dans une obséquiosité déplacée.",
+    "shortMethod": "Dans un courriel professionnel, vise un ton factuel, précis et courtois, sans familiarité ni reproche frontal.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-rupture-coherence",
+        "label": "Registre familier et impatient",
+        "explanation": "« Il serait temps » et « qui traîne » expriment de l’agacement et rompent la courtoisie attendue avec un client."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-84",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« Plus d’un visiteur … devant cette maquette, et moins de deux minutes … pour en saisir le principe. »",
+    "choices": [
+      "se sont arrêtés / suffit",
+      "s’est arrêté / suffit",
+      "se sont arrêtés / suffisent",
+      "s’est arrêtés / suffisent",
+      "s’est arrêté / suffisent"
+    ],
+    "correctIndex": 4,
+    "hint": "Examine séparément la règle d’accord de « plus d’un » et celle de « moins de deux ».",
+    "explanation": "L’expression « plus d’un » suivie d’un nom singulier (sans idée de réciprocité) commande le singulier : « s’est arrêté ». À l’inverse, « moins de deux » suivi d’un nom pluriel commande toujours le pluriel : « suffisent » (E). Le piège C met le premier verbe au pluriel en se fiant au sens (« plusieurs visiteurs ») plutôt qu’à la règle grammaticale.",
+    "shortMethod": "« Plus d’un » + singulier (sauf réciprocité) ; « moins de deux » + pluriel.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "expression-accord-fautif",
+        "label": "Accord selon le sens après « plus d’un »",
+        "explanation": "Même si « plus d’un visiteur » évoque plusieurs personnes, le verbe reste au singulier : « s’est arrêté »."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "expression-accord-fautif",
+        "label": "Singulier après « moins de deux »",
+        "explanation": "« Moins de deux minutes » comporte un nom au pluriel et impose donc le pluriel au verbe : « suffisent »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-85",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 2,
+    "prompt": "Quelles formes complètent correctement cette phrase ?\n« Les cantatrices que nous avons … chanter hier soir avaient … accorder le piano avant le récital. »",
+    "choices": [
+      "entendu / fait",
+      "entendues / faite",
+      "entendues / fait",
+      "entendu / faits",
+      "entendues / faits"
+    ],
+    "correctIndex": 2,
+    "hint": "Pour le premier participe, demande-toi qui fait l’action de chanter ; pour le second, rappelle-toi la règle propre à « faire » suivi d’un infinitif.",
+    "explanation": "Dans « les cantatrices que nous avons entendues chanter », le COD « que » (« les cantatrices », féminin pluriel) fait l’action de chanter : le participe s’accorde donc (« entendues »). En revanche, « fait » suivi d’un infinitif (« accorder ») est toujours invariable : C est la seule réponse juste. Le piège A oublie le premier accord, tandis que B et E accordent à tort « fait ».",
+    "shortMethod": "« Entendu/vu » + infinitif : accord si le COD fait l’action ; « fait » + infinitif : toujours invariable.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Oubli de l’accord avec le COD sujet de l’infinitif",
+        "explanation": "Ce sont bien les cantatrices qui chantent : « que » est COD placé avant « avoir », donc il faut « entendues »."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "expression-accord-fautif",
+        "label": "Accord fautif de « fait » suivi d’un infinitif",
+        "explanation": "Devant un infinitif (« accorder »), le participe passé « fait » reste invariable en toute circonstance."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-86",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 2,
+    "prompt": "Quels groupes complètent correctement cette phrase ?\n« Le compte rendu détaille … la commission a convenu en séance, ainsi que … elle souhaite obtenir d’ici juin. »",
+    "choices": [
+      "ce que / ce qu’",
+      "ce dont / ce dont",
+      "ce que / ce dont",
+      "ce dont / ce qu’",
+      "dont / ce qu’"
+    ],
+    "correctIndex": 3,
+    "hint": "Rétablis la construction de chacun des deux verbes : « convenir … quelque chose » et « obtenir … quelque chose ».",
+    "explanation": "On convient de quelque chose : il faut le relatif « ce dont » (« ce dont la commission a convenu »). On obtient quelque chose (construction directe) : il faut « ce qu’ » (« ce qu’elle souhaite obtenir »), d’où D. Le piège A emploie « ce que » avec « convenir », oubliant la préposition « de », et E omet l’antécédent « ce » après « détaille ».",
+    "shortMethod": "Verbe construit avec « de » → « ce dont » ; verbe transitif direct → « ce que ».",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Oubli de la préposition « de » avec « convenir »",
+        "explanation": "On ne convient pas quelque chose, on convient DE quelque chose : il faut donc « ce dont »."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "expression-accord-fautif",
+        "label": "Omission de l’antécédent « ce »",
+        "explanation": "« Détailler » attend un COD ; sans « ce », « dont » n’a aucun antécédent auquel se rattacher."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-87",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 2,
+    "prompt": "Quelle forme complète correctement cette phrase ?\n« Le colis a été réexpédié sans que le destinataire … averti du changement de transporteur. »",
+    "choices": [
+      "a été",
+      "ait été",
+      "était",
+      "sera",
+      "aurait été"
+    ],
+    "correctIndex": 1,
+    "hint": "Identifie le mode verbal qu’impose toujours la locution conjonctive « sans que ».",
+    "explanation": "La locution « sans que » commande systématiquement le subjonctif. Comme le fait est antérieur au présent, on emploie le subjonctif passé passif : « ait été averti » (B). Le piège A emploie le passé composé de l’indicatif (« a été »), très fréquent à l’oral mais fautif après « sans que ».",
+    "shortMethod": "« Sans que » impose toujours le subjonctif, jamais l’indicatif ni le conditionnel.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Indicatif après « sans que »",
+        "explanation": "« A été » relève de l’indicatif ; après « sans que », seul le subjonctif (« ait été ») est correct."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-88",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 2,
+    "prompt": "Quel participe passé complète exactement cette phrase ?\n« Après deux mois de rééducation, l’athlète a enfin … l’usage complet de son épaule. »",
+    "choices": [
+      "recouvré",
+      "recouvert",
+      "couvert",
+      "découvert",
+      "recouru"
+    ],
+    "correctIndex": 0,
+    "hint": "Distingue le verbe du premier groupe qui signifie « retrouver ce qu’on avait perdu » de celui qui signifie « couvrir de nouveau ».",
+    "explanation": "« Recouvrer » (participe passé « recouvré ») signifie « rentrer en possession de ce qu’on avait perdu », comme la santé, la vue ou l’usage d’un membre : A est la seule forme exacte. Le piège B (« recouvert ») est le participe passé de « recouvrir » (couvrir entièrement). « Couvert », « découvert » et « recouru » sont hors de propos.",
+    "shortMethod": "Recouvrer (recouvré) = retrouver un bien ou une faculté ; recouvrir (recouvert) = poser quelque chose par-dessus.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Confusion recouvrer / recouvrir",
+        "explanation": "« Recouvert » vient de « recouvrir » (mettre une couverture sur) ; pour retrouver la mobilité, on emploie « recouvré »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-89",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 2,
+    "prompt": "Dans cette note de synthèse, quelle phrase contient un pléonasme ?",
+    "choices": [
+      "Le service logistique a réorganisé l’entrepôt en deux jours.",
+      "Le contrat prévoit une révision annuelle des tarifs.",
+      "L’opérateur détient un monopole exclusif sur la distribution du gaz.",
+      "Le responsable a prolongé la période d’essai d’un mois.",
+      "La commission a comparé trois offres avant de trancher."
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche l’adjectif dont le sens est déjà entièrement contenu dans le nom qu’il qualifie.",
+    "explanation": "Un monopole désigne par définition le privilège exclusif de vendre un bien ou d’assurer un service : l’adjectif « exclusif » répète inutilement cette idée (C). Dans les quatre autres phrases, chaque terme apporte une précision distincte et utile (durée, périodicité, nombre d’offres).",
+    "shortMethod": "Vérifie si un adjectif ne répète pas la définition même du nom (comme « monopole exclusif » ou « panacée universelle »).",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Précision utile prise pour un pléonasme",
+        "explanation": "Une révision n’est pas forcément annuelle : l’adjectif précise la fréquence et n’est donc pas redondant."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-90",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "difficulty": 2,
+    "prompt": "Quelle phrase reformule le plus fidèlement l’énoncé suivant ?\n« Quitte à décaler la livraison de quarante-huit heures, l’atelier préfère contrôler chaque pièce avant l’expédition. »",
+    "choices": [
+      "L’atelier refuse tout retard, même s’il doit renoncer au contrôle des pièces.",
+      "Le contrôle de chaque pièce permet d’avancer la livraison de quarante-huit heures.",
+      "L’atelier a déjà livré les pièces avec quarante-huit heures de retard sans les vérifier.",
+      "L’atelier ne contrôle les pièces que si la livraison a déjà pris deux jours de retard.",
+      "L’atelier accepte de retarder l’envoi de deux jours afin de vérifier toutes les pièces avant leur départ."
+    ],
+    "correctIndex": 4,
+    "hint": "Repère quel inconvénient l’atelier consent à subir et dans quel but.",
+    "explanation": "« Quitte à » marque l’acceptation d’un coût ou d’un inconvénient (deux jours de délai) pour atteindre une priorité (vérifier chaque pièce avant l’envoi) : E restitue fidèlement cet arbitrage. Le piège D inverse la relation en faisant du retard une condition du contrôle, et A inverse complètement la priorité.",
+    "shortMethod": "« Quitte à A, faire B » signifie « accepter l’inconvénient A pour pouvoir réaliser B ».",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-faux-sens",
+        "label": "Inversion cause / conséquence du délai",
+        "explanation": "Le retard n’est pas la condition qui déclenche le contrôle : c’est la conséquence acceptée pour pouvoir contrôler."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-91",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-nuance-modalite",
+    "difficulty": 2,
+    "prompt": "Dans un bilan annuel, on lit : « Il n’est pas rare que les demandes augmentent brusquement en fin de trimestre. »\nQuelle reformulation conserve exactement cette nuance de fréquence ?",
+    "choices": [
+      "Les demandes connaissent assez fréquemment une hausse soudaine en fin de trimestre.",
+      "Les demandes augmentent systématiquement à chaque fin de trimestre.",
+      "Une hausse soudaine des demandes en fin de trimestre demeure exceptionnelle.",
+      "Les demandes diminuent rarement en fin de trimestre.",
+      "Les demandes n’augmentent jamais en dehors de la fin de trimestre."
+    ],
+    "correctIndex": 0,
+    "hint": "Évalue la portée exacte de la litote « il n’est pas rare que » : ni « jamais », ni « toujours ».",
+    "explanation": "« Il n’est pas rare que » est une litote qui indique qu’un phénomène se produit assez souvent, sans être systématique : A respecte exactement cette nuance. B durcit le propos en certitude (« systématiquement »), tandis que C en inverse le sens en parlant d’un fait exceptionnel.",
+    "shortMethod": "« Il n’est pas rare que » signifie « assez souvent », sans aller jusqu’à « toujours ».",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Durcissement d’une fréquence en règle absolue",
+        "explanation": "« Pas rare » laisse place à des trimestres calmes ; « systématiquement » supprime toute nuance."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "expression-faux-sens",
+        "label": "Contresens sur la négation de « rare »",
+        "explanation": "Tu as retenu le mot « rare » en oubliant la négation « n’est pas » qui en renverse le sens."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-92",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "difficulty": 2,
+    "prompt": "Quel connecteur complète le plus logiquement cet extrait ?\n« La procédure impose que toute commande urgente soit signée par deux responsables. …, un seul signataire était présent le jour où le bon a été émis. »",
+    "choices": [
+      "Par conséquent",
+      "En outre",
+      "Autrement dit",
+      "Or",
+      "C’est pourquoi"
+    ],
+    "correctIndex": 3,
+    "hint": "Observe le rapport entre la règle énoncée d’abord et le fait constaté ensuite.",
+    "explanation": "La première phrase pose une règle (deux signatures), et la seconde apporte un fait particulier qui crée une difficulté par rapport à cette règle : « Or » (D) introduit précisément cette donnée décisive dans un raisonnement. « Par conséquent » et « C’est pourquoi » marqueraient une conséquence, et « En outre » une simple addition.",
+    "shortMethod": "Règle générale suivie d’un fait concret qui la met en tension → « Or ».",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-rupture-coherence",
+        "label": "Connecteur de conséquence au lieu d’un pivot",
+        "explanation": "La présence d’un seul signataire ne découle pas de la règle ; au contraire, elle lui fait obstacle."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-93",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "difficulty": 2,
+    "prompt": "Quelle locution complète le plus logiquement cette consigne ?\n« Les candidats doivent déposer leurs pièces justificatives avant vendredi midi ; …, leur dossier ne pourra pas être examiné par la commission. »",
+    "choices": [
+      "en effet",
+      "de même",
+      "faute de quoi",
+      "néanmoins",
+      "en revanche"
+    ],
+    "correctIndex": 2,
+    "hint": "Demande-toi ce qui déclenche la conséquence annoncée après le point-virgule : le respect ou le non-respect du délai ?",
+    "explanation": "La seconde proposition énonce ce qui arrive si la consigne de la première n’est pas respectée : « faute de quoi » (= sinon, en l’absence de cela) assure exactement ce lien (C). « En effet » annoncerait une justification, « de même » une analogie, et « néanmoins » ou « en revanche » une opposition.",
+    "shortMethod": "Exigence suivie de la sanction en cas de manquement → « faute de quoi » (ou « sinon »).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-rupture-coherence",
+        "label": "Justification confondue avec une conséquence négative",
+        "explanation": "« En effet » expliquerait pourquoi il faut déposer les pièces, alors que la suite précise la sanction en cas d’oubli."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-94",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-registre-ton",
+    "difficulty": 2,
+    "prompt": "Une mairie publie un communiqué officiel pour annoncer la fermeture temporaire d’un gymnase en raison de travaux de toiture. Quelle formulation respecte le registre attendu ?",
+    "choices": [
+      "On ferme le gymnase un moment histoire de refaire le toit qui fuit.",
+      "Bonne nouvelle : le gymnase va bientôt s’offrir un toit flambant neuf !",
+      "Les habitants devront bien se passer du gymnase pendant que les ouvriers réparent enfin le toit.",
+      "Nous sommes terriblement navrés de ce gros contretemps qui va gâcher les séances de sport.",
+      "En raison de travaux de réfection de la toiture, le gymnase municipal sera fermé au public du 4 au 18 mai."
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche la phrase neutre, informative et institutionnelle, exempte de familiarité, de polémique ou d’effets publicitaires.",
+    "explanation": "Un communiqué municipal vise l’information claire, datée et neutre : E indique le motif, le lieu et les dates dans un registre administratif adapté. A est familier (« histoire de »), B adopte un ton publicitaire peu adapté à une fermeture, C glisse vers la polémique (« enfin ») et D est trop familier et affectif (« gros contretemps », « gâcher »).",
+    "shortMethod": "Communiqué institutionnel : phrases neutres, vocabulaire précis et informations pratiques datées.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-rupture-coherence",
+        "label": "Ton affectif et familier dans un communiqué",
+        "explanation": "« Gros contretemps » et « gâcher » relèvent de la conversation courante, pas d’une communication municipale officielle."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-95",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "difficulty": 3,
+    "prompt": "Quelle phrase accorde correctement son participe passé ?",
+    "choices": [
+      "Les trois heures que cette séance a durées ont épuisé l’auditoire.",
+      "Les efforts que cette négociation lui a coûtés ont finalement porté leurs fruits.",
+      "Des candidatures, le jury en a examinées plus de cinquante cette semaine.",
+      "Les fortes pluies qu’il est tombées cette nuit ont inondé la cave.",
+      "Les deux semaines qu’elle a vécues à Nantes lui ont paru très courtes."
+    ],
+    "correctIndex": 1,
+    "hint": "Distingue un vrai COD (notamment au sens figuré) d’un complément circonstanciel de durée, d’une tournure impersonnelle ou du pronom « en ».",
+    "explanation": "Employé au sens figuré (« exiger, causer »), « coûter » admet un véritable COD : « les efforts » est placé avant le verbe, d’où l’accord « coûtés » (B). Ailleurs, le participe doit rester invariable : « duré » et « vécu » introduisent un complément de durée (A, E), « en » COD entraîne l’invariabilité (« examiné », C) et « il est tombé » est impersonnel (D).",
+    "shortMethod": "Complément de durée, tournure impersonnelle et pronom « en » COD : participe invariable ; « coûter » au sens figuré : accord avec le COD antéposé.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "expression-accord-fautif",
+        "label": "Accord avec le pronom « en »",
+        "explanation": "Quand « en » est COD sans autre COD antéposé, le participe passé reste invariable : « le jury en a examiné »."
+      },
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Complément de durée pris pour un COD",
+        "explanation": "On ne dure pas quelque chose, on dure PENDANT trois heures : « duré » est toujours invariable."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-96",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "difficulty": 3,
+    "prompt": "Quelle phrase ne contient aucune rupture de construction ?",
+    "choices": [
+      "Avant de signer le bail, l’état des compteurs doit être vérifié.",
+      "Avant de signer le bail, une visite complète du logement s’impose.",
+      "Avant de signer le bail, le locataire doit vérifier l’état des compteurs.",
+      "Avant de signer le bail, plusieurs clauses méritent une lecture attentive.",
+      "Avant de signer le bail, le montant des charges est précisé en annexe."
+    ],
+    "correctIndex": 2,
+    "hint": "Vérifie que le sujet grammatical de la proposition principale est bien la personne qui signe le bail.",
+    "explanation": "Lorsqu’un groupe infinitif prépositionnel (« Avant de signer le bail ») ouvre la phrase, son sujet implicite doit être identique au sujet du verbe principal. Seule C respecte cette règle : c’est bien « le locataire » qui signe le bail et qui vérifie les compteurs. Dans A, B, D et E, le sujet grammatical (« l’état », « une visite », « plusieurs clauses », « le montant ») ne peut pas signer un bail.",
+    "shortMethod": "Un infinitif en tête de phrase (« Avant de… », « Pour… ») doit avoir le même sujet que le verbe principal.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-accord-fautif",
+        "label": "Rupture de sujet avec un infinitif détaché",
+        "explanation": "En A, le sujet principal est « l’état des compteurs », ce qui revient à dire que cet état signe le bail."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-97",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "difficulty": 3,
+    "prompt": "Dans ce compte rendu, quelle phrase emploie chaque mot dans son sens exact ?",
+    "choices": [
+      "Le locataire a choisi de résigner son contrat d’assurance avant l’échéance.",
+      "L’enquête a révélé une collision secrète entre deux soumissionnaires.",
+      "Cette publication clôt une décade entière de dix années de recherches.",
+      "Le rapport mentionne la morsure d’un serpent particulièrement vénéneux.",
+      "La présence de cette clause dénote une réelle prudence de la part des négociateurs."
+    ],
+    "correctIndex": 4,
+    "hint": "Traque les confusions entre paronymes proches : résilier/résigner, collusion/collision, décennie/décade, venimeux/vénéneux.",
+    "explanation": "« Dénoter » signifie « indiquer, révéler » : E est parfaitement exacte. Ailleurs : on résilie un contrat (« résigner » signifie abandonner une fonction ou se soumettre, A), une entente secrète est une collusion et non une collision (B), dix ans forment une décennie (une décade dure dix jours, C), et un serpent est venimeux (« vénéneux » s’applique aux plantes ou substances, D).",
+    "shortMethod": "Résilier un contrat, collusion secrète, décennie (10 ans) vs décade (10 jours), animal venimeux vs plante vénéneuse.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "expression-faux-sens",
+        "label": "Confusion décade / décennie",
+        "explanation": "En français, une « décade » désigne dix jours ; pour dix années, le mot exact est « décennie »."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "expression-faux-sens",
+        "label": "Paronyme collision / collusion",
+        "explanation": "Une « collision » est un choc ; une entente secrète et frauduleuse se nomme une « collusion »."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-98",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "difficulty": 3,
+    "prompt": "Quelle phrase reformule le plus fidèlement l’énoncé suivant ?\n« L’extension du réseau ferroviaire a réduit le trafic routier sur l’axe nord, sans pour autant résorber la saturation aux heures de pointe. »",
+    "choices": [
+      "L’extension du réseau ferroviaire n’a eu aucun effet sur le trafic routier de l’axe nord.",
+      "Bien que l’extension du réseau ferroviaire ait diminué la circulation routière sur l’axe nord, l’engorgement aux heures de pointe persiste.",
+      "Grâce à l’extension du réseau ferroviaire, la saturation aux heures de pointe a totalement disparu sur l’axe nord.",
+      "L’extension du réseau ferroviaire a aggravé la saturation aux heures de pointe tout en réduisant le trafic routier.",
+      "La saturation aux heures de pointe a empêché toute baisse du trafic routier sur l’axe nord."
+    ],
+    "correctIndex": 1,
+    "hint": "Conserve les deux faits : un effet réel (« a réduit ») et une limite (« sans pour autant résorber » = le problème demeure, sans s’être aggravé).",
+    "explanation": "L’énoncé associe un résultat avéré (baisse du trafic routier) et une limite persistante (la saturation aux heures de pointe n’a pas disparu) : B rend exactement cette double idée par la concession « Bien que ». Le piège D va trop loin en transformant « sans résorber » (ne pas faire disparaître) en « a aggravé ».",
+    "shortMethod": "« A, sans pour autant supprimer B » = « Bien que A ait lieu, B persiste » (sans dire que B s’aggrave).",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "expression-faux-sens",
+        "label": "Persistance confondue avec une aggravation",
+        "explanation": "Ne pas résorber un problème signifie qu’il subsiste, pas que la mesure l’a aggravé."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-99",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-nuance-modalite",
+    "difficulty": 3,
+    "prompt": "Dans une note d’analyse, on lit : « Une hausse rapide du chiffre d’affaires ne s’accompagne pas nécessairement d’une amélioration de la rentabilité. »\nQuelle reformulation respecte exactement cette portée ?",
+    "choices": [
+      "Le chiffre d’affaires peut croître rapidement sans que la rentabilité progresse pour autant.",
+      "Une hausse rapide du chiffre d’affaires entraîne toujours une baisse de la rentabilité.",
+      "Une entreprise qui accroît vite son chiffre d’affaires ne peut pas améliorer sa rentabilité.",
+      "La rentabilité ne dépend en aucun cas de l’évolution du chiffre d’affaires.",
+      "Seule une croissance lente du chiffre d’affaires permet d’améliorer la rentabilité."
+    ],
+    "correctIndex": 0,
+    "hint": "Demande-toi ce que nie l’expression « ne… pas nécessairement » : la possibilité ou le caractère automatique ?",
+    "explanation": "« Ne s’accompagne pas nécessairement de » nie uniquement le lien automatique : les deux peuvent évoluer ensemble, mais une croissance rapide peut aussi se produire sans gain de rentabilité (A). B, C et E durcissent cette nuance en interdiction ou en loi absolue, et D ajoute une indépendance totale qui n’est pas affirmée.",
+    "shortMethod": "« A n’entraîne pas nécessairement B » signifie « A peut se produire sans B », jamais « A empêche B ».",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "expression-faux-sens",
+        "label": "Non-automaticité prise pour une impossibilité",
+        "explanation": "Dire que la rentabilité n’augmente pas à coup sûr ne signifie pas qu’il est impossible de l’améliorer."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "expression-faux-sens",
+        "label": "Restriction abusive (« seule »)",
+        "explanation": "L’énoncé n’affirme pas qu’une croissance rapide empêche toute hausse de rentabilité."
+      }
+    ]
+  },
+  {
+    "id": "TR-EXPR-100",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "difficulty": 3,
+    "prompt": "Quelle phrase assure la transition la plus cohérente dans ce paragraphe ?\n« Les enquêtes de satisfaction envoyées aussitôt après un achat recueillent un taux de réponse élevé. …. Les entreprises qui souhaitent évaluer la fiabilité d’un produit complètent donc ce dispositif par un second questionnaire envoyé plusieurs mois plus tard. »",
+    "choices": [
+      "Elles suffisent par conséquent à mesurer la solidité d’un article sur plusieurs années",
+      "Ce succès immédiat explique pourquoi les clients refusent de répondre plus tard",
+      "Elles renseignent ainsi uniquement sur l’usure du produit après un usage prolongé",
+      "Toutefois, ces avis recueillis à chaud portent surtout sur la commande et la livraison, non sur la tenue du produit dans le temps",
+      "Ce fort taux de réponse impose donc de supprimer tout suivi ultérieur"
+    ],
+    "correctIndex": 3,
+    "hint": "Lis la troisième phrase (« complètent donc ce dispositif par un second questionnaire envoyé plusieurs mois plus tard ») : quelle limite de la première phrase justifie ce complément ?",
+    "explanation": "La première phrase souligne un atout (taux de réponse élevé) et la troisième introduit un complément différé (« donc… plusieurs mois plus tard ») pour mesurer la fiabilité. La phrase charnière doit donc introduire la limite de l’enquête immédiate : elle ne renseigne pas sur la tenue dans le temps (D). Les autres choix contredisent le besoin d’un second questionnaire ou inversent la chronologie.",
+    "shortMethod": "Pour choisir une phrase charnière, vérifie qu’elle relie logiquement le constat qui précède au « donc » qui suit.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "expression-rupture-coherence",
+        "label": "Contradiction avec la conclusion qui suit",
+        "explanation": "Si l’enquête immédiate suffisait déjà à mesurer la solidité sur plusieurs années, le second questionnaire introduit par « donc » n’aurait plus de raison d’être."
+      }
+    ]
+  }
+]

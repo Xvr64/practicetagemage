@@ -36,6 +36,29 @@ export const SKILLS: Skill[] = [
     targetSeconds: 65,
   },
 
+  {
+    id: "calc-arithmetique",
+    subtest: "calcul",
+    title: "Manier fractions, divisibilité, moyennes et dénombrements simples",
+    shortTitle: "Nombres et moyennes",
+    actionSummary:
+      "Choisir la propriété des nombres utile (multiple, reste, fraction, moyenne) avant de calculer, et compter sans oublier de cas.",
+    prerequisiteIds: [],
+    starterStage: 1,
+    targetSeconds: 55,
+  },
+  {
+    id: "calc-geometrie",
+    subtest: "calcul",
+    title: "Calculer aires, périmètres, volumes et angles sans figure exacte",
+    shortTitle: "Géométrie",
+    actionSummary:
+      "Tracer un croquis, découper la figure en formes simples et vérifier les unités (m, m², m³).",
+    prerequisiteIds: [],
+    starterStage: 1,
+    targetSeconds: 60,
+  },
+
   // CONDITIONS MINIMALES (Stage 2)
   {
     id: "cond-test-separe",
@@ -244,6 +267,8 @@ export const DEFAULT_STARTER_STAGES: StarterStage[] = [
       "calc-base-pourcentage",
       "calc-pourcentages-successifs",
       "calc-equations-vitesses",
+      "calc-arithmetique",
+      "calc-geometrie",
     ],
     subtests: ["calcul"],
   },

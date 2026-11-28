@@ -1,0 +1,2728 @@
+[
+  {
+    "id": "TR-COND-11",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "difficulty": 2,
+    "variantGroup": "cm-rectangle",
+    "prompt": "Quelle est la longueur du plus grand côté d’une parcelle rectangulaire ?",
+    "statements": [
+      "(1) Son périmètre est de 28 m.",
+      "(2) Son aire est de 48 m²."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche des dimensions différentes qui gardent soit la somme, soit le produit.",
+    "explanation": "(1) seule — Les dimensions 6 × 8 et 5 × 9 ont toutes deux un périmètre de 28 m, avec des longueurs différentes. (2) seule — Les rectangles 6 × 8 et 4 × 12 ont chacun une aire de 48 m². Ensemble — Les côtés ont pour somme 14 et pour produit 48. Les deux racines de (x − 6)(x − 8) = 0 sont 6 et 8. Le plus grand côté mesure 8 m.",
+    "shortMethod": "La somme et le produit fixent la paire de dimensions.",
+    "family": "cm-geometrie"
+  },
+  {
+    "id": "TR-COND-12",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 1,
+    "variantGroup": "cm-parite",
+    "prompt": "La somme des quatre numéros entiers inscrits sur une carte est-elle paire ?",
+    "statements": [
+      "(1) Les quatre numéros sont impairs.",
+      "(2) Les quatre numéros sont distincts."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Compte le nombre de termes impairs dans la somme.",
+    "explanation": "(1) seule — Quatre termes impairs donnent toujours une somme paire. (2) seule — Les numéros 1, 2, 3, 4 donnent 10, tandis que 1, 2, 3, 5 donnent 11. Ensemble — Les deux informations donnent toujours une somme paire. La première l’imposait déjà.",
+    "shortMethod": "Un nombre pair de termes impairs produit une somme paire.",
+    "family": "cm-nombres-entiers"
+  },
+  {
+    "id": "TR-COND-13",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "difficulty": 2,
+    "variantGroup": "cm-vitesse",
+    "prompt": "Quelle est la vitesse moyenne d’un véhicule, arrêts compris, sur son trajet ?",
+    "statements": [
+      "(1) Il roule pendant 40 minutes.",
+      "(2) Il s’arrête pendant 10 minutes au total."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Quelle grandeur manque encore pour exprimer une vitesse ?",
+    "explanation": "(1) seule — À 30 ou 60 km/h pendant 40 min sans arrêt, on obtient deux vitesses moyennes différentes. (2) seule — Avec 10 min d’arrêt et 50 min de conduite, parcourir 25 ou 50 km donne deux moyennes différentes. Ensemble — Le trajet dure 50 min. Sur 25 ou 50 km, la moyenne vaut respectivement 30 ou 60 km/h. Les deux situations sont possibles.",
+    "shortMethod": "Connaître toute la durée ne fixe pas la distance parcourue.",
+    "family": "cm-vitesses-durees"
+  },
+  {
+    "id": "TR-COND-14",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 1,
+    "variantGroup": "cm-fractions",
+    "prompt": "Dans un carton de 80 tasses toutes entières ou ébréchées, combien sont ébréchées ?",
+    "statements": [
+      "(1) Neuf dixièmes des tasses sont entières.",
+      "(2) Le nombre de tasses entières dépasse de 64 celui des tasses ébréchées."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Teste le complément, puis la différence des deux groupes.",
+    "explanation": "(1) seule — Un dixième de 80 donne huit tasses ébréchées. (2) seule — En retirant l’écart de 64 du total 80, il reste deux fois le petit groupe, donc huit tasses ébréchées. Ensemble — Les deux renseignements donnent chacun huit tasses.",
+    "shortMethod": "Un complément de proportion ou une différence avec total connu peut fixer l’effectif.",
+    "family": "cm-pourcentages-ratios"
+  },
+  {
+    "id": "TR-COND-15",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 2,
+    "variantGroup": "cm-diviseurs",
+    "prompt": "Un entier n strictement positif est-il divisible par 15 ?",
+    "statements": [
+      "(1) La somme des chiffres de n est un multiple de 3.",
+      "(2) n est un multiple de 45."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Pour chaque affirmation, vérifie séparément les facteurs 3 et 5.",
+    "explanation": "(1) seule — 12 et 15 ont une somme de chiffres multiple de 3, mais seul 15 est divisible par 15. (2) seule — Tout multiple de 45 est multiple de 15 puisque 45 = 3 × 15. Ensemble — La seconde information suffit toujours à obtenir oui, y compris lorsque la première est connue.",
+    "shortMethod": "Un multiple d’un multiple de 15 reste divisible par 15.",
+    "family": "cm-nombres-entiers"
+  },
+  {
+    "id": "TR-COND-16",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "difficulty": 1,
+    "variantGroup": "cm-calendrier",
+    "prompt": "À quelle heure précise une visite guidée a-t-elle commencé ?",
+    "statements": [
+      "(1) La visite a duré 75 minutes.",
+      "(2) La visite s’est achevée à 16 h 10 le même jour."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Le début est la différence entre une heure et une durée.",
+    "explanation": "(1) seule — Une visite de 75 minutes peut commencer à 10 h ou à 14 h. (2) seule — Une visite finie à 16 h 10 peut avoir commencé à 15 h ou à 15 h 30. Ensemble — En retranchant 1 h 15 à 16 h 10, on fixe le début à 14 h 55.",
+    "shortMethod": "Relier deux horaires par la durée entre eux.",
+    "family": "cm-vitesses-durees"
+  },
+  {
+    "id": "TR-COND-17",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 2,
+    "variantGroup": "cm-echelles",
+    "prompt": "Quel est le dénominateur de l’échelle 1/n d’une maquette reproduisant fidèlement un pont ?",
+    "statements": [
+      "(1) Le pont réel a une longueur de 60 m.",
+      "(2) Chaque millimètre sur la maquette représente 20 cm en réalité."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Une échelle est un rapport de deux longueurs dans la même unité.",
+    "explanation": "(1) seule — Un pont de 60 m peut avoir une maquette de 60 cm ou de 30 cm et donc deux échelles différentes. (2) seule — 20 cm valent 200 mm, donc le dénominateur est 200. Ensemble — On obtient toujours n = 200. La longueur réelle servirait seulement à calculer celle de la maquette.",
+    "shortMethod": "Un seul couple de longueurs homologues fixe le rapport d’échelle.",
+    "family": "cm-pourcentages-ratios"
+  },
+  {
+    "id": "TR-COND-18",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "difficulty": 3,
+    "variantGroup": "cm-mediane",
+    "prompt": "Cinq durées entières en minutes sont classées dans l’ordre croissant, avec répétitions possibles. Quelle est leur médiane ?",
+    "statements": [
+      "(1) La plus petite durée vaut 3 et la plus grande 11.",
+      "(2) Leur moyenne vaut 7 minutes."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Essaie de déplacer la valeur centrale sans changer le total.",
+    "explanation": "(1) seule — Les listes 3, 4, 6, 9, 11 et 3, 4, 8, 9, 11 donnent des médianes de 6 et 8. (2) seule — Les listes 3, 5, 6, 10, 11 et 3, 4, 8, 9, 11 totalisent toutes deux 35 mais ont des médianes de 6 et 8. Ensemble — Ces deux dernières listes ont aussi les extrêmes 3 et 11. Même avec les deux informations, la médiane varie.",
+    "shortMethod": "Un total et des extrêmes n’immobilisent pas nécessairement le terme central.",
+    "family": "cm-statistiques"
+  },
+  {
+    "id": "TR-COND-19",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 2,
+    "variantGroup": "cm-temperature",
+    "prompt": "Entre 6 h et midi, la température a-t-elle augmenté de plus de 5 °C ?",
+    "statements": [
+      "(1) La température de midi dépasse de 8 °C celle de 6 h.",
+      "(2) À midi, le thermomètre indiquait 12 °C."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "La question porte sur une différence.",
+    "explanation": "(1) seule — Une hausse de 8 °C dépasse 5 °C. (2) seule — Avec 12 °C à midi, 8 °C le matin donnerait une hausse de 4 °C et 3 °C une hausse de 9 °C. Ensemble — La hausse vaut toujours 8 °C, avec 4 °C le matin. La première information suffisait.",
+    "shortMethod": "Une comparaison de variations peut se résoudre sans connaître les deux niveaux.",
+    "family": "cm-inegalites-signes"
+  },
+  {
+    "id": "TR-COND-20",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 2,
+    "variantGroup": "cm-triangle",
+    "prompt": "Dans un triangle rectangle, combien mesure l’hypoténuse ?",
+    "statements": [
+      "(1) Les deux côtés de l’angle droit mesurent 9 et 12 cm.",
+      "(2) Le milieu de l’hypoténuse est à 7,5 cm du sommet de l’angle droit."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Essaie Pythagore, puis la propriété du milieu de l’hypoténuse.",
+    "explanation": "(1) seule — L’hypoténuse mesure √(81 + 144) = 15 cm. (2) seule — Dans un triangle rectangle, le milieu de l’hypoténuse est à égale distance des trois sommets. L’hypoténuse mesure deux fois 7,5 cm, soit 15 cm. Ensemble — Les deux calculs indépendants fixent la même longueur.",
+    "shortMethod": "Deux propriétés géométriques différentes peuvent chacune fixer la même longueur.",
+    "family": "cm-geometrie"
+  },
+  {
+    "id": "TR-COND-21",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "difficulty": 3,
+    "variantGroup": "cm-proportion",
+    "prompt": "Dans une cérémonie où chaque invité a choisi exactement une boisson, quelle proportion a choisi du thé ?",
+    "statements": [
+      "(1) Le quart des adultes et la moitié des enfants ont choisi du thé.",
+      "(2) Il y a trois adultes pour un enfant."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Une proportion globale dépend des taux de chaque groupe et de leurs poids.",
+    "explanation": "(1) seule — Avec quatre adultes et quatre enfants, trois sur huit prennent du thé. Avec douze adultes et quatre enfants, cinq sur seize en prennent. (2) seule — Avec trois adultes et un enfant, personne ou tout le monde pourrait choisir du thé. Ensemble — On pondère les taux par les parts de population : (3/4 × 1/4) + (1/4 × 1/2) = 5/16.",
+    "shortMethod": "Reconstituer un taux global avec les taux locaux et les poids des groupes.",
+    "family": "cm-pourcentages-ratios"
+  },
+  {
+    "id": "TR-COND-22",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "difficulty": 2,
+    "variantGroup": "cm-intersections",
+    "prompt": "Une chorale compte 30 personnes. Combien parlent à la fois italien et allemand ?",
+    "statements": [
+      "(1) Dix-huit personnes parlent italien.",
+      "(2) Douze personnes parlent allemand."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Les groupes peuvent se recouvrir et certaines personnes ne parler aucune des deux langues.",
+    "explanation": "(1) seule — Parmi les 18 italophones, zéro ou six peuvent aussi parler allemand. (2) seule — Parmi les 12 germanophones, zéro ou six peuvent aussi parler italien. Ensemble — On peut former deux groupes disjoints de 18 et 12, ou avoir six bilingues et six personnes ne parlant aucune des deux langues. Les intersections valent alors 0 et 6.",
+    "shortMethod": "Les tailles de deux groupes ne fixent pas leur recouvrement quand l’union est inconnue.",
+    "family": "cm-ensembles-comptage"
+  },
+  {
+    "id": "TR-COND-23",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 1,
+    "variantGroup": "cm-volume",
+    "prompt": "Un bidon cylindrique droit est posé à plat sur sa base. Quel volume d’eau contient-il ?",
+    "statements": [
+      "(1) Il est rempli jusqu’à mi-hauteur.",
+      "(2) Le volume d’eau suffirait exactement à remplir six bouteilles de 75 cL."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Mesure ce que chaque information donne en litres.",
+    "explanation": "(1) seule — À mi-hauteur, des bidons de 9 L et de 12 L contiendraient respectivement 4,5 L et 6 L. (2) seule — Six fois 75 cL donnent 450 cL, soit 4,5 L. Ensemble — Le volume est fixé à 4,5 L. La première donnée permettrait en outre de déduire la capacité totale.",
+    "shortMethod": "Une mesure par transvasement donne directement le volume présent.",
+    "family": "cm-geometrie"
+  },
+  {
+    "id": "TR-COND-24",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 2,
+    "variantGroup": "cm-restes",
+    "prompt": "Quel est le reste de la division de l’entier naturel n par 4 ?",
+    "statements": [
+      "(1) Le reste de sa division par 12 est 7.",
+      "(2) n est impair."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Exprime le nombre sous la forme multiple plus reste.",
+    "explanation": "(1) seule — On écrit n = 12k + 7 = 4(3k + 1) + 3. Le reste vaut donc 3. (2) seule — Les entiers impairs 5 et 7 ont pour restes 1 et 3. Ensemble — Le reste vaut 3. Toute valeur compatible avec la première information est déjà impaire.",
+    "shortMethod": "Réduire le reste connu modulo le diviseur demandé.",
+    "family": "cm-nombres-entiers"
+  },
+  {
+    "id": "TR-COND-25",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "difficulty": 2,
+    "variantGroup": "cm-debit",
+    "prompt": "Un four cuit à cadence constante des pièces identiques. Combien de minutes lui faut-il pour cuire 75 pièces ?",
+    "statements": [
+      "(1) Il traite trois fournées identiques en 24 minutes.",
+      "(2) Chaque fournée compte 15 pièces."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Relie les minutes par fournée et les pièces par fournée.",
+    "explanation": "(1) seule — Une fournée prend huit minutes, mais des fournées de 15 ou 25 pièces demanderaient 40 ou 24 minutes pour 75 pièces. (2) seule — Cinq fournées sont nécessaires, mais si chacune prend huit ou dix minutes, le total est de 40 ou 50 minutes. Ensemble — Les 75 pièces forment cinq fournées de huit minutes, soit 40 minutes.",
+    "shortMethod": "Convertir d’abord les pièces en fournées, puis les fournées en temps.",
+    "family": "cm-vitesses-durees"
+  },
+  {
+    "id": "TR-COND-26",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 3,
+    "variantGroup": "cm-chiffres",
+    "prompt": "Un entier positif a deux chiffres. Quelle est la somme de ses chiffres ?",
+    "statements": [
+      "(1) En inversant ses chiffres, on obtient un entier dont la somme avec l’entier initial vaut 121.",
+      "(2) Son chiffre des dizaines est le complément à 11 de son chiffre des unités."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Écris l’entier sous la forme 10a + b.",
+    "explanation": "(1) seule — La somme avec l’entier inversé vaut (10a + b) + (10b + a) = 11(a + b). Ainsi a + b = 121 / 11 = 11. (2) seule — Si a = 11 − b, la somme a + b vaut directement 11. Ensemble — Les deux informations imposent chacune la somme 11, par exemple pour l’entier 56.",
+    "shortMethod": "Inverser les chiffres conserve leur somme et échange leurs poids.",
+    "family": "cm-nombres-entiers"
+  },
+  {
+    "id": "TR-COND-27",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "difficulty": 1,
+    "variantGroup": "cm-tarifs",
+    "prompt": "Combien paie une personne pour une place de concert après réduction ?",
+    "statements": [
+      "(1) Le tarif plein est de 40 €.",
+      "(2) La personne bénéficie d’une réduction strictement inférieure à la moitié du tarif plein."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Essaie plusieurs réductions autorisées.",
+    "explanation": "(1) seule — Sur un tarif de 40 €, des remises de 4 € ou 8 € donnent des prix de 36 € ou 32 €. (2) seule — Par exemple, une réduction de 10 % sur des tarifs de 20 € ou 30 € conduit à 18 € ou 27 €. Ensemble — Sur 40 €, les remises de 4 € et 8 € sont toutes deux inférieures à 20 €. Les prix payés peuvent encore être 36 € ou 32 €.",
+    "shortMethod": "Une borne sur la remise ne suffit pas à déterminer son montant.",
+    "family": "cm-equations"
+  },
+  {
+    "id": "TR-COND-28",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 2,
+    "variantGroup": "cm-bornes",
+    "prompt": "Un autobus a-t-il transporté plus de 40 passagers sur la journée, chaque passager effectuant un seul trajet ?",
+    "statements": [
+      "(1) Il a effectué trois trajets.",
+      "(2) Il a transporté au moins 15 passagers sur chacun de ses trois trajets."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Une borne peut suffire à répondre à une question de seuil.",
+    "explanation": "(1) seule — Trois trajets de dix passagers donnent 30, tandis que trois trajets de vingt en donnent 60. (2) seule — Le total atteint au moins 3 × 15 = 45 et dépasse nécessairement 40. Ensemble — Le total reste supérieur à 40. La seconde information précisait déjà le nombre de trajets.",
+    "shortMethod": "Comparer directement la borne du total au seuil demandé.",
+    "family": "cm-inegalites-signes"
+  },
+  {
+    "id": "TR-COND-29",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 3,
+    "variantGroup": "cm-affine",
+    "prompt": "Deux tarifs ont la forme « frais fixes + montant constant par kilomètre ». Pour quelle distance strictement positive donnent-ils le même prix ?",
+    "statements": [
+      "(1) Après 10 km, le premier coûte 4 € de plus que le second. Après 30 km, il coûte 4 € de moins.",
+      "(2) Les deux frais fixes sont entiers en euros."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Leur différence varie linéairement avec la distance.",
+    "explanation": "(1) seule — La différence diminue de 8 € en 20 km. Elle s’annule à mi-chemin entre les deux distances, à 20 km. (2) seule — Les tarifs 8 + x et 2x s’égalent à 8 km. Les tarifs 12 + x et 2x s’égalent à 12 km, avec frais fixes entiers dans les deux cas. Ensemble — La distance est 20 km. La contrainte sur les frais fixes est compatible, par exemple avec les tarifs 8 + x et 1,4x.",
+    "shortMethod": "Interpoler la différence de deux tarifs affines.",
+    "family": "cm-equations"
+  },
+  {
+    "id": "TR-COND-30",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "difficulty": 2,
+    "variantGroup": "cm-horaire-cycles",
+    "prompt": "Deux lampes clignotent ensemble exactement à 9 h et chacune clignote à intervalles constants. Combien de secondes s’écoulent avant leur prochain éclair commun ?",
+    "statements": [
+      "(1) La lampe bleue clignote toutes les 8 secondes.",
+      "(2) La lampe verte clignote toutes les 12 secondes."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Imagine plusieurs périodes possibles pour la seconde lampe, puis pour la première.",
+    "explanation": "(1) seule — Avec un intervalle vert de 4 ou 12 s, le prochain éclair commun survient après 8 ou 24 s. (2) seule — Avec un intervalle bleu de 6 ou 8 s, la coïncidence arrive après 12 ou 24 s. Ensemble — Le premier multiple positif commun à 8 et 12 est 24. Il faut 24 secondes.",
+    "shortMethod": "Une coïncidence périodique dépend des deux périodes.",
+    "family": "cm-vitesses-durees"
+  },
+  {
+    "id": "TR-COND-31",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "difficulty": 1,
+    "variantGroup": "cm-mesure",
+    "prompt": "Quelle est la masse d’un colis fermé ?",
+    "statements": [
+      "(1) Trois colis de cette même masse pèsent ensemble 18 kg.",
+      "(2) Placé sur une balance à plateaux, il équilibre deux masses de 2 kg et une de 2 000 g."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Convertis toutes les masses dans une même unité.",
+    "explanation": "(1) seule — 18 kg divisés par trois donnent 6 kg. (2) seule — 2 000 g valent 2 kg. Le contrepoids total vaut 2 + 2 + 2 = 6 kg. Ensemble — Les deux mesures donnent séparément 6 kg.",
+    "shortMethod": "Une masse identique peut se déduire d’un lot ou d’un équilibre.",
+    "family": "cm-equations"
+  },
+  {
+    "id": "TR-COND-32",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "difficulty": 3,
+    "variantGroup": "cm-forme",
+    "prompt": "Un quadrilatère convexe a-t-il ses quatre angles droits ?",
+    "statements": [
+      "(1) Ses diagonales ont la même longueur.",
+      "(2) Il possède au moins deux côtés parallèles."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Un trapèze isocèle peut-il convenir ?",
+    "explanation": "(1) seule — Un rectangle et un trapèze isocèle non rectangle ont tous deux des diagonales égales, mais leurs angles diffèrent. (2) seule — Un rectangle et un parallélogramme oblique ont chacun des côtés parallèles, avec des réponses opposées. Ensemble — Un rectangle et un trapèze isocèle dont les bases mesurent 4 et 8 cm satisfont aux deux informations. Seul le rectangle a quatre angles droits.",
+    "shortMethod": "Chercher une figure extérieure à la famille visée mais possédant les deux propriétés.",
+    "family": "cm-geometrie"
+  },
+  {
+    "id": "TR-COND-33",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-nombres-entiers",
+    "difficulty": 1,
+    "prompt": "Quel est le chiffre des unités de l’entier strictement positif p ?",
+    "statements": [
+      "(1) p est à la fois pair et divisible par 5.",
+      "(2) p est divisible par 5 et strictement supérieur à 20."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Cherche quel multiple commun impose le fait d’être à la fois pair et divisible par 5.",
+    "explanation": "(1) seule : un entier à la fois pair et divisible par 5 est un multiple de 10, donc son chiffre des unités vaut toujours 0 → suffit. (2) seule : p = 25 donne 5 et p = 30 donne 0 comme chiffre des unités → insuffisant. Réponse A.",
+    "shortMethod": "Être pair et divisible par 5 équivaut à être multiple de 10, ce qui fixe le chiffre des unités à 0.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Réunion inutile des deux informations",
+        "explanation": "Tu as combiné (1) et (2) alors que (1) seule impose déjà que p soit un multiple de 10, donc terminé par 0."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-34",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-nombres-entiers",
+    "difficulty": 2,
+    "prompt": "Le produit de deux entiers relatifs a et b est-il un multiple de 8 ?",
+    "statements": [
+      "(1) a est un multiple de 4.",
+      "(2) La somme a + b est paire."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Déduis la parité de b une fois que tu sais que a est pair et que a + b est pair.",
+    "explanation": "(1) seule : avec a = 4 et b = 1, le produit vaut 4 (non), mais avec a = 4 et b = 2, il vaut 8 (oui) → insuffisant. (2) seule : avec a = 1 et b = 3, le produit vaut 3 (non), mais avec a = 2 et b = 4, il vaut 8 (oui) → insuffisant. Ensemble : a est multiple de 4 donc pair ; comme a + b est pair, b est aussi pair, et le produit d’un multiple de 4 par un entier pair est toujours un multiple de 8 (oui). Réponse C.",
+    "shortMethod": "Combine la parité d’une somme avec un facteur connu pour faire apparaître le facteur 2 manquant.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Lien de parité non exploité",
+        "explanation": "Tu as jugé les deux données trop faibles sans voir que a pair et a + b pair forcent b à être pair, ce qui garantit un facteur 4 × 2 = 8."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-35",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-nombres-entiers",
+    "difficulty": 3,
+    "prompt": "L’entier naturel non nul n est-il un carré parfait ?",
+    "statements": [
+      "(1) n est strictement compris entre 10 et 40.",
+      "(2) n possède exactement trois diviseurs positifs."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Teste les premiers entiers qui ont exactement trois diviseurs positifs : 4, 9, 25…",
+    "explanation": "(1) seule : n = 16 est un carré parfait (oui), alors que n = 20 ne l’est pas (non) → insuffisant. (2) seule : un entier admet exactement trois diviseurs positifs si et seulement s’il est le carré d’un nombre premier (ses diviseurs sont 1, p et p²), donc n est toujours un carré parfait (oui) → suffit. Réponse B.",
+    "shortMethod": "Un entier a exactement trois diviseurs positifs uniquement lorsqu’il est le carré d’un nombre premier.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Encadrement utilisé à tort",
+        "explanation": "Tu as cherché la valeur précise de n = 25 grâce à (1), alors que (2) seule garantit déjà que n est un carré parfait."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-36",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-nombres-entiers",
+    "difficulty": 3,
+    "prompt": "Une boîte contient entre 40 et 80 jetons inclus. Combien y a-t-il exactement de jetons dans cette boîte ?",
+    "statements": [
+      "(1) Si l’on range les jetons par paquets de 6, il en reste 2.",
+      "(2) Si l’on range les jetons par paquets de 9, il en reste 5."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Une fois une première solution trouvée, ajoute le PPCM de 6 et 9 pour voir si une seconde tient dans l’intervalle.",
+    "explanation": "(1) seule : 44 et 50 laissent tous deux un reste de 2 dans la division par 6 → insuffisant. (2) seule : 41 et 50 laissent tous deux un reste de 5 dans la division par 9 → insuffisant. Ensemble : 50 (= 6 × 8 + 2 = 9 × 5 + 5) convient, mais en ajoutant PPCM(6 ; 9) = 18 on obtient 68 (= 6 × 11 + 2 = 9 × 7 + 5), qui appartient aussi à [40 ; 80] → insuffisant. Réponse E.",
+    "shortMethod": "Quand deux conditions de restes admettent une solution, vérifie toujours s’il en existe une autre décalée du PPCM.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Arrêt dès la première solution trouvée",
+        "explanation": "Tu as repéré 50 et conclu trop vite qu’elle était unique, sans ajouter 18 pour découvrir la seconde solution 68 dans l’intervalle."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-37",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-nombres-entiers",
+    "difficulty": 2,
+    "prompt": "Trois entiers consécutifs ont une somme notée S. Quelle est la valeur du plus grand de ces trois entiers ?",
+    "statements": [
+      "(1) La somme S vaut 48.",
+      "(2) La moyenne des deux plus petits entiers vaut 15,5."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Note les trois entiers m − 1, m et m + 1, puis traduis chaque affirmation indépendamment.",
+    "explanation": "(1) seule : (m − 1) + m + (m + 1) = 3m = 48 donne m = 16, donc le plus grand entier vaut 17 → suffit. (2) seule : la moyenne de m − 1 et m vaut m − 0,5 = 15,5, ce qui donne aussi m = 16 et un plus grand entier égal à 17 → suffit. Réponse D.",
+    "shortMethod": "Trois entiers consécutifs ne dépendent que d’une seule inconnue : toute équation portant sur leur somme ou une moyenne suffit.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Confusion entre C et D",
+        "explanation": "Les deux informations mènent au même triplet (15, 16, 17), mais aucune n’a besoin de l’autre : la bonne réponse est D."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-38",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-nombres-entiers",
+    "difficulty": 1,
+    "prompt": "La somme de deux entiers naturels non nuls x et y est-elle impaire ?",
+    "statements": [
+      "(1) Le produit x × y est pair.",
+      "(2) x et y sont deux entiers consécutifs."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Vérifie si un produit pair peut provenir de deux nombres tous les deux pairs.",
+    "explanation": "(1) seule : x = 2 et y = 3 donnent un produit pair (6) et une somme impaire (5, oui), mais x = 2 et y = 4 donnent aussi un produit pair (8) avec une somme paire (6, non) → insuffisant. (2) seule : parmi deux entiers consécutifs, l’un est pair et l’autre est impair, donc leur somme est toujours impaire (oui) → suffit. Réponse B.",
+    "shortMethod": "Un produit pair laisse possibles les cas pair × pair et pair × impair, tandis que deux entiers consécutifs ont toujours des parités opposées.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli du cas pair × pair",
+        "explanation": "Tu as cru que x × y pair imposait un pair et un impair, en oubliant le contre-exemple x = 2 et y = 4."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-39",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-equations",
+    "difficulty": 1,
+    "prompt": "Dans une boulangerie, un croissant coûte c euros et un pain au chocolat coûte p euros. Quelle est la valeur de c + p ?",
+    "statements": [
+      "(1) Trois croissants et trois pains au chocolat coûtent ensemble 10,50 €.",
+      "(2) Un pain au chocolat coûte 0,30 € de plus qu’un croissant."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Regarde si l’on te demande c et p séparément ou uniquement leur somme c + p.",
+    "explanation": "(1) seule : 3c + 3p = 10,50 se factorise en 3(c + p) = 10,50, donc c + p = 3,50 € → suffit. (2) seule : p − c = 0,30 autorise c = 1 € et p = 1,30 € (somme 2,30 €) comme c = 1,60 € et p = 1,90 € (somme 3,50 €) → insuffisant. Réponse A.",
+    "shortMethod": "Avant de chercher chaque inconnue, regarde si une simple factorisation donne directement l’expression demandée.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Recherche inutile de chaque inconnue",
+        "explanation": "Tu as réuni (1) et (2) pour trouver c et p individuellement, alors que diviser (1) par 3 donnait déjà c + p."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-40",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-equations",
+    "difficulty": 2,
+    "prompt": "Une agence de location facture des frais de dossier fixes plus un tarif journalier constant. Quel est le montant des frais de dossier ?",
+    "statements": [
+      "(1) Une location de 3 jours coûte 165 € au total.",
+      "(2) Une location de 5 jours coûte 245 € au total."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Écris chaque total sous la forme F + n × j, où F désigne les frais fixes et j le prix par jour.",
+    "explanation": "(1) seule : F + 3j = 165 admet par exemple F = 45 € (j = 40 €) et F = 15 € (j = 50 €) → insuffisant. (2) seule : F + 5j = 245 admet par exemple F = 45 € (j = 40 €) et F = 20 € (j = 45 €) → insuffisant. Ensemble : la différence donne 2j = 80 €, donc j = 40 € et F = 165 − 120 = 45 € (unique). Réponse C.",
+    "shortMethod": "Pour une fonction affine F + nj, deux couples (durée, total) distincts fixent la pente j puis la constante F.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli de la part fixe",
+        "explanation": "Tu ne peux pas déduire le tarif journalier en divisant 165 par 3, car les frais de dossier fixes s’ajoutent aux 3 journées."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-41",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-equations",
+    "difficulty": 2,
+    "prompt": "Un libraire vend des romans au prix unitaire r et des bandes dessinées au prix unitaire b. Quel est le prix d’un roman ?",
+    "statements": [
+      "(1) Deux romans et trois bandes dessinées coûtent 14 € de plus qu’un roman et cinq bandes dessinées.",
+      "(2) Un roman coûte 14 € de plus que deux bandes dessinées."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Simplifie l’équation donnée par (1) avant de la comparer à (2).",
+    "explanation": "(1) seule : 2r + 3b = r + 5b + 14 se réduit à r − 2b = 14 ; les couples (r = 30 €, b = 8 €) et (r = 34 €, b = 10 €) conviennent → insuffisant. (2) seule : r = 2b + 14, soit exactement la même équation avec les mêmes deux exemples → insuffisant. Ensemble : (1) et (2) étant identiques, r = 30 € et r = 34 € restent tous deux possibles → insuffisant. Réponse E.",
+    "shortMethod": "Réduis toujours les deux équations sous leur forme la plus simple pour repérer une redondance déguisée.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Redondance cachée prise pour un système indépendant",
+        "explanation": "Les deux phrases semblent distinctes, mais simplifier (1) redonne exactement r = 2b + 14 : il n’y a en réalité qu’une seule équation."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-42",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-equations",
+    "difficulty": 3,
+    "prompt": "Quelle est la valeur du nombre réel x ?",
+    "statements": [
+      "(1) (x − 3)(x + 5) = 0.",
+      "(2) x² − 6x + 9 = 0."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Reconnais une identité remarquable dans (2) avant de compter le nombre de solutions.",
+    "explanation": "(1) seule : le produit s’annule pour x = 3 et pour x = −5 → insuffisant. (2) seule : x² − 6x + 9 = (x − 3)² = 0 admet une unique solution réelle, x = 3 → suffit. Réponse B.",
+    "shortMethod": "Une équation du second degré qui se factorise en carré parfait (x − a)² = 0 n’a qu’une seule solution.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Réflexe « degré 2 = deux solutions »",
+        "explanation": "Tu as pensé que (2) avait deux racines et qu’il fallait (1) pour choisir, sans voir que (x − 3)² = 0 fixe déjà x = 3."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-43",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-equations",
+    "difficulty": 1,
+    "prompt": "Un abonnement annuel de sport coûte A euros, réglable en 12 mensualités égales sans frais. Quelle est la valeur de A ?",
+    "statements": [
+      "(1) Cinq mensualités représentent au total 175 €.",
+      "(2) Après une remise exceptionnelle de 60 € sur l’abonnement annuel, le montant à payer vaut 360 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Évalue d’abord le montant annuel à partir des 5 mensualités, puis oublie (1) pour tester (2).",
+    "explanation": "(1) seule : une mensualité vaut 175 / 5 = 35 €, donc A = 12 × 35 = 420 € → suffit. (2) seule : A − 60 = 360 donne directement A = 420 € → suffit aussi. Réponse D.",
+    "shortMethod": "Lorsque chaque phrase fournit une équation à une seule inconnue A, chacune suffit séparément.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Confusion entre C et D",
+        "explanation": "Les deux informations donnent la même valeur A = 420 € de manière totalement indépendante : c’est D, pas C."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-44",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-equations",
+    "difficulty": 3,
+    "prompt": "Trois nombres réels x, y et z vérifient x + y + z = 30. Quelle est la valeur de y ?",
+    "statements": [
+      "(1) x + z = 2y.",
+      "(2) x − z = 4."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Remplace directement le bloc x + z dans l’égalité de départ.",
+    "explanation": "(1) seule : en substituant x + z = 2y dans x + y + z = 30, on obtient 3y = 30, soit y = 10 → suffit. (2) seule : les triplets (12 ; 10 ; 8) et (10 ; 14 ; 6) vérifient x + y + z = 30 et x − z = 4 mais donnent y = 10 et y = 14 → insuffisant. Réponse A.",
+    "shortMethod": "Une substitution en bloc permet d’isoler une inconnue sans déterminer les autres.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Compter les équations sans substituer",
+        "explanation": "Tu as cru qu’il fallait trois équations pour trois inconnues, alors que remplacer x + z par 2y élimine d’un coup x et z."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-45",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 1,
+    "prompt": "Un manteau bénéficie d’une remise de 25 % pendant les soldes. Quel était son prix avant réduction ?",
+    "statements": [
+      "(1) Le montant de la réduction dépasse 30 €.",
+      "(2) Le prix soldé du manteau s’élève à 120 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Associe le prix soldé au pourcentage qu’il représente du prix initial.",
+    "explanation": "(1) seule : un prix initial de 160 € (remise de 40 €) et un prix initial de 200 € (remise de 50 €) dépassent tous deux 30 € de réduction → insuffisant. (2) seule : après 25 % de baisse, il reste 75 % du prix initial, donc 0,75 × P = 120 € et P = 160 € → suffit. Réponse B.",
+    "shortMethod": "Une valeur après remise connue avec son taux fixe toujours le prix initial par division par (1 − t).",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Recours inutile à une inégalité",
+        "explanation": "Tu as gardé (1) alors que (2) seule fixe déjà le prix initial à 160 € (et la remise de 40 € est automatiquement supérieure à 30 €)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-46",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 2,
+    "prompt": "Un cocktail sans alcool est composé uniquement de jus d’orange et de jus de pomme. Quel pourcentage du volume total représente le jus d’orange ?",
+    "statements": [
+      "(1) Le ratio entre le volume de jus d’orange et le volume de jus de pomme est de 3 pour 2.",
+      "(2) Le volume de jus d’orange est supérieur de 50 % à celui du jus de pomme."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Pour trouver un pourcentage, as-tu besoin de connaître le volume total en litres ?",
+    "explanation": "(1) seule : pour 3 parts d’orange et 2 parts de pomme, l’orange représente 3 / (3 + 2) = 3/5 = 60 % du total → suffit. (2) seule : O = 1,5 P, donc la part d’orange vaut 1,5 P / (1,5 P + P) = 1,5 / 2,5 = 60 % → suffit aussi. Réponse D.",
+    "shortMethod": "Un rapport entre les deux composants suffit à fixer la part de chacun dans le total, sans connaître le volume global.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Croyance qu’il manque le volume total",
+        "explanation": "La question demande un pourcentage, pas un volume en litres : le volume total se simplifie dans le rapport."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-47",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 3,
+    "prompt": "Le prix d’un billet d’avion augmente de t % en janvier, puis baisse de r % en février (avec t > 0 et r > 0). Le prix final est-il strictement inférieur au prix initial ?",
+    "statements": [
+      "(1) t = 20.",
+      "(2) r est strictement inférieur à t."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Teste r = 10 et r = 18 avec t = 20 : la baisse s’applique sur le prix déjà augmenté.",
+    "explanation": "(1) seule : avec r = 10, le coefficient vaut 1,20 × 0,90 = 1,08 > 1 (non) ; avec r = 25, il vaut 1,20 × 0,75 = 0,90 < 1 (oui) → insuffisant. (2) seule : avec t = 20 et r = 10, on obtient 1,08 > 1 (non), mais avec t = 20 et r = 18, on obtient 1,20 × 0,82 = 0,984 < 1 (oui) → insuffisant. Ensemble : ces deux derniers cas (t = 20, r = 10 et t = 20, r = 18) respectent à la fois (1) et (2) mais donnent des réponses opposées → insuffisant. Réponse E.",
+    "shortMethod": "Une baisse portant sur une base augmentée compense plus vite une hausse : compare le produit des coefficients à 1, jamais la différence t − r.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "pourcentage-addition-variations",
+        "label": "Addition des pourcentages successifs",
+        "explanation": "Tu as calculé +t − r > 0 en croyant que le prix final restait toujours au-dessus du prix initial, alors que pour t = 20 et r = 18 le prix baisse de 1,6 %."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-48",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 2,
+    "prompt": "Une société emploie uniquement des ingénieurs et des techniciens. Combien compte-t-elle d’ingénieurs ?",
+    "statements": [
+      "(1) Le ratio entre le nombre d’ingénieurs et le nombre de techniciens est de 2 pour 5.",
+      "(2) Si la société recrutait 15 ingénieurs supplémentaires, il y aurait autant d’ingénieurs que de techniciens."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Exprime les deux effectifs comme 2k et 5k, puis traduis l’écart donné par (2).",
+    "explanation": "(1) seule : il peut y avoir 10 ingénieurs et 25 techniciens, ou 20 ingénieurs et 50 techniciens → insuffisant. (2) seule : T − I = 15 autorise I = 10 (T = 25) comme I = 20 (T = 35) → insuffisant. Ensemble : I = 2k et T = 5k donnent 5k − 2k = 3k = 15, d’où k = 5 et I = 10 ingénieurs (unique). Réponse C.",
+    "shortMethod": "Un ratio et une différence d’effectifs fixent la valeur d’une part, donc tous les effectifs.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Attente d’un effectif total",
+        "explanation": "Tu as cru qu’il manquait le nombre total d’employés, alors que connaître l’écart de 3 parts = 15 suffit à trouver chaque groupe."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-49",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 1,
+    "prompt": "Un capital placé pendant un an à intérêts simples au taux annuel de 4 % a produit des intérêts. Quel est le montant de ces intérêts ?",
+    "statements": [
+      "(1) Le capital initial placé s’élevait à 2 500 €.",
+      "(2) Le capital initial placé était strictement supérieur à 2 000 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Le taux annuel et la durée d’un an sont déjà connus dans l’énoncé.",
+    "explanation": "(1) seule : 4 % de 2 500 € valent 100 € → suffit. (2) seule : un capital de 2 500 € rapporte 100 € tandis qu’un capital de 3 000 € rapporte 120 € → insuffisant. Réponse A.",
+    "shortMethod": "Avec un taux et une durée fixés, seul le capital exact détermine le montant des intérêts.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Prise en compte inutile de la borne",
+        "explanation": "L’information (1) fixe déjà le capital exact à 2 500 € ; la borne (2) n’apporte rien de nouveau."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-50",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 2,
+    "prompt": "Le chiffre d’affaires d’une boutique a augmenté entre 2024 et 2025. De combien d’euros a-t-il augmenté ?",
+    "statements": [
+      "(1) Il a progressé de 15 % entre 2024 et 2025.",
+      "(2) Le rapport entre le chiffre d’affaires de 2025 et celui de 2024 vaut 1,15."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Compare la signification d’une hausse de 15 % et d’un coefficient multiplicateur de 1,15.",
+    "explanation": "(1) seule : sur 100 000 € la hausse vaut 15 000 €, mais sur 200 000 € elle vaut 30 000 € → insuffisant. (2) seule : un rapport de 1,15 signifie exactement une hausse de 15 %, donc les mêmes deux exemples (100 000 € et 200 000 €) donnent 15 000 € et 30 000 € → insuffisant. Ensemble : les deux phrases redisent la même variation relative sans donner aucune valeur en euros → insuffisant. Réponse E.",
+    "shortMethod": "Des variations relatives équivalentes ne permettent jamais de calculer un montant absolu en euros.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Deux écritures d’une même variation prises pour indépendantes",
+        "explanation": "Multiplier par 1,15 et augmenter de 15 % sont strictement équivalents : sans chiffre d’affaires de départ, la hausse en euros reste inconnue."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-51",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-geometrie",
+    "difficulty": 1,
+    "prompt": "Quelle est l’aire totale des six faces d’un cube ?",
+    "statements": [
+      "(1) Le volume du cube vaut 64 cm³.",
+      "(2) La somme des longueurs de ses 12 arêtes vaut 48 cm."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Toutes les grandeurs d’un cube dépendent uniquement de la longueur de son arête.",
+    "explanation": "(1) seule : a³ = 64 donne une arête a = 4 cm, donc une aire totale de 6 × 4² = 96 cm² → suffit. (2) seule : 12a = 48 donne aussi a = 4 cm et une aire totale de 96 cm² → suffit. Réponse D.",
+    "shortMethod": "Dans un cube, toute mesure globale (volume, somme des arêtes ou diagonale) fixe l’arête et donc l’aire totale.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Confusion entre C et D",
+        "explanation": "Chaque information permet séparément de trouver l’arête de 4 cm : tu n’as pas besoin de les combiner."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-52",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-geometrie",
+    "difficulty": 2,
+    "prompt": "Le triangle EFG est-il équilatéral ?",
+    "statements": [
+      "(1) Deux côtés du triangle EFG ont la même longueur.",
+      "(2) L’un des angles du triangle EFG mesure 70°."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Rappelle-toi qu’une information qui garantit toujours la réponse « non » suffit.",
+    "explanation": "(1) seule : un triangle de côtés 5, 5 et 5 cm est équilatéral (oui), mais un triangle de côtés 5, 5 et 6 cm ne l’est pas (non) → insuffisant. (2) seule : tous les angles d’un triangle équilatéral mesurent 60° ; la présence d’un angle de 70° garantit que le triangle n’est pas équilatéral (toujours non) → suffit. Réponse B.",
+    "shortMethod": "Pour une question oui/non, prouver qu’une propriété est impossible suffit autant que prouver qu’elle est vraie.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Rejet d’une réponse toujours négative",
+        "explanation": "Tu as écarté (2) parce qu’elle ne rend pas le triangle équilatéral, alors qu’elle répond avec certitude « non » à la question."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-53",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-geometrie",
+    "difficulty": 3,
+    "prompt": "Un triangle isocèle possède un côté de 6 cm et un autre côté de 10 cm. Quel est son périmètre ?",
+    "statements": [
+      "(1) Ce triangle possède un angle obtus.",
+      "(2) Son périmètre est un nombre pair de centimètres."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare la somme des carrés des deux plus petits côtés au carré du plus grand côté pour les deux triangles possibles : (6 ; 6 ; 10) et (6 ; 10 ; 10).",
+    "explanation": "(1) seule : deux triangles isocèles sont possibles, (6 ; 6 ; 10) de périmètre 22 cm et (6 ; 10 ; 10) de périmètre 26 cm ; comme 6² + 6² = 72 < 10² = 100, seul (6 ; 6 ; 10) possède un angle obtus (dans (6 ; 10 ; 10), 6² + 10² = 136 > 10², tous les angles sont aigus), donc le périmètre vaut 22 cm → suffit. (2) seule : 22 cm et 26 cm sont tous deux pairs → insuffisant. Réponse A.",
+    "shortMethod": "Dans un triangle de côtés a ≤ b ≤ c, il y a un angle obtus si et seulement si a² + b² < c².",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Critère d’angle obtus non testé",
+        "explanation": "Tu as jugé que les deux triangles (6 ; 6 ; 10) et (6 ; 10 ; 10) restaient possibles, sans vérifier l’inégalité 6² + 6² < 10² qui sélectionne uniquement le premier."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-54",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-geometrie",
+    "difficulty": 2,
+    "prompt": "Quelle est l’aire d’un losange LMNO ?",
+    "statements": [
+      "(1) L’une de ses diagonales mesure 12 cm.",
+      "(2) Chacun de ses côtés mesure 10 cm."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Pense aux quatre triangles rectangles formés par les diagonales d’un losange.",
+    "explanation": "(1) seule : avec une seconde diagonale de 8 cm l’aire vaut 48 cm², mais avec 10 cm elle vaut 60 cm² → insuffisant. (2) seule : un losange de côté 10 cm peut être un carré (aire 100 cm²) ou un losange aplati de diagonales 12 cm et 16 cm (aire 96 cm²) → insuffisant. Ensemble : une demi-diagonale vaut 6 cm et le côté 10 cm ; par Pythagore, l’autre demi-diagonale vaut √(100 − 36) = 8 cm, d’où une diagonale de 16 cm et une aire unique de (12 × 16) / 2 = 96 cm². Réponse C.",
+    "shortMethod": "Dans un losange, le côté et une demi-diagonale déterminent l’autre demi-diagonale par Pythagore, puis l’aire.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Losange confondu avec un carré",
+        "explanation": "Connaître le côté d’un losange ne fixe pas son aire, car ses angles restent libres : seul le carré de côté 10 cm a une aire de 100 cm²."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-55",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-geometrie",
+    "difficulty": 2,
+    "prompt": "Quel est le volume d’un pavé droit dont la base est un carré ?",
+    "statements": [
+      "(1) L’aire de sa base carrée vaut 25 cm².",
+      "(2) L’aire de l’une de ses faces latérales rectangulaires vaut 40 cm²."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Relie le côté de la base carrée à la largeur de la face latérale.",
+    "explanation": "(1) seule : avec une hauteur de 4 cm le volume vaut 100 cm³, mais avec une hauteur de 8 cm il vaut 200 cm³ → insuffisant. (2) seule : un côté de base de 5 cm et une hauteur de 8 cm donnent 200 cm³, alors qu’un côté de 4 cm et une hauteur de 10 cm donnent 160 cm³ → insuffisant. Ensemble : la base carrée de 25 cm² a un côté de 5 cm, donc la hauteur vaut 40 / 5 = 8 cm et le volume vaut 25 × 8 = 200 cm³ (unique). Réponse C.",
+    "shortMethod": "Dans un pavé droit à base carrée, l’aire de la base fixe le côté c et une face latérale c × h fixe alors la hauteur.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Lien entre base carrée et face latérale oublié",
+        "explanation": "Tu as cru qu’il manquait la hauteur, sans voir que le côté de 5 cm déduit de la base carrée divise l’aire latérale de 40 cm²."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-56",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-vitesses-durees",
+    "difficulty": 1,
+    "prompt": "Deux trains roulent en sens inverse sur deux voies parallèles et partent au même instant de deux gares distantes de 300 km. Au bout de combien de temps se croisent-ils ?",
+    "statements": [
+      "(1) La somme de leurs vitesses constantes vaut 150 km/h.",
+      "(2) Le premier train roule à 80 km/h constants."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Exprime la durée avant rencontre uniquement en fonction de la distance et de la vitesse de rapprochement.",
+    "explanation": "(1) seule : la distance de 300 km diminue de 150 km chaque heure, donc les trains se croisent au bout de 300 / 150 = 2 h, sans avoir besoin de chaque vitesse séparée → suffit. (2) seule : la vitesse du second train reste libre ; s’il roule à 70 km/h, la rencontre a lieu après 300 / 150 = 2 h, mais s’il roule à 120 km/h, elle a lieu après 300 / 200 = 1,5 h → insuffisant. Réponse A.",
+    "shortMethod": "Pour deux mobiles qui vont l’un vers l’autre, seule la somme des vitesses fixe le temps de croisement.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Recherche inutile des vitesses individuelles",
+        "explanation": "Tu as cru qu’il fallait connaître la vitesse de chaque train grâce à (2), alors que la somme donnée par (1) suffit directement."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-57",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-vitesses-durees",
+    "difficulty": 2,
+    "prompt": "Un coureur qui effectue un parcours de 20 km à vitesse constante met-il strictement moins de 1 h 30 min ?",
+    "statements": [
+      "(1) Sa vitesse est strictement supérieure à 12 km/h.",
+      "(2) Sa vitesse est strictement inférieure à 13 km/h."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Calcule d’abord la vitesse exacte nécessaire pour parcourir 20 km en 1 h 30 min, puis rappelle-toi qu’un « non » certain suffit.",
+    "explanation": "(1) seule : pour boucler 20 km en moins de 1,5 h, il faut dépasser 20 / 1,5 ≈ 13,33 km/h ; à 12,5 km/h le coureur met 1 h 36 min (non), tandis qu’à 20 km/h il met 1 h (oui) → insuffisant. (2) seule : à moins de 13 km/h, la durée dépasse toujours 20 / 13 ≈ 1,54 h, donc strictement plus de 1 h 30 min ; la réponse est toujours « non » → suffit. Réponse B.",
+    "shortMethod": "Sur une question oui/non, une borne qui garantit toujours « non » suffit autant qu’un « oui » certain.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Seuil de vitesse mal évalué",
+        "explanation": "Dépasser 12 km/h ne garantit pas de descendre sous 1 h 30 min : à 12,5 km/h, 20 km prennent encore 1 h 36 min."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-58",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-vitesses-durees",
+    "difficulty": 2,
+    "prompt": "Une motarde part 30 minutes après un cycliste sur la même route rectiligne, dans le même sens et depuis le même point, chacun à vitesse constante. Au bout de combien de temps après son propre départ la motarde rattrape-t-elle le cycliste ?",
+    "statements": [
+      "(1) Le cycliste roule à 20 km/h.",
+      "(2) La motarde roule à 50 km/h."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Relie l’avance prise par le cycliste en 30 minutes à l’écart entre les deux vitesses.",
+    "explanation": "(1) seule : le cycliste a 10 km d’avance, mais si la motarde roule à 40 km/h elle le rattrape en 10 / 20 = 30 min, alors qu’à 60 km/h elle met 10 / 40 = 15 min → insuffisant. (2) seule : si le cycliste roule à 25 km/h (12,5 km d’avance) le rattrapage dure 12,5 / 25 = 30 min, alors qu’à 10 km/h (5 km d’avance) il dure 5 / 40 = 7,5 min → insuffisant. Ensemble : 10 km d’avance rattrapés à 50 − 20 = 30 km/h donnent 10 / 30 h = 20 min → suffit. Réponse C.",
+    "shortMethod": "En rattrapage, il faut connaître l’avance initiale et la différence des deux vitesses.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli de la vitesse de poursuite",
+        "explanation": "L’information (1) fixe les 10 km d’avance du cycliste, mais sans la vitesse de la motarde, la durée de rattrapage reste variable."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-59",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-vitesses-durees",
+    "difficulty": 3,
+    "prompt": "Un bateau effectue un aller-retour entre deux ports reliés par une rivière droite, sans aucune pause. Quelle est sa vitesse moyenne sur l’ensemble de l’aller-retour ?",
+    "statements": [
+      "(1) Sa vitesse constante à l’aller est de 20 km/h et sa vitesse constante au retour est de 30 km/h.",
+      "(2) L’aller-retour mesure 48 km au total et dure exactement 2 heures."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie si la distance entre les deux ports se simplifie dans le calcul de la vitesse moyenne de (1).",
+    "explanation": "(1) seule : pour une distance d à l’aller, la vitesse moyenne vaut 2d / (d/20 + d/30) = (2 × 20 × 30) / (20 + 30) = 24 km/h, indépendamment de d → suffit. (2) seule : la vitesse moyenne vaut 48 / 2 = 24 km/h → suffit aussi. Chaque information prise séparément suffit : réponse D.",
+    "shortMethod": "Sur un aller-retour de même longueur, la moyenne harmonique 2v₁v₂ / (v₁ + v₂) ne dépend pas de la distance.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Croyance que la distance manque dans (1)",
+        "explanation": "Tu as écarté (1) faute de connaître la longueur du trajet, alors que la distance d s’élimine au numérateur et au dénominateur."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-60",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-vitesses-durees",
+    "difficulty": 3,
+    "prompt": "Deux robinets A et B, de débits constants, alimentent un même bassin vide. Combien de minutes faut-il au robinet A seul pour remplir entièrement ce bassin ?",
+    "statements": [
+      "(1) Ouverts ensemble, les deux robinets remplissent le bassin en 12 minutes.",
+      "(2) En 6 minutes, les deux robinets ouverts ensemble remplissent exactement la moitié du bassin."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Traduis (2) pour un bassin entier et compare-la aussitôt avec (1).",
+    "explanation": "(1) seule : ensemble ils remplissent le bassin en 12 min, mais A peut mettre 24 min (avec B en 24 min) ou 20 min (avec B en 30 min) → insuffisant. (2) seule : à débit constant, remplir la moitié en 6 min signifie remplir le bassin entier en 12 min ; les mêmes couples (24 min ; 24 min) et (20 min ; 30 min) conviennent → insuffisant. Ensemble : (1) et (2) sont strictement équivalentes et laissent A égal à 24 min ou 20 min → réponse E.",
+    "shortMethod": "Repère les informations proportionnelles ou équivalentes : deux formulations d’un même débit combiné ne séparent jamais les robinets.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Redondance cachée entre (1) et (2)",
+        "explanation": "La moitié du bassin en 6 minutes à débit constant redit exactement un bassin entier en 12 minutes : (2) n’apporte aucune donnée nouvelle."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-61",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-vitesses-durees",
+    "difficulty": 1,
+    "prompt": "Une randonneuse parcourt un sentier de montagne en deux étapes successives sans pause. Quelle est la distance totale du sentier ?",
+    "statements": [
+      "(1) La première étape mesure 7 km de plus que la seconde.",
+      "(2) Elle marche à 4 km/h constants pendant exactement 3 h 45 min pour boucler les deux étapes."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Convertis 3 h 45 min en heures décimales pour évaluer (2) seule.",
+    "explanation": "(1) seule : un écart de 7 km entre les deux étapes autorise par exemple 10 km + 3 km = 13 km ou 11 km + 4 km = 15 km → insuffisant. (2) seule : 3 h 45 min = 3,75 h, donc la distance totale vaut 4 × 3,75 = 15 km → suffit. Réponse B.",
+    "shortMethod": "Pour trouver une distance totale, la formule d = v × t sur l’ensemble du trajet rend inutile le découpage par étapes.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Utilisation superflue de la répartition par étapes",
+        "explanation": "Tu as combiné (1) et (2) pour trouver chaque étape, alors que la question ne porte que sur la distance totale déjà fixée par (2)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-62",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-statistiques",
+    "difficulty": 1,
+    "prompt": "Un étudiant a passé quatre examens notés sur 20, tous de même coefficient. Quelle est la somme de ses quatre notes ?",
+    "statements": [
+      "(1) La moyenne arithmétique de ses quatre notes est égale à 14,5 sur 20.",
+      "(2) Sa meilleure note est 18 et sa moins bonne note est 11."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Relie directement la somme des valeurs à leur moyenne et à leur effectif.",
+    "explanation": "(1) seule : la somme vaut effectif × moyenne = 4 × 14,5 = 58 → suffit. (2) seule : les notes (11 ; 14 ; 15 ; 18) totalisent 58, alors que (11 ; 12 ; 13 ; 18) totalisent 54 → insuffisant. Réponse A.",
+    "shortMethod": "Connaître l’effectif et la moyenne fixe toujours la somme totale sans connaître le détail des valeurs.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Mélange entre moyenne et valeurs extrêmes",
+        "explanation": "La somme découle immédiatement de 4 × 14,5 grâce à (1) seule ; les notes extrêmes de (2) n’apportent rien pour ce calcul."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-63",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-statistiques",
+    "difficulty": 2,
+    "prompt": "Dans une petite entreprise de 15 salariés, tous répartis entre l’atelier et le bureau, quel est le salaire mensuel moyen de l’ensemble du personnel ?",
+    "statements": [
+      "(1) Les 10 salariés de l’atelier perçoivent en moyenne 2 100 € par mois.",
+      "(2) Les 5 salariés du bureau perçoivent en moyenne 3 000 € par mois."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Calcule la masse salariale totale à partir des deux sous-groupes.",
+    "explanation": "(1) seule : l’atelier totalise 21 000 €, mais si le bureau gagne en moyenne 2 400 € la moyenne globale vaut 2 200 €, contre 2 400 € s’il gagne 3 000 € → insuffisant. (2) seule : le bureau totalise 15 000 €, mais avec un atelier à 2 100 € la moyenne globale vaut 2 400 €, contre 2 200 € avec un atelier à 1 800 € → insuffisant. Ensemble : (10 × 2 100 + 5 × 3 000) / 15 = 36 000 / 15 = 2 400 € → suffit. Réponse C.",
+    "shortMethod": "Pour une moyenne globale sur deux groupes disjoints, il faut la somme (ou la moyenne et l’effectif) de chaque groupe.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Croyance qu’il manque les salaires individuels",
+        "explanation": "Tu n’as pas besoin des 15 salaires un par un : la moyenne et l’effectif de chaque service donnent directement la masse salariale totale."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-64",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-statistiques",
+    "difficulty": 2,
+    "prompt": "Dans un groupe de six sprinteurs, le temps moyen sur 100 m est de 12 secondes. Un septième sprinteur rejoint le groupe. La nouvelle moyenne des sept temps est-elle strictement inférieure à 12 secondes ?",
+    "statements": [
+      "(1) Le septième sprinteur réalise un temps inférieur ou égal à 12 secondes.",
+      "(2) Le temps du septième sprinteur est strictement inférieur au temps le plus lent du groupe initial."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Teste le cas limite où le septième sprinteur court exactement en 12 secondes.",
+    "explanation": "(1) seule : avec un septième temps de 11 s, la moyenne baisse sous 12 s (oui), mais avec 12 s exactement, la moyenne reste égale à 12 s (non) → insuffisant. (2) seule : si les six temps initiaux sont 11, 11, 12, 12, 13 et 13 s (maximum 13 s), un septième temps de 11 s donne oui alors que 12,5 s donne non → insuffisant. Ensemble : avec ce même groupe initial, 11 s (oui) et 12 s (non) vérifient tous deux (1) et (2) → réponse E.",
+    "shortMethod": "Une valeur ajoutée égale à l’ancienne moyenne laisse la moyenne inchangée : teste toujours l’égalité sur une inégalité large.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli du cas d’égalité à 12 secondes",
+        "explanation": "L’inégalité « inférieur ou égal » autorise un temps de 12 s, qui maintient la moyenne exactement à 12 s au lieu de la faire baisser."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-65",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-statistiques",
+    "difficulty": 1,
+    "prompt": "Cinq entiers positifs consécutifs sont rangés par ordre croissant. Quelle est leur médiane ?",
+    "statements": [
+      "(1) La moyenne de ces cinq entiers vaut 18.",
+      "(2) La somme du plus petit et du plus grand de ces cinq entiers vaut 36."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Écris les cinq entiers consécutifs autour de leur terme central m : m − 2, m − 1, m, m + 1, m + 2.",
+    "explanation": "(1) seule : pour cinq entiers consécutifs centrés en m, la moyenne est égale à la médiane m, donc m = 18 → suffit. (2) seule : (m − 2) + (m + 2) = 2m = 36, donc m = 18 → suffit aussi. Chaque information prise séparément suffit : réponse D.",
+    "shortMethod": "Dans une suite d’entiers consécutifs en nombre impair, la médiane coïncide avec la moyenne et avec la demi-somme des extrêmes.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Confusion entre C et D sur deux propriétés symétriques",
+        "explanation": "Les deux phrases donnent la même médiane 18 de façon totalement indépendante : aucune n’a besoin de l’autre, c’est donc D."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-66",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-statistiques",
+    "difficulty": 3,
+    "prompt": "Quatre nombres réels ont pour moyenne 10. Le plus grand de ces quatre nombres dépasse-t-il strictement 40 ?",
+    "statements": [
+      "(1) Aucun de ces quatre nombres n’est strictement négatif.",
+      "(2) La médiane de ces quatre nombres vaut 10."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Calcule d’abord la somme des quatre nombres, puis demande-toi si un nombre négatif peut gonfler le maximum dans (2).",
+    "explanation": "(1) seule : la somme des quatre nombres vaut 4 × 10 = 40 ; comme ils sont tous positifs ou nuls, le plus grand vaut au maximum 40 (pour 0, 0, 0, 40) et ne dépasse jamais strictement 40 ; la réponse est toujours « non » → suffit. (2) seule : la liste (10 ; 10 ; 10 ; 10) a pour médiane 10 et maximum 10 (non), tandis que (−25 ; 10 ; 10 ; 45) a aussi pour somme 40 et médiane 10 mais un maximum de 45 > 40 (oui) → insuffisant. Réponse A.",
+    "shortMethod": "Quand la somme est fixée, interdire les nombres négatifs borne immédiatement le maximum par la somme totale.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli des nombres négatifs dans (2)",
+        "explanation": "L’énoncé parle de nombres réels : avec (−25 ; 10 ; 10 ; 45), la moyenne et la médiane valent bien 10 mais le maximum dépasse 40."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-67",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-statistiques",
+    "difficulty": 2,
+    "prompt": "Dans une série de sept entiers positifs, combien de valeurs sont strictement supérieures à la médiane ?",
+    "statements": [
+      "(1) La médiane de la série est égale à 12.",
+      "(2) Les sept entiers de la série sont tous distincts."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Pense aux répétitions possibles de la médiane avant d’évaluer (1) et (2).",
+    "explanation": "(1) seule : la série (12 ; 12 ; 12 ; 12 ; 12 ; 12 ; 12) a pour médiane 12 avec 0 valeur strictement supérieure, tandis que (9 ; 10 ; 11 ; 12 ; 13 ; 14 ; 15) en compte 3 → insuffisant. (2) seule : si les sept entiers sont tous distincts, une fois rangés par ordre croissant, la médiane est la 4e valeur et exactement 3 valeurs (la 5e, la 6e et la 7e) lui sont strictement supérieures → suffit. Réponse B.",
+    "shortMethod": "Sans répétition, la position de la médiane fixe directement le nombre de valeurs strictement au-dessus, quelle que soit sa valeur.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Besoin illusoire de connaître la valeur de la médiane",
+        "explanation": "Savoir que la médiane vaut 12 est inutile dès que (2) garantit sept valeurs distinctes : il y en a toujours exactement trois au-dessus."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-68",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-inegalites-signes",
+    "difficulty": 2,
+    "prompt": "Pour un nombre réel x, a-t-on x² > x ?",
+    "statements": [
+      "(1) x ≥ 0.",
+      "(2) x ≤ 1."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Teste un nombre compris entre 0 et 1, un nombre supérieur à 1 et un nombre négatif.",
+    "explanation": "(1) seule : pour x = 2 on a 4 > 2 (oui), mais pour x = 0,5 on a 0,25 < 0,5 (non) → insuffisant. (2) seule : pour x = −2 on a 4 > −2 (oui), mais pour x = 0,5 on a 0,25 < 0,5 (non) → insuffisant. Ensemble : 0 ≤ x ≤ 1 entraîne toujours x² ≤ x (égalité en 0 et 1, inégalité stricte entre les deux), donc la réponse est toujours « non » → suffit. Réponse C.",
+    "shortMethod": "Entre 0 et 1 inclus, un réel est toujours supérieur ou égal à son carré : pense aux décimaux de [0 ; 1].",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli des nombres entre 0 et 1",
+        "explanation": "Tu as oublié que pour x = 0,5 (qui vérifie pourtant x ≥ 0), le carré 0,25 est plus petit que x."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-69",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-inegalites-signes",
+    "difficulty": 3,
+    "prompt": "Pour deux nombres réels non nuls u et v, a-t-on 1/u < 1/v ?",
+    "statements": [
+      "(1) u > v.",
+      "(2) u + v > 0."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Passer à l’inverse inverse le sens d’une inégalité seulement si les deux nombres ont le même signe.",
+    "explanation": "(1) seule : u = 2, v = 1 donne 1/2 < 1 (oui), mais u = 2, v = −1 donne 1/2 > −1 (non) → insuffisant. (2) seule : u = 2, v = 1 donne oui, tandis que u = 1, v = 2 donne 1 > 1/2 (non) → insuffisant. Ensemble : u = 2, v = 1 (somme 3 > 0) donne 1/2 < 1 (oui), mais u = 2, v = −1 (somme 1 > 0 et u > v) donne 1/2 > −1 (non) → réponse E.",
+    "shortMethod": "Une somme positive n’empêche pas l’un des deux termes d’être négatif : vérifie toujours le signe de chaque nombre avant d’inverser.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Hypothèse implicite que u et v sont tous deux positifs",
+        "explanation": "Savoir u > v et u + v > 0 n’empêche pas v d’être négatif : avec u = 2 et v = −1, on a 1/u = 0,5 > −1 = 1/v."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-70",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-inegalites-signes",
+    "difficulty": 1,
+    "prompt": "Le nombre réel t est-il strictement supérieur à 10 ?",
+    "statements": [
+      "(1) 2t − 5 > 17.",
+      "(2) t + 4 > 12."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Isole t dans chaque inéquation avant de comparer au seuil 10.",
+    "explanation": "(1) seule : 2t > 22 équivaut à t > 11, ce qui garantit toujours t > 10 (oui) → suffit. (2) seule : t > 8 laisse possibles t = 9 (non) et t = 12 (oui) → insuffisant. Réponse A.",
+    "shortMethod": "Simplifie chaque inéquation en une borne sur l’inconnue, puis vérifie si tout l’intervalle donne la même réponse.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Intervalle trop large accepté dans (2)",
+        "explanation": "L’inéquation (2) donne seulement t > 8, ce qui autorise t = 9 (inférieur à 10) autant que t = 12 (supérieur à 10)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-71",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-inegalites-signes",
+    "difficulty": 1,
+    "prompt": "Le nombre réel k est-il strictement négatif ?",
+    "statements": [
+      "(1) Il existe un nombre réel m tel que k = (m − 3)².",
+      "(2) 3k + 6 ≥ 6."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie dans chaque cas si k peut prendre une valeur strictement négative, en n’oubliant pas qu’un « non » certain suffit.",
+    "explanation": "(1) seule : le carré d’un réel est toujours positif ou nul, donc k ≥ 0 et k n’est jamais strictement négatif (réponse toujours « non ») → suffit. (2) seule : 3k ≥ 0 équivaut à k ≥ 0, donc la réponse est encore toujours « non » → suffit aussi. Chaque information prise séparément suffit : réponse D.",
+    "shortMethod": "Un carré de réel est toujours positif ou nul : s’il exclut totalement la propriété demandée, la réponse « non » est certaine.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Confusion entre C et D lorsque les deux informations donnent le même résultat",
+        "explanation": "Les deux conditions mènent indépendamment à k ≥ 0, donc chacune répond « non » à elle seule : la bonne réponse est D."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-72",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-inegalites-signes",
+    "difficulty": 2,
+    "prompt": "Le produit non nul p × q × r de trois nombres réels est-il strictement positif ?",
+    "statements": [
+      "(1) p × q < 0.",
+      "(2) p × q × r³ > 0."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Factorise r² dans l’expression de (2) et observe son signe.",
+    "explanation": "(1) seule : p × q < 0 laisse le signe de r libre ; avec p = 1, q = −1 et r = 1 le produit vaut −1 (non), mais avec r = −1 il vaut 1 (oui) → insuffisant. (2) seule : p × q × r³ = (p × q × r) × r² ; comme le produit est non nul, r² > 0, donc p × q × r est forcément strictement positif (oui) → suffit. Réponse B.",
+    "shortMethod": "Une puissance impaire conserve le signe du nombre : diviser par un carré strictement positif ne change jamais le signe d’un produit.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Recours inutile à (1) pour déterminer le signe de r",
+        "explanation": "Tu n’as pas besoin de connaître séparément le signe de p × q ou de r : puisque r² > 0, (2) seule impose déjà p × q × r > 0."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-73",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-inegalites-signes",
+    "difficulty": 3,
+    "prompt": "Trois nombres réels x, y et z vérifient x < y < z. Le nombre y est-il strictement positif ?",
+    "statements": [
+      "(1) x + z = 0.",
+      "(2) x + y + z > 0."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Dans (2) seule, essaie de choisir un grand nombre positif pour z afin de compenser deux nombres négatifs.",
+    "explanation": "(1) seule : avec x = −3 et z = 3, on peut prendre y = −1 (non) ou y = 1 (oui) → insuffisant. (2) seule : le triplet (1 ; 2 ; 3) vérifie la somme positive avec y = 2 > 0 (oui), mais (−2 ; −1 ; 10) a aussi une somme de 7 > 0 avec y = −1 < 0 (non) → insuffisant. Ensemble : remplacer x + z = 0 dans x + y + z > 0 donne immédiatement y > 0 (oui) → suffit. Réponse C.",
+    "shortMethod": "Une somme globale positive ne force pas le terme médian à être positif si le plus grand terme compense les deux autres.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli d’une compensation par un grand z",
+        "explanation": "Même avec x < y < z et x + y + z > 0, y peut rester négatif : le triplet (−2 ; −1 ; 10) en est un contre-exemple direct."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-74",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 2,
+    "prompt": "Dans un club sportif de 50 adhérents, chaque membre pratique au moins la natation ou le tennis. Combien d’adhérents pratiquent à la fois la natation et le tennis ?",
+    "statements": [
+      "(1) 32 adhérents pratiquent la natation.",
+      "(2) 28 adhérents pratiquent le tennis."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Repère dans l’énoncé que personne ne pratique aucun des deux sports, puis applique la formule de l’union.",
+    "explanation": "(1) seule : parmi les 50 membres, 32 font de la natation, mais si 28 font du tennis il y a 10 doublons alors que si 20 font du tennis il y en a 2 → insuffisant. (2) seule : si 32 font de la natation il y a 10 doublons, mais si 25 en font il y en a 3 → insuffisant. Ensemble : puisque tous pratiquent au moins un sport, l’intersection vaut 32 + 28 − 50 = 10 adhérents → suffit. Réponse C.",
+    "shortMethod": "Lorsque l’union de deux ensembles est connue, leur intersection vaut exactement la somme des deux effectifs moins le total.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Oubli de la condition « au moins un des deux sports »",
+        "explanation": "L’énoncé exclut les adhérents ne pratiquant aucun des deux sports : l’union vaut donc 50 et les deux effectifs suffisent ensemble."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-75",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 1,
+    "prompt": "Un sac opaque contient uniquement des boules vertes et des boules jaunes. Combien le sac contient-il de boules au total ?",
+    "statements": [
+      "(1) Le sac contient 9 boules vertes, qui représentent 30 % des boules du sac.",
+      "(2) Il y a 12 boules jaunes de plus que de boules vertes."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Une part connue à la fois en nombre et en pourcentage suffit-elle à retrouver le total ?",
+    "explanation": "(1) seule : 30 % du total valent 9 boules, donc le total vaut 9 / 0,30 = 30 boules → suffit. (2) seule : un écart de 12 boules entre jaunes et vertes autorise par exemple 9 vertes et 21 jaunes (total 30) ou 5 vertes et 17 jaunes (total 22) → insuffisant. Réponse A.",
+    "shortMethod": "Connaître à la fois l’effectif et le pourcentage d’une catégorie fixe toujours l’effectif total.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Combinaison inutile avec l’écart entre couleurs",
+        "explanation": "L’information (1) donne déjà le total de 30 boules ; l’écart de 12 dans (2) n’est pas nécessaire pour répondre."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-76",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 2,
+    "prompt": "Dans un immeuble de 15 appartements, chaque foyer possède un nombre entier d’animaux de compagnie (éventuellement zéro). Deux foyers au moins possèdent-ils le même nombre d’animaux ?",
+    "statements": [
+      "(1) Aucun foyer ne possède plus de 15 animaux.",
+      "(2) Aucun foyer ne possède plus de 13 animaux."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Compte exactement combien de valeurs entières différentes existent de 0 jusqu’à la borne maximale.",
+    "explanation": "(1) seule : de 0 à 15 inclus, il existe 16 nombres possibles pour 15 foyers ; les foyers peuvent avoir les valeurs distinctes 0 à 14 (non) ou tous avoir 0 animal (oui) → insuffisant. (2) seule : de 0 à 13 inclus, il n’existe que 14 nombres possibles pour 15 foyers ; par le principe des tiroirs, au moins deux foyers ont forcément le même nombre d’animaux (oui) → suffit. Réponse B.",
+    "shortMethod": "De 0 à N inclus, il y a N + 1 valeurs entières : si l’effectif dépasse N + 1, une répétition est certaine.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli de la valeur zéro dans le décompte",
+        "explanation": "En comptant de 0 à 15, on dispose de 16 valeurs possibles et non 15 : quinze foyers peuvent donc tous avoir des nombres différents."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-77",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 2,
+    "prompt": "Un restaurant propose un menu composé d’une entrée, d’un plat et d’un dessert, avec 4 entrées différentes au choix. Combien de menus distincts peut-on composer ?",
+    "statements": [
+      "(1) Le restaurant propose 3 plats différents et 2 desserts différents.",
+      "(2) En associant un plat et un dessert, un client dispose exactement de 6 paires différentes."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Demande-toi si le calcul du nombre total de menus exige de connaître le nombre de plats et de desserts séparément ou seulement leur produit.",
+    "explanation": "(1) seule : le nombre de menus vaut 4 × 3 × 2 = 24 → suffit. (2) seule : les 6 paires (plat, dessert) multipliées par les 4 entrées donnent aussi 4 × 6 = 24 menus, sans avoir besoin de séparer plats et desserts → suffit aussi. Chaque information prise séparément suffit : réponse D.",
+    "shortMethod": "Dans un dénombrement multiplicatif, connaître le produit de deux facteurs suffit autant que de les connaître séparément.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Rejet à tort de (2) faute de connaître plats et desserts séparément",
+        "explanation": "L’information (2) fixe directement le produit plats × desserts à 6, ce qui suffit avec les 4 entrées pour obtenir 24 menus."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-78",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 3,
+    "prompt": "Dans une promotion de 40 étudiants, certains suivent des cours d’anglais, d’espagnol ou de chinois. Combien d’étudiants suivent uniquement l’anglais ?",
+    "statements": [
+      "(1) 25 étudiants suivent l’anglais et 10 d’entre eux suivent aussi l’espagnol.",
+      "(2) 12 étudiants suivent le chinois, dont 5 qui suivent aussi l’anglais."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Vérifie si l’on connaît le nombre d’étudiants qui suivent les trois langues à la fois.",
+    "explanation": "(1) seule : la part des anglicistes qui suivent le chinois reste inconnue, donc « anglais seul » peut valoir 15 (si aucun ne fait de chinois) ou 10 (si 5 autres font du chinois) → insuffisant. (2) seule : le nombre total d’anglicistes et leur recoupement avec l’espagnol sont inconnus, donc « anglais seul » peut valoir 10 ou 15 → insuffisant. Ensemble : si aucun étudiant ne suit les trois langues, 25 − 10 − 5 = 10 suivent uniquement l’anglais (avec 7 en chinois seul, total 32 ≤ 40), mais si 5 étudiants suivent les trois langues, ils sont comptés deux fois dans 10 et 5 et 25 − 10 − 5 + 5 = 15 suivent uniquement l’anglais → réponse E.",
+    "shortMethod": "Avec trois ensembles, soustraire deux intersections sans connaître la triple intersection expose à un double comptage.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Double soustraction des étudiants trilingues",
+        "explanation": "Calculer 25 − 10 − 5 = 10 suppose qu’aucun étudiant ne suit les trois langues à la fois, ce que l’énoncé n’impose pas."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-79",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-nombres-entiers",
+    "difficulty": 2,
+    "prompt": "Un fleuriste dispose d’un stock de n roses, où n est un entier strictement positif. Le nombre n est-il divisible par 24 ?",
+    "statements": [
+      "(1) n est divisible par 4.",
+      "(2) n est divisible par 6."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche le plus petit multiple commun à 4 et 6 avant de conclure.",
+    "explanation": "(1) seule : n = 24 est divisible par 24 (oui), mais n = 4 ne l’est pas (non) → insuffisant. (2) seule : n = 24 donne oui, mais n = 6 donne non → insuffisant. Ensemble : être divisible par 4 et par 6 impose seulement d’être multiple de leur PPCM, qui vaut 12 ; ainsi n = 12 (non) et n = 24 (oui) vérifient les deux conditions. Réponse E.",
+    "shortMethod": "Être divisible par a et par b garantit la divisibilité par PPCM(a ; b), pas forcément par a × b.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Confusion entre produit et PPCM",
+        "explanation": "Tu as multiplié 4 par 6 pour obtenir 24, mais 4 et 6 partagent le facteur 2 : le contre-exemple n = 12 vérifie (1) et (2) sans être divisible par 24."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-80",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-nombres-entiers",
+    "difficulty": 1,
+    "prompt": "Un libraire range un lot de k romans dans des cartons, où k est un entier naturel. Quel est le chiffre des unités de k ?",
+    "statements": [
+      "(1) k est un multiple de 5.",
+      "(2) k est un multiple de 10."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Liste les terminaisons possibles d’un multiple de 5, puis celles d’un multiple de 10.",
+    "explanation": "(1) seule : k = 15 a pour chiffre des unités 5, tandis que k = 20 a pour chiffre des unités 0 → insuffisant. (2) seule : tout multiple de 10 se termine nécessairement par 0, ce qui fixe le chiffre des unités à 0 → suffit. Réponse B.",
+    "shortMethod": "Un multiple de 5 finit par 0 ou 5 ; seul un multiple de 10 impose toujours 0.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli d’une des deux terminaisons",
+        "explanation": "Tu as cru que (1) fixait le chiffre des unités à 5, en oubliant qu’un multiple de 5 comme 20 se termine par 0."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-81",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-nombres-entiers",
+    "difficulty": 3,
+    "prompt": "Un atelier expédie des caisses contenant chacune un nombre entier strictement positif p de flacons. Quelle est la valeur de p ?",
+    "statements": [
+      "(1) p est un diviseur de 36 strictement supérieur à 10.",
+      "(2) p n’est pas un multiple de 9."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Écris tous les diviseurs de 36 supérieurs à 10, puis applique le filtre de (2).",
+    "explanation": "(1) seule : les diviseurs de 36 supérieurs à 10 sont 12, 18 et 36 ; par exemple p = 12 et p = 18 conviennent → insuffisant. (2) seule : p = 5 et p = 12 ne sont pas multiples de 9 → insuffisant. Ensemble : parmi {12 ; 18 ; 36}, 18 et 36 sont multiples de 9, donc seul p = 12 convient. Réponse C.",
+    "shortMethod": "Dresser la liste complète des candidats de (1) permet de voir si (2) n’en laisse qu’un seul.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Liste de diviseurs non vérifiée",
+        "explanation": "Tu as pensé que « non multiple de 9 » était trop vague pour conclure, mais parmi les trois candidats {12 ; 18 ; 36}, il élimine à la fois 18 et 36."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-82",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-equations",
+    "difficulty": 1,
+    "prompt": "Une boulangerie vend des baguettes à 1,20 € pièce et des croissants à un tarif fixe. Quel est le prix d’un croissant ?",
+    "statements": [
+      "(1) Cinq croissants coûtent au total 7,50 €.",
+      "(2) Deux baguettes et quatre croissants coûtent ensemble 8,40 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "N’oublie pas que le prix de la baguette est déjà donné dans l’énoncé de départ.",
+    "explanation": "(1) seule : 7,50 / 5 = 1,50 € par croissant → suffit. (2) seule : deux baguettes coûtent 2 × 1,20 = 2,40 €, donc quatre croissants coûtent 8,40 − 2,40 = 6 €, soit 1,50 € pièce → suffit aussi. Réponse D.",
+    "shortMethod": "Une donnée de l’énoncé initial reste valable pour tester (1) seule puis (2) seule.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Oubli du prix de la baguette dans l’énoncé",
+        "explanation": "Tu as cru que (2) comportait deux inconnues, alors que le prix de la baguette (1,20 €) est déjà fixé dès l’énoncé."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-83",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-equations",
+    "difficulty": 2,
+    "prompt": "Quel âge a Inès aujourd’hui ?",
+    "statements": [
+      "(1) Dans 4 ans, Inès aura exactement le double de l’âge qu’aura son frère Tom.",
+      "(2) Il y a 2 ans, Inès avait 12 ans de plus que Tom."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Traduis chaque phrase en une équation reliant l’âge actuel I d’Inès et l’âge actuel T de Tom.",
+    "explanation": "(1) seule : I + 4 = 2(T + 4), soit I − 2T = 4 ; les couples (I = 16 ; T = 6) et (I = 20 ; T = 8) conviennent → insuffisant. (2) seule : l’écart d’âge vaut toujours I − T = 12 ; les couples (I = 20 ; T = 8) et (I = 25 ; T = 13) conviennent → insuffisant. Ensemble : T = I − 12 donne I − 2(I − 12) = 4, d’où I = 20 ans (et T = 8 ans) unique. Réponse C.",
+    "shortMethod": "Deux relations linéaires indépendantes sur deux âges déterminent un couple unique.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Crainte de dates différentes",
+        "explanation": "Les deux phrases évoquent le futur et le passé, mais elles se ramènent toutes deux aux âges actuels I et T et forment un système soluble."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-84",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-equations",
+    "difficulty": 3,
+    "prompt": "Un torréfacteur vend du café en grains au kilogramme et du thé en vrac au kilogramme. Quel est le prix d’un kilogramme de café ?",
+    "statements": [
+      "(1) Trois kilogrammes de café et deux kilogrammes de thé coûtent ensemble 96 €.",
+      "(2) Une commande de 1,5 kg de café et 1 kg de thé bénéficie d’une remise globale de 10 % et revient alors à 43,20 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Retrouve le prix avant remise dans (2), puis compare l’équation obtenue à celle de (1).",
+    "explanation": "(1) seule : 3C + 2T = 96 admet plusieurs couples, par exemple (C = 20 € ; T = 18 €) et (C = 24 € ; T = 12 €) → insuffisant. (2) seule : avant la remise de 10 %, la commande vaut 43,20 / 0,90 = 48 €, soit 1,5C + T = 48 ; les mêmes couples (20 € ; 18 €) et (24 € ; 12 €) conviennent → insuffisant. Ensemble : en multipliant (2) par 2, on retrouve exactement 3C + 2T = 96, donc les couples (20 € ; 18 €) et (24 € ; 12 €) restent tous deux possibles. Réponse E.",
+    "shortMethod": "Simplifie toujours deux équations pour vérifier qu’elles ne sont pas proportionnelles.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Redondance masquée par une remise",
+        "explanation": "Tu as compté deux équations pour deux inconnues sans voir qu’après suppression de la remise de 10 %, (2) est exactement la moitié de (1)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-85",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 1,
+    "prompt": "Lors des soldes, un manteau subit une réduction de 25 %. Quel était son prix initial avant la réduction ?",
+    "statements": [
+      "(1) Le prix soldé du manteau est de 135 €.",
+      "(2) Après la réduction, le manteau coûte strictement moins de 150 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Traduis une baisse de 25 % par un coefficient multiplicateur.",
+    "explanation": "(1) seule : 0,75 × P = 135 donne P = 135 / 0,75 = 180 € → suffit. (2) seule : un prix initial de 180 € (soldé 135 €) ou de 160 € (soldé 120 €) respecte la borne de 150 € → insuffisant. Réponse A.",
+    "shortMethod": "Un taux de remise connu et le prix soldé suffisent toujours à retrouver le prix initial.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Utilisation superflue d’une borne",
+        "explanation": "L’information (1) fixe déjà le prix initial à 180 € ; la borne de (2) n’apporte aucune précision supplémentaire."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-86",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 2,
+    "prompt": "Un libraire applique d’abord une hausse de 20 % sur le prix d’un beau livre, puis une baisse de 10 % sur le nouveau prix. Quel est le prix final du livre ?",
+    "statements": [
+      "(1) Le prix initial du livre était de 50 €.",
+      "(2) Après la hausse de 20 %, le prix intermédiaire s’élevait à 60 €."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Teste (1) seule en enchaînant les deux taux, puis teste (2) seule en appliquant uniquement la baisse de 10 %.",
+    "explanation": "(1) seule : 50 × 1,20 × 0,90 = 54 € → suffit. (2) seule : la baisse de 10 % s’applique directement au prix intermédiaire, donc 60 × 0,90 = 54 € → suffit aussi. Réponse D.",
+    "shortMethod": "Dans une chaîne de variations à taux connus, connaître n’importe quel prix intermédiaire fixe tous les autres.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Oubli que la baisse porte sur le prix intermédiaire",
+        "explanation": "Avec (2) seule, tu n’as même pas besoin du prix initial : il suffit d’appliquer −10 % au prix intermédiaire de 60 €."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-87",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-pourcentages-ratios",
+    "difficulty": 3,
+    "prompt": "Dans une boutique, un manteau et une veste ont chacun un prix strictement positif. Après une remise de 20 % appliquée uniquement sur le manteau, ce manteau coûte-t-il strictement plus cher que la veste ?",
+    "statements": [
+      "(1) Avant la remise, le manteau coûtait 25 % de plus que la veste.",
+      "(2) Avant la remise, le manteau coûtait 30 € de plus que la veste."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Calcule le produit 1,25 × 0,80 pour (1), puis teste deux prix de veste différents pour (2).",
+    "explanation": "(1) seule : si la veste coûte V, le manteau vaut 1,25V avant remise et 0,80 × 1,25V = V après remise ; il coûte donc exactement le même prix que la veste, donc la réponse est toujours « non » → suffit. (2) seule : si V = 100 € (manteau à 130 €), le manteau soldé vaut 104 € > 100 € (oui), tandis que si V = 120 € (manteau à 150 €), le manteau soldé vaut 120 € = V (non) → insuffisant. Réponse A.",
+    "shortMethod": "Une réponse garantie « non » suffit autant qu’une réponse garantie « oui ».",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "pourcentage-addition-variations",
+        "label": "Addition des taux ou rejet d’une réponse négative",
+        "explanation": "Hausse de 25 % puis baisse de 20 % ramènent exactement à 1 (1,25 × 0,80 = 1) : la réponse certaine « non » rend (1) suffisante."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-88",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-geometrie",
+    "difficulty": 1,
+    "prompt": "Un panneau publicitaire a la forme d’un triangle ABC dont la base BC mesure 6 m. Quelle est l’aire de ce panneau ?",
+    "statements": [
+      "(1) Le côté AB mesure 5 m.",
+      "(2) La hauteur issue du sommet A mesure 4 m."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Rappelle-toi que deux côtés d’un triangle ne fixent pas l’angle qu’ils forment.",
+    "explanation": "(1) seule : sans connaître l’angle en B, la hauteur issue de A varie ; si l’angle B vaut 90°, l’aire vaut (6 × 5) / 2 = 15 m², alors que si l’angle B vaut 30°, la hauteur vaut 2,5 m et l’aire vaut 7,5 m² → insuffisant. (2) seule : aire = (base × hauteur) / 2 = (6 × 4) / 2 = 12 m² → suffit. Réponse B.",
+    "shortMethod": "L’aire d’un triangle dépend de la base et de la hauteur correspondante, pas d’un second côté sans angle.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Combinaison inutile d’un côté et d’une hauteur",
+        "explanation": "La base BC est déjà donnée dans l’énoncé : la hauteur issue de A dans (2) suffit seule, sans le côté AB."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-89",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-geometrie",
+    "difficulty": 2,
+    "prompt": "Un terrain a la forme d’un losange EFGH. Quelle est l’aire de ce terrain ?",
+    "statements": [
+      "(1) La diagonale EG mesure 24 m.",
+      "(2) Chaque côté du losange mesure 13 m."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Utilise le fait que les diagonales d’un losange se coupent perpendiculairement en leur milieu.",
+    "explanation": "(1) seule : aire = (24 × FH) / 2 = 12 × FH, qui vaut 120 m² pour FH = 10 m ou 240 m² pour FH = 20 m → insuffisant. (2) seule : un losange de côté 13 m peut être un carré (aire 169 m²) ou un losange de diagonales 24 m et 10 m (aire 120 m²) → insuffisant. Ensemble : dans le triangle rectangle formé par un côté et deux demi-diagonales, FH / 2 = √(13² − 12²) = 5 m, donc FH = 10 m et l’aire vaut (24 × 10) / 2 = 120 m². Réponse C.",
+    "shortMethod": "Dans un losange, un côté et une diagonale déterminent l’autre diagonale par Pythagore.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Confusion entre losange et carré",
+        "explanation": "Tu as calculé 13² = 169 m² comme pour un carré, alors qu’un losange peut être aplati avec une aire bien plus faible."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-90",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-geometrie",
+    "difficulty": 3,
+    "prompt": "Un triangle IJK est-il rectangle ?",
+    "statements": [
+      "(1) Le triangle IJK possède deux côtés de même longueur.",
+      "(2) L’un des angles du triangle IJK mesure 45°."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Dans un triangle isocèle, l’angle de 45° est-il forcément un angle à la base ?",
+    "explanation": "(1) seule : un triangle d’angles (45° ; 45° ; 90°) est rectangle (oui), mais un triangle équilatéral (60° ; 60° ; 60°) ne l’est pas (non) → insuffisant. (2) seule : les angles (45° ; 45° ; 90°) donnent oui, mais (45° ; 55° ; 80°) donnent non → insuffisant. Ensemble : l’angle de 45° peut être répété à la base, ce qui donne (45° ; 45° ; 90° → oui), ou être l’angle principal, ce qui donne (45° ; 67,5° ; 67,5° → non). Réponse E.",
+    "shortMethod": "Dans un triangle isocèle, teste toujours les deux rôles possibles d’un angle donné : à la base ou au sommet.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli de l’angle au sommet principal",
+        "explanation": "Tu as supposé que les deux angles égaux valaient 45° (d’où 90°), en oubliant le triangle isocèle d’angles 45°, 67,5° et 67,5°."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-91",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-vitesses-durees",
+    "difficulty": 1,
+    "prompt": "Un train relie Lyon à Marseille, distantes de 315 km, sans arrêt et à vitesse constante. Quelle est la durée de ce trajet ?",
+    "statements": [
+      "(1) Le train roule à une vitesse constante de 210 km/h.",
+      "(2) Le train parcourt exactement 35 km toutes les 10 minutes."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Convertis la cadence de (2) en kilomètres par heure pour voir si elle donne aussi la vitesse.",
+    "explanation": "(1) seule : t = 315 / 210 = 1,5 h, soit 1 h 30 min → suffit. (2) seule : 35 km en 10 min équivaut à 35 × 6 = 210 km/h, ce qui donne la même durée de 1 h 30 min → suffit aussi. Réponse D.",
+    "shortMethod": "Une vitesse peut être donnée directement en km/h ou par une distance parcourue sur une durée fixe.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-confusion-d-et-c",
+        "label": "Cadence non convertie en vitesse",
+        "explanation": "Parcourir 35 km toutes les 10 minutes à vitesse constante revient exactement à rouler à 210 km/h : (2) suffit donc tout autant que (1)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-92",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-vitesses-durees",
+    "difficulty": 2,
+    "prompt": "Deux cyclistes, Léo et Nina, partent en même temps l’un vers l’autre depuis deux villes A et B reliées par une route droite. Au bout de combien de temps se croisent-ils ?",
+    "statements": [
+      "(1) Les deux villes A et B sont distantes de 54 km.",
+      "(2) Léo roule à 20 km/h et Nina à 16 km/h, chacun à vitesse constante."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Pour une rencontre frontale, le temps dépend à la fois de la distance initiale et de la somme des vitesses.",
+    "explanation": "(1) seule : sur 54 km, si la somme de leurs vitesses vaut 27 km/h ils se croisent en 2 h, mais si elle vaut 36 km/h ils se croisent en 1 h 30 min → insuffisant. (2) seule : leur vitesse de rapprochement vaut 20 + 16 = 36 km/h, mais sur 36 km ils se croisent en 1 h contre 1 h 30 min sur 54 km → insuffisant. Ensemble : t = 54 / (20 + 16) = 1,5 h, soit 1 h 30 min unique. Réponse C.",
+    "shortMethod": "Le temps de rencontre de deux mobiles allant l’un vers l’autre vaut distance divisée par la somme des vitesses.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Oubli de la vitesse relative",
+        "explanation": "Même sans connaître le point précis de rencontre à l’avance, additionner les deux vitesses (36 km/h) et diviser 54 km suffit à trouver le temps."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-93",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-vitesses-durees",
+    "difficulty": 3,
+    "prompt": "Un livreur effectue un trajet aller-retour entre son entrepôt et un client en empruntant exactement le même itinéraire. Quelle est sa vitesse moyenne sur l’ensemble de l’aller-retour ?",
+    "statements": [
+      "(1) Il roule à 60 km/h à l’aller et à 40 km/h au retour.",
+      "(2) La distance entre l’entrepôt et le client est de 120 km."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Exprime la vitesse moyenne avec une distance inconnue d et observe si d se simplifie.",
+    "explanation": "(1) seule : pour toute distance d > 0, la durée totale vaut d/60 + d/40 = 5d/120, donc la vitesse moyenne vaut 2d / (5d/120) = 48 km/h, indépendamment de d → suffit. (2) seule : sur 240 km aller-retour, une durée totale de 4 h donne 60 km/h tandis que 5 h donnent 48 km/h → insuffisant. Réponse A.",
+    "shortMethod": "Sur un aller-retour de même distance, la vitesse moyenne ne dépend que des deux vitesses (moyenne harmonique).",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Besoin supposé de la distance",
+        "explanation": "Tu as cru qu’il fallait connaître les 120 km pour calculer les durées, mais la distance d s’élimine au numérateur et au dénominateur."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-94",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-statistiques",
+    "difficulty": 1,
+    "prompt": "Un apiculteur récolte du miel sur 6 ruches au cours d’une saison. Quelle est la masse moyenne de miel récoltée par ruche ?",
+    "statements": [
+      "(1) La récolte cumulée des 6 ruches atteint exactement 84 kg.",
+      "(2) Chaque ruche a produit entre 11 kg et 18 kg de miel."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Rappelle-toi les deux seules grandeurs nécessaires pour calculer une moyenne arithmétique.",
+    "explanation": "(1) seule : moyenne = 84 / 6 = 14 kg par ruche → suffit. (2) seule : six ruches produisant chacune 12 kg donnent une moyenne de 12 kg, alors que six ruches produisant chacune 16 kg donnent 16 kg → insuffisant. Réponse A.",
+    "shortMethod": "Le total divisé par l’effectif suffit pour la moyenne ; un encadrement des valeurs individuelles laisse la moyenne indéterminée.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Milieu de l’intervalle pris pour la moyenne",
+        "explanation": "Calculer (11 + 18) / 2 = 14,5 kg suppose une répartition symétrique qui n’est pas garantie par un simple encadrement."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-95",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-statistiques",
+    "difficulty": 2,
+    "prompt": "Une équipe de 5 commerciaux réalise une moyenne mensuelle de 24 ventes par personne. Un sixième commercial rejoint l’équipe. Quelle est la nouvelle moyenne mensuelle de l’équipe de 6 personnes ?",
+    "statements": [
+      "(1) Le meilleur des cinq premiers commerciaux a réalisé 32 ventes.",
+      "(2) Le sixième commercial a réalisé 30 ventes ce mois-ci."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Commence par calculer le total de ventes des cinq premiers commerciaux à partir de l’énoncé.",
+    "explanation": "(1) seule : les cinq premiers totalisent déjà 5 × 24 = 120 ventes, mais le score du sixième reste inconnu ; s’il fait 18 ventes la moyenne vaut 23, s’il en fait 30 elle vaut 25 → insuffisant. (2) seule : le nouveau total vaut 120 + 30 = 150 ventes, donc la moyenne vaut 150 / 6 = 25 ventes → suffit. Réponse B.",
+    "shortMethod": "Pour mettre à jour une moyenne après un ajout, seul compte le total initial plus la nouvelle valeur.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Information individuelle jugée utile",
+        "explanation": "Le score individuel du meilleur commercial est déjà inclus dans le total de 120 ventes : (2) suffit donc seule."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-96",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-statistiques",
+    "difficulty": 2,
+    "prompt": "Dans une promotion composée uniquement de deux groupes A et B, la moyenne générale de mathématiques de toute la promotion est-elle supérieure ou égale à 12 sur 20 ?",
+    "statements": [
+      "(1) La moyenne du groupe A est de 14 sur 20 et celle du groupe B est de 10 sur 20.",
+      "(2) La promotion compte au total 50 étudiants."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "La moyenne globale de deux groupes est-elle toujours la demi-somme de leurs moyennes ?",
+    "explanation": "(1) seule : avec 30 étudiants dans A et 20 dans B, la moyenne vaut (30 × 14 + 20 × 10) / 50 = 12,4 (oui), mais avec 10 dans A et 40 dans B elle vaut 10,8 (non) → insuffisant. (2) seule : 50 étudiants peuvent avoir une moyenne de 10 (non) ou de 15 (oui) → insuffisant. Ensemble : les deux répartitions précédentes totalisent bien 50 étudiants mais donnent 12,4 (oui) et 10,8 (non). Réponse E.",
+    "shortMethod": "Sans connaître les effectifs (ou leur ratio) de chaque groupe, on ne peut pas pondérer deux moyennes.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Moyenne simple au lieu de moyenne pondérée",
+        "explanation": "Tu as calculé (14 + 10) / 2 = 12 en supposant les deux groupes de même taille, alors que leurs effectifs ne sont pas précisés."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-97",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-inegalites-signes",
+    "difficulty": 2,
+    "prompt": "Pour un nombre réel x, a-t-on x² > x ?",
+    "statements": [
+      "(1) x > −1.",
+      "(2) x > 1."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Teste un nombre compris entre 0 et 1, comme x = 0,5.",
+    "explanation": "(1) seule : pour x = 2, on a 4 > 2 (oui), mais pour x = 0,5, on a 0,25 < 0,5 (non) → insuffisant. (2) seule : si x > 1, alors x > 0 et x − 1 > 0, donc x(x − 1) > 0, soit x² > x dans tous les cas (oui) → suffit. Réponse B.",
+    "shortMethod": "Pense toujours à tester une fraction entre 0 et 1 lorsqu’une inégalité compare x et x².",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli de l’intervalle [0 ; 1]",
+        "explanation": "Un nombre entre 0 et 1, comme 0,5, diminue quand on l’élève au carré (0,25 < 0,5), ce qui invalide (1) seule."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-98",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-inegalites-signes",
+    "difficulty": 3,
+    "prompt": "Deux nombres réels non nuls a et b sont choisis. A-t-on 1/a < 1/b ?",
+    "statements": [
+      "(1) a > b.",
+      "(2) a × b < 10."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Vérifie si (1) et (2) empêchent a et b d’être de signes contraires.",
+    "explanation": "(1) seule : a = 4, b = 2 donne 1/4 < 1/2 (oui), mais a = 2, b = −1 donne 1/2 > −1 (non) → insuffisant. (2) seule : a = 4, b = 2 (produit 8 < 10) donne oui, mais a = 2, b = 4 (produit 8 < 10) donne 1/2 > 1/4 (non) → insuffisant. Ensemble : a = 4, b = 2 vérifie a > b et ab = 8 < 10 (oui), tandis que a = 2, b = −1 vérifie a > b et ab = −2 < 10 mais donne 1/2 > −1 (non). Réponse E.",
+    "shortMethod": "Passer à l’inverse renverse une inégalité uniquement si les deux nombres ont le même signe.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Inversion sans contrôle des signes",
+        "explanation": "Tu as inversé a > b en 1/a < 1/b sans tester un couple de signes opposés comme a = 2 et b = −1."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-99",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 2,
+    "prompt": "Un restaurant propose une formule midi composée d’une entrée, d’un plat et d’un dessert, choisis indépendamment sur la carte. Combien de menus différents un client peut-il composer ?",
+    "statements": [
+      "(1) La carte propose 3 entrées et 4 plats.",
+      "(2) La carte propose 2 desserts."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Multiplie le nombre de choix disponibles à chaque étape du menu.",
+    "explanation": "(1) seule : 3 × 4 = 12 couples entrée-plat, qui donnent 24 menus avec 2 desserts mais 36 menus avec 3 desserts → insuffisant. (2) seule : avec 2 desserts, une carte de 3 entrées et 4 plats donne 24 menus, tandis que 2 entrées et 3 plats en donnent 12 → insuffisant. Ensemble : 3 × 4 × 2 = 24 menus différents. Réponse C.",
+    "shortMethod": "Pour dénombrer des combinaisons indépendantes, il faut le nombre d’options de chaque composante.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Doute sur la combinaison des choix",
+        "explanation": "Les choix étant indépendants, le principe multiplicatif donne exactement 3 × 4 × 2 = 24 menus sans aucune autre donnée."
+      }
+    ]
+  },
+  {
+    "id": "TR-COND-100",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-ensembles-comptage",
+    "difficulty": 2,
+    "prompt": "Une bibliothèque possède 60 ouvrages répartis en trois catégories disjointes : romans, essais et bandes dessinées. Combien y a-t-il de bandes dessinées ?",
+    "statements": [
+      "(1) Les romans et les essais réunis représentent les trois quarts du total des ouvrages.",
+      "(2) Il y a exactement trois fois plus d’ouvrages qui ne sont pas des bandes dessinées que de bandes dessinées."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Regroupe « romans et essais » en un seul complément des bandes dessinées.",
+    "explanation": "(1) seule : les bandes dessinées représentent le quart restant, soit 60 / 4 = 15 ouvrages → suffit. (2) seule : si B désigne le nombre de bandes dessinées, les autres ouvrages sont 3B, donc B + 3B = 60, d’où B = 15 → suffit aussi. Réponse D.",
+    "shortMethod": "Pour trouver une catégorie sur trois, il suffit de connaître la part ou le ratio de son complément global.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Croyance qu’il faut séparer romans et essais",
+        "explanation": "Tu n’as pas besoin de distinguer les romans des essais : connaître leur somme ou leur ratio face aux bandes dessinées suffit."
+      }
+    ]
+  }
+]

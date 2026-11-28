@@ -78,6 +78,55 @@ export const METHOD_FICHES: MethodFiche[] = [
     },
   },
 
+  {
+    skillId: "calc-arithmetique",
+    subtest: "calcul",
+    title: "Choisir la propriété des nombres avant de calculer",
+    durationMinutes: 2,
+    hook: "Avant de poser une opération, demande-toi quelle propriété décide : un multiple, un reste, une fraction du reste, une somme totale.",
+    steps: [
+      "Pour une moyenne, raisonne sur la somme totale : moyenne × effectif.",
+      "Pour « toutes les n minutes » ou des paquets égaux, cherche un multiple commun (PPCM) ou un diviseur commun (PGCD).",
+      "Pour compter, liste les cas dans un ordre fixe ou multiplie les choix indépendants, puis retire les doublons.",
+    ],
+    workedExample: {
+      statement:
+        "La moyenne de 4 notes vaut 12. Quelle cinquième note porte la moyenne à 13 ?",
+      resolution:
+        "Somme actuelle : 4 × 12 = 48. Somme visée : 5 × 13 = 65. Note manquante : 65 − 48 = 17.",
+      takeaway: "Une moyenne se manipule toujours par sa somme totale.",
+    },
+    commonTrap: {
+      title: "Faire la moyenne de deux moyennes",
+      detail:
+        "Deux groupes d’effectifs différents ne pèsent pas autant : il faut repasser par les sommes de chaque groupe.",
+    },
+  },
+  {
+    skillId: "calc-geometrie",
+    subtest: "calcul",
+    title: "Découper la figure et garder les unités sous contrôle",
+    durationMinutes: 2,
+    hook: "Trace un croquis à main levée et note chaque longueur connue dessus avant le moindre calcul.",
+    steps: [
+      "Découpe une figure composée en rectangles et triangles, ou calcule le grand rectangle moins les parties retirées.",
+      "Pour un triangle rectangle, pense aux triplets 3-4-5, 5-12-13 et 8-15-17 avant de calculer une racine.",
+      "Vérifie l’unité finale : m pour une longueur, m² pour une aire, m³ (1 m³ = 1 000 L) pour un volume.",
+    ],
+    workedExample: {
+      statement:
+        "Un jardin rectangulaire de 12 m sur 8 m est bordé à l’intérieur d’une allée de 1 m de large. Quelle est l’aire de l’allée ?",
+      resolution:
+        "Aire totale : 12 × 8 = 96 m². Partie intérieure : 10 × 6 = 60 m². Allée : 96 − 60 = 36 m².",
+      takeaway: "Une bordure se calcule par différence entre deux rectangles.",
+    },
+    commonTrap: {
+      title: "Retirer une seule fois la largeur de l’allée",
+      detail:
+        "Une allée intérieure réduit chaque dimension de deux largeurs, une de chaque côté.",
+    },
+  },
+
   // CONDITIONS MINIMALES
   {
     skillId: "cond-test-separe",

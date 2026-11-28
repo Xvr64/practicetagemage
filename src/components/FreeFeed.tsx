@@ -185,7 +185,9 @@ function SubjectFilterMenu({
               </span>
             </span>
             <span className="flex shrink-0 items-center gap-1.5 text-xs text-[var(--ink-3)]">
-              {unseenTotal > 0 ? <span className="tabular">{unseenTotal}</span> : null}
+              <span className="tabular">
+                {unseenTotal > 0 ? `${unseenTotal} inédites` : "toutes vues"}
+              </span>
               {filter.kind === "for_me" ? (
                 <Check className="h-4 w-4 text-[var(--ultra)]" aria-hidden="true" />
               ) : null}
@@ -193,6 +195,11 @@ function SubjectFilterMenu({
           </button>
 
           <div className="my-1.5 border-t border-[var(--rule)]" />
+
+          <div className="flex items-center justify-between px-3 pb-1 pt-0.5 text-[11px] font-medium uppercase tracking-wider text-[var(--ink-3)]">
+            <span>Par matière</span>
+            <span>Inédites</span>
+          </div>
 
           {OFFICIAL_SUBTESTS.map((sub) => {
             const active = filter.kind === "subtest" && filter.subtest === sub.id;
@@ -212,7 +219,7 @@ function SubjectFilterMenu({
               >
                 <span className="truncate">{SUBJECT_NAMES[sub.id]}</span>
                 <span className="flex shrink-0 items-center gap-1.5 text-xs text-[var(--ink-3)]">
-                  <span className="tabular">{unseenCount > 0 ? unseenCount : "vu"}</span>
+                  <span className="tabular">{unseenCount > 0 ? unseenCount : "vues"}</span>
                   {active ? (
                     <Check className="h-4 w-4 text-[var(--ultra)]" aria-hidden="true" />
                   ) : null}

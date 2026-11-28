@@ -207,10 +207,75 @@ describe("Fil libre — sélection, personnalisation et neutralité", () => {
 
   it("extrait au moins une citation exacte pour chaque question de compréhension d’entraînement (y compris guillemets imbriqués)", () => {
     const compTraining = TRAINING_QUESTIONS.filter((q) => q.subtest === "comprehension");
-    expect(compTraining.length).toBe(10);
+    expect(compTraining.length).toBeGreaterThanOrEqual(100);
     for (const q of compTraining) {
       const quotes = extractPassageQuotes(q);
       expect(quotes.length, q.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("simule 20 tirages successifs dans chaque matière sur un profil neuf sans répétition ni série monotone", () => {
+    const subtests = [
+      "comprehension",
+      "calcul",
+      "raisonnement",
+      "conditions",
+      "expression",
+      "logique",
+    ] as const;
+
+    for (const subtest of subtests) {
+      expect(TRAINING_BY_SUBTEST[subtest].length).toBeGreaterThanOrEqual(100);
+      let state = createInitialUserState();
+      const drawnIds: string[] = [];
+      const families: string[] = [];
+      const passages: string[] = [];
+      let currentId: string | null = null;
+
+      for (let step = 0; step < 20; step++) {
+        const sel = selectNextFeedQuestion(state, {
+          filter: { kind: "subtest", subtest },
+          currentQuestionId: currentId,
+          sessionCardIndex: step,
+        });
+        expect(sel.question, `${subtest} step ${step}`).not.toBeNull();
+        const q = sel.question!;
+        expect(q.subtest).toBe(subtest);
+        expect(q.pool).toBe("training");
+        expect(EXAM_IDS.has(q.id)).toBe(false);
+        drawnIds.push(q.id);
+        if (q.family) families.push(q.family);
+        if (q.passageId) passages.push(q.passageId);
+
+        const ans = applyFreeAnswer(
+          state,
+          {
+            questionId: q.id,
+            selectedIndex: q.correctIndex,
+            usedHint: false,
+            elapsedSeconds: 30,
+            attemptKey: `sim-${subtest}-${step}-${q.id}`,
+          },
+          new Date(Date.parse(NOW) + step * 30_000).toISOString(),
+        );
+        state = advanceFreeFeedState(ans.next, q, sel.triggeredRetrySkillId);
+        currentId = q.id;
+      }
+
+      // Aucune répétition exacte sur 20 tirages
+      expect(new Set(drawnIds).size, `${subtest} unique IDs`).toBe(20);
+      // Au moins 5 familles distinctes représentées sur 20 tirages
+      expect(new Set(families).size, `${subtest} family diversity`).toBeGreaterThanOrEqual(5);
+      // Aucune famille répétée deux fois d’affilée
+      for (let i = 1; i < families.length; i++) {
+        expect(families[i], `${subtest} consecutive family at ${i}`).not.toBe(families[i - 1]);
+      }
+      // En compréhension, jamais deux questions sur le même texte d’affilée
+      if (subtest === "comprehension") {
+        for (let i = 1; i < passages.length; i++) {
+          expect(passages[i], `comprehension consecutive passage at ${i}`).not.toBe(passages[i - 1]);
+        }
+      }
     }
   });
 });

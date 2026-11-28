@@ -1,18 +1,39 @@
 import { CALCUL_QUESTIONS } from "@/data/questions/calcul";
 import { COMPREHENSION_QUESTIONS } from "@/data/questions/comprehension";
 import { CONDITIONS_QUESTIONS } from "@/data/questions/conditions";
+import expandedCalcul from "@/data/questions/expanded/calcul.json";
+import expandedComprehension from "@/data/questions/expanded/comprehension.json";
+import expandedConditions from "@/data/questions/expanded/conditions.json";
+import expandedExpression from "@/data/questions/expanded/expression.json";
+import expandedLogique from "@/data/questions/expanded/logique.json";
+import expandedRaisonnement from "@/data/questions/expanded/raisonnement.json";
 import { EXPRESSION_QUESTIONS } from "@/data/questions/expression";
+import { ORIGINAL_FAMILIES } from "@/data/questions/families";
 import { LOGIQUE_QUESTIONS } from "@/data/questions/logique";
 import { RAISONNEMENT_QUESTIONS } from "@/data/questions/raisonnement";
 import type { Question, SubtestId } from "@/types/domain";
 
+function withFamily(questions: Question[]): Question[] {
+  return questions.map((q) => {
+    if (q.family) return q;
+    const fam = ORIGINAL_FAMILIES[q.id];
+    return fam ? { ...q, family: fam } : q;
+  });
+}
+
 export const ALL_QUESTIONS: Question[] = [
-  ...COMPREHENSION_QUESTIONS,
-  ...CALCUL_QUESTIONS,
-  ...RAISONNEMENT_QUESTIONS,
-  ...CONDITIONS_QUESTIONS,
-  ...EXPRESSION_QUESTIONS,
-  ...LOGIQUE_QUESTIONS,
+  ...withFamily(COMPREHENSION_QUESTIONS),
+  ...(expandedComprehension as Question[]),
+  ...withFamily(CALCUL_QUESTIONS),
+  ...(expandedCalcul as Question[]),
+  ...withFamily(RAISONNEMENT_QUESTIONS),
+  ...(expandedRaisonnement as Question[]),
+  ...withFamily(CONDITIONS_QUESTIONS),
+  ...(expandedConditions as Question[]),
+  ...withFamily(EXPRESSION_QUESTIONS),
+  ...(expandedExpression as Question[]),
+  ...withFamily(LOGIQUE_QUESTIONS),
+  ...(expandedLogique as Question[]),
 ];
 
 export const TRAINING_QUESTIONS: Question[] = ALL_QUESTIONS.filter(

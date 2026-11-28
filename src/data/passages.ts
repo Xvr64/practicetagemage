@@ -1,3 +1,4 @@
+import expandedPassages from "@/data/questions/expanded/passages.json";
 import type { ReadingPassage } from "@/types/domain";
 
 export const READING_PASSAGES: ReadingPassage[] = [
@@ -37,6 +38,7 @@ export const READING_PASSAGES: ReadingPassage[] = [
       "L’efficacité de ce modèle dépend donc moins du mobilier que de son accompagnement managérial : associer les équipes au dessin des usages et garantir de véritables bulles d’isolement pèse davantage que la surface économisée.",
     ],
   },
+  ...(expandedPassages as ReadingPassage[]),
 
   // ========================
   // EXAM POOL PASSAGES (STRICTLY SEPARATE FROM TRAINING)

@@ -39,5 +39,6 @@ pnpm-debug.log*
 
 # local tools & non-site files
 /.claude/
+/bank-work/
 /captures/
 Candidature*.zip

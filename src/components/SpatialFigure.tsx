@@ -213,10 +213,12 @@ function renderPips(
   h: number,
   color: string,
 ) {
+  if (count <= 0) return null;
   const cx = x + w / 2;
   const cy = y + h / 2;
-  const dx = w * 0.25;
-  const dy = h * 0.26;
+  const dx = w * 0.26;
+  const dy = h * 0.27;
+  const wide = w >= h;
   const presets: Record<number, Array<[number, number]>> = {
     1: [[cx, cy]],
     2: [
@@ -241,10 +243,27 @@ function renderPips(
       [cx - dx, cy + dy],
       [cx + dx, cy + dy],
     ],
+    6: wide
+      ? [
+          [cx - dx, cy - dy],
+          [cx, cy - dy],
+          [cx + dx, cy - dy],
+          [cx - dx, cy + dy],
+          [cx, cy + dy],
+          [cx + dx, cy + dy],
+        ]
+      : [
+          [cx - dx, cy - dy],
+          [cx + dx, cy - dy],
+          [cx - dx, cy],
+          [cx + dx, cy],
+          [cx - dx, cy + dy],
+          [cx + dx, cy + dy],
+        ],
   };
-  const coords = presets[Math.max(1, Math.min(5, count))] ?? presets[1];
+  const coords = presets[Math.min(6, count)] ?? presets[1];
   return coords.map(([px, py], i) => (
-    <circle key={i} cx={px} cy={py} r={3.6} fill={color} />
+    <circle key={i} cx={px} cy={py} r={count === 6 ? 3.2 : 3.6} fill={color} />
   ));
 }
 
