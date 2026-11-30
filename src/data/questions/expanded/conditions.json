@@ -3414,5 +3414,505 @@
         "explanation": "En développant (2), on obtient (n + 2)² = 0, ce qui détermine une valeur unique (n = −2)."
       }
     ]
+  },
+  {
+    "id": "TR-COND-122",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-geometrie",
+    "variantGroup": "cm-milieux-demidroite",
+    "difficulty": 2,
+    "prompt": "Sur une demi-droite d’origine O, trois points A, B et C sont placés dans cet ordre (OA < OB < OC). On note I le milieu de [AB] et J le milieu de [BC]. Quelle est la longueur AC en centimètres ?",
+    "statements": [
+      "(1) OI = 14 cm.",
+      "(2) OJ = 23 cm."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Exprime la distance IJ en fonction de AB et BC.",
+    "explanation": "(1) seule — Connaître OI ne fixe pas la position de C. (2) seule — Connaître OJ ne fixe pas la position de A. Ensemble — Comme I est le milieu de [AB] et J celui de [BC], on a IJ = IB + BJ = AB/2 + BC/2 = AC/2. Donc AC = 2 × (OJ − OI) = 2 × (23 − 14) = 18 cm. Réponse C.",
+    "shortMethod": "Distance entre les milieux de deux segments consécutifs = moitié du segment total."
+  },
+  {
+    "id": "TR-COND-123",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-equations",
+    "variantGroup": "cm-tube-trois-morceaux",
+    "difficulty": 2,
+    "prompt": "Une barre de 6 mètres est découpée en trois morceaux. Quelle est la longueur du morceau le plus long ?",
+    "statements": [
+      "(1) Un des morceaux mesure 3,40 m.",
+      "(2) La différence entre deux morceaux vaut 60 cm et le troisième morceau mesure 40 cm."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Pour (1), compare 3,40 m à la moitié de la barre totale.",
+    "explanation": "(1) seule — Les deux autres morceaux mesurent ensemble 6 − 3,40 = 2,60 m, donc chacun est strictement inférieur à 3,40 m : le plus long mesure 3,40 m. Suffisant. (2) seule — Les deux autres morceaux ont pour somme 6 − 0,40 = 5,60 m et pour différence 0,60 m : ils valent donc 3,10 m et 2,50 m. Le plus long mesure 3,10 m. Suffisant. Réponse D.",
+    "shortMethod": "Si un morceau dépasse la moitié du total, il est forcément le plus long."
+  },
+  {
+    "id": "TR-COND-124",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-inegalites-signes",
+    "variantGroup": "cm-produit-bornes",
+    "difficulty": 2,
+    "prompt": "Soient a et b deux nombres réels strictement positifs. Le produit a × b est-il strictement supérieur à 15 ?",
+    "statements": [
+      "(1) a > 5.",
+      "(2) b ≤ 3."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Teste un grand a avec b = 3, puis le même a avec un b très petit.",
+    "explanation": "(1) seule — b est inconnu : insuffisant. (2) seule — a est inconnu : insuffisant. Ensemble — Si a = 6 et b = 3, alors a × b = 18 > 15 (oui). Si a = 6 et b = 1, alors a × b = 6 ≤ 15 (non). Même réunies, les deux informations ne suffisent pas. Réponse E.",
+    "shortMethod": "Avec deux inégalités de sens opposés (a > m et b ≤ n), le produit ab n’est ni majoré ni minoré."
+  },
+  {
+    "id": "TR-COND-125",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-geometrie",
+    "variantGroup": "cm-rectangle-agrandi",
+    "difficulty": 2,
+    "prompt": "On augmente à la fois la longueur et la largeur d’un jardin rectangulaire de 5 m. Quelle est la nouvelle aire du jardin ?",
+    "statements": [
+      "(1) L’aire initiale du jardin était de 300 m².",
+      "(2) Le périmètre initial du jardin était de 70 m."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Développe (L + 5)(l + 5) pour voir exactement quelles quantités interviennent.",
+    "explanation": "La nouvelle aire vaut (L + 5)(l + 5) = L·l + 5(L + l) + 25. (1) donne L·l = 300 sans fixer L + l : insuffisant. (2) donne L + l = 35 sans fixer L·l : insuffisant. Ensemble, la nouvelle aire vaut 300 + 5 × 35 + 25 = 500 m². Réponse C.",
+    "shortMethod": "Développer l’expression cible avant d’évaluer (1) et (2)."
+  },
+  {
+    "id": "TR-COND-126",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-geometrie",
+    "variantGroup": "cm-clotures-concentriques",
+    "difficulty": 2,
+    "prompt": "Une pelouse rectangulaire est entourée de deux allées rectangulaires concentriques de même forme, séparées partout par une bande de largeur constante d. Quelle est la différence de périmètre entre le bord extérieur et le bord intérieur ?",
+    "statements": [
+      "(1) La largeur constante de la bande est d = 1,5 m.",
+      "(2) Le périmètre du bord intérieur mesure 120 m."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "De combien augmentent la longueur et la largeur quand on ajoute une bande de largeur d tout autour ?",
+    "explanation": "Si le rectangle intérieur a pour dimensions L et l, le rectangle extérieur a pour dimensions L + 2d et l + 2d. La différence de périmètre vaut 2(L + 2d + l + 2d) − 2(L + l) = 8d, indépendante de L et l. (1) seule donne 8 × 1,5 = 12 m : suffisant. (2) seule ne donne pas d : insuffisant. Réponse A.",
+    "shortMethod": "Entourer un rectangle d’une bande de largeur d augmente son périmètre de 8d, quelles que soient ses dimensions."
+  },
+  {
+    "id": "TR-COND-127",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "variantGroup": "cm-deux-placements",
+    "difficulty": 2,
+    "prompt": "Deux associés placent respectivement une somme X à 4 % par an et une somme Y à 6 % par an. Au bout d’un an, leurs intérêts cumulés atteignent 680 €. Quelle est la valeur de X ?",
+    "statements": [
+      "(1) Les intérêts produits par Y valent 240 €.",
+      "(2) X = 2Y."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Écris l’équation initiale 0,04X + 0,06Y = 680 et teste chaque donnée séparément.",
+    "explanation": "On sait que 0,04X + 0,06Y = 680. (1) seule — Si 0,06Y = 240, alors 0,04X = 440, donc X = 11 000 € : suffisant. (2) seule — En remplaçant X = 2Y, on obtient 0,08Y + 0,06Y = 0,14Y = 680, ce qui fixe Y et donc X = 2Y de manière unique : suffisant. Réponse D.",
+    "shortMethod": "Une équation linéaire à deux inconnues est résolue par toute seconde équation indépendante."
+  },
+  {
+    "id": "TR-COND-128",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-inegalites-signes",
+    "variantGroup": "cm-ordre-incomplet",
+    "difficulty": 1,
+    "prompt": "Entre Claire et Julien, qui a réalisé le meilleur temps au 10 km ?",
+    "statements": [
+      "(1) Claire a couru plus vite que Thomas.",
+      "(2) Thomas a couru moins vite que Julien."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Trace un axe de vitesse et place Claire et Julien par rapport à Thomas.",
+    "explanation": "(1) donne Claire plus rapide que Thomas. (2) donne Julien plus rapide que Thomas. Même réunies, ces deux informations placent simplement Claire et Julien tous deux devant Thomas, sans permettre de les classer entre eux. Réponse E.",
+    "shortMethod": "Savoir que A > C et B > C ne dit jamais lequel de A ou B est le plus grand."
+  },
+  {
+    "id": "TR-COND-129",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-ensembles-comptage",
+    "variantGroup": "cm-implication-piege",
+    "difficulty": 2,
+    "prompt": "Marc est allé au concert ce soir. Sophie est-elle allée au concert ce soir ?",
+    "statements": [
+      "(1) Chaque fois que Marc va au concert, Luc y va aussi.",
+      "(2) Chaque fois que Luc ne va pas au concert, Sophie n’y va pas non plus."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Traduis (2) par sa contraposée : « Si Sophie y va, alors Luc y va ».",
+    "explanation": "De Marc et (1), on déduit uniquement que Luc est allé au concert. La condition (2) équivaut à « si Sophie y va, alors Luc y va ». Savoir que Luc est présent n’oblige pas Sophie à y être (elle peut y être allée ou non). Même ensemble, les données ne suffisent pas. Réponse E.",
+    "shortMethod": "Attention à la réciproque : de « P ⇒ Q » et « Q vrai », on ne peut rien conclure sur P."
+  },
+  {
+    "id": "TR-COND-130",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-nombres-entiers",
+    "variantGroup": "cm-divisibilite-produit",
+    "difficulty": 1,
+    "prompt": "L’entier naturel n est-il divisible par 12 ?",
+    "statements": [
+      "(1) n est divisible par 180.",
+      "(2) n est divisible par 132."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie si 180 et 132 sont eux-mêmes multiples de 12.",
+    "explanation": "(1) seule — 180 = 12 × 15, donc tout multiple de 180 est multiple de 12 : réponse certaine (oui). (2) seule — 132 = 12 × 11, donc tout multiple de 132 est multiple de 12 : réponse certaine (oui). Chaque information suffit séparément. Réponse D.",
+    "shortMethod": "Si k est multiple de d, alors tout multiple de k est multiple de d."
+  },
+  {
+    "id": "TR-COND-131",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-equations",
+    "variantGroup": "cm-fraction-simplifiee",
+    "difficulty": 3,
+    "prompt": "Pour un réel x > 0 et un réel y ≠ 3, quelle est la valeur numérique de [(2 + y) / (x + 3)] ÷ [(x + y) / (x + 3) − 1] ?",
+    "statements": [
+      "(1) x = 4.",
+      "(2) y = 8."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Réduis au même dénominateur le bloc du bas avant de remplacer x ou y.",
+    "explanation": "Le dénominateur vaut (x + y − x − 3) / (x + 3) = (y − 3) / (x + 3). Le quotient se simplifie donc en (2 + y) / (y − 3), indépendant de x. (1) seule ne fixe pas y : insuffisant. (2) seule donne (2 + 8) / (8 − 3) = 2 : suffisant. Réponse B.",
+    "shortMethod": "Toujours simplifier algébriquement l’expression demandée : une variable peut disparaître."
+  },
+  {
+    "id": "TR-COND-132",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-inegalites-signes",
+    "variantGroup": "cm-plus-grand-trois",
+    "difficulty": 2,
+    "prompt": "Soient a, b et c trois réels strictement positifs. Lequel est le plus grand des trois ?",
+    "statements": [
+      "(1) b > a + c.",
+      "(2) a > (b + c) / 2."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Dans (2), compare a à la moyenne de b et c : cela garantit-il que a dépasse chacun d’eux ?",
+    "explanation": "(1) seule — Comme a et c sont strictement positifs, b > a + c entraîne b > a et b > c : b est forcément le plus grand. Suffisant. (2) seule — Si a = 4, b = 5, c = 1, on a 4 > 3 mais b > a ; si a = 5, b = 4, c = 1, on a 5 > 2,5 et a > b. Insuffisant. Réponse A.",
+    "shortMethod": "Être supérieur à la somme de deux positifs garantit d’être le maximum ; être supérieur à leur moyenne ne le garantit pas."
+  },
+  {
+    "id": "TR-COND-133",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "variantGroup": "cm-effectifs-parite",
+    "difficulty": 1,
+    "prompt": "Entre 2023 et 2024, le nombre total d’étudiants d’une école a augmenté de 20 %. En 2024, il y avait autant d’étudiantes que d’étudiants. Combien d’étudiantes étaient inscrites en 2024 ?",
+    "statements": [
+      "(1) De 2023 à 2024, le nombre de garçons inscrits a progressé de 12 %.",
+      "(2) En 2023, l’école comptait 1 200 inscrits au total."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Dès qu’on connaît le total en 2024, la parité donne immédiatement la moitié.",
+    "explanation": "(1) seule — Aucun effectif absolu n’est fourni : insuffisant. (2) seule — Le total en 2024 vaut 1 200 × 1,20 = 1 440 inscrits ; comme il y a parité, il y a exactement 720 étudiantes : suffisant. Réponse B.",
+    "shortMethod": "Repérer les données superflues : la hausse par genre ne sert à rien si le total et la parité suffisent."
+  },
+  {
+    "id": "TR-COND-134",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-pourcentages-ratios",
+    "variantGroup": "cm-ratio-homogene",
+    "difficulty": 2,
+    "prompt": "Soient a et b deux réels strictement positifs. On pose r = b / (a + b). Quelle est la valeur numérique de r ?",
+    "statements": [
+      "(1) b vaut 25 % de plus que a.",
+      "(2) a / b = 4 / 5."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Divise numérateur et dénominateur de r par b : r ne dépend que du rapport a / b.",
+    "explanation": "On a r = 1 / (a/b + 1). (1) seule — b = 1,25a donne r = 1,25 / 2,25 = 5/9 : suffisant. (2) seule — a/b = 4/5 donne directement r = 1 / (4/5 + 1) = 5/9 : suffisant. Réponse D.",
+    "shortMethod": "Un rapport homogène comme b / (a + b) est entièrement déterminé par le ratio a / b."
+  },
+  {
+    "id": "TR-COND-135",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-geometrie",
+    "variantGroup": "cm-densite-epaisseur",
+    "difficulty": 2,
+    "prompt": "Deux dalles rectangulaires A et B ont des masses volumiques respectives d_A et d_B. Laquelle des deux dalles est la plus lourde ?",
+    "statements": [
+      "(1) d_A = d_B + 0,2 g/cm³.",
+      "(2) Les deux dalles ont la même surface au sol."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Quelle dimension géométrique manque pour passer de la surface au volume ?",
+    "explanation": "La masse vaut densité × volume = densité × surface × épaisseur. Même avec (1) et (2) réunies, on ignore l’épaisseur respective des deux dalles : B peut être beaucoup plus épaisse que A et donc plus lourde. Réponse E.",
+    "shortMethod": "Toujours vérifier toutes les variables de la formule physique (ici le volume exige surface ET épaisseur)."
+  },
+  {
+    "id": "TR-COND-136",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-nombres-entiers",
+    "variantGroup": "cm-pieces-diophantienne",
+    "difficulty": 2,
+    "prompt": "Une boîte contient uniquement des jetons de 5 points et des jetons de 2 points. Combien de jetons de 2 points contient-elle ?",
+    "statements": [
+      "(1) La valeur totale des jetons est de 44 points.",
+      "(2) Il y a strictement plus de 6 jetons de 5 points."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Résous 5x + 2y = 44 en entiers naturels : quelle parité doit avoir x ?",
+    "explanation": "(1) seule — 5x + 2y = 44 impose x pair : les couples (x, y) possibles sont (0, 22), (2, 17), (4, 12), (6, 7) et (8, 2). Insuffisant. (2) seule — Ne fixe pas y. Ensemble — x > 6 ne laisse que l’unique solution x = 8 et y = 2. Réponse C.",
+    "shortMethod": "En équation diophantienne, lister toutes les solutions entières puis appliquer l’inégalité."
+  },
+  {
+    "id": "TR-COND-137",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-pourcentages-ratios",
+    "variantGroup": "cm-variation-sans-base",
+    "difficulty": 1,
+    "prompt": "Entre deux ateliers A et B, lequel a consommé le plus d’électricité en 2025 ?",
+    "statements": [
+      "(1) En 2025, la consommation de l’atelier A a augmenté de 15 % par rapport à 2024.",
+      "(2) En 2025, la consommation de l’atelier B a diminué de 10 % par rapport à 2024."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Un taux d’évolution suffit-il pour comparer deux grandeurs si leurs valeurs de départ sont inconnues ?",
+    "explanation": "Aucune des deux informations ne précise les consommations de 2024 : si B consommait dix fois plus que A en 2024, il reste loin devant malgré −10 %. Inversement, si A consommait déjà plus que B, il reste devant. Réponse E.",
+    "shortMethod": "Ne jamais comparer deux niveaux absolus à partir de simples pourcentages d’évolution sans base."
+  },
+  {
+    "id": "TR-COND-138",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-combinaison",
+    "family": "cm-nombres-entiers",
+    "variantGroup": "cm-suite-arithmetique",
+    "difficulty": 1,
+    "prompt": "Huit collègues épargnent chacun un montant : le premier verse a €, le deuxième verse b € de plus que le premier, le troisième b € de plus que le deuxième, et ainsi de suite jusqu’au huitième. Quelle somme totale épargnent-ils ensemble ?",
+    "statements": [
+      "(1) a = 10.",
+      "(2) b = 4."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 2,
+    "hint": "Exprime la somme totale en fonction de a et b : S = 8a + (1 + 2 + … + 7)b.",
+    "explanation": "La somme vaut 8a + 28b. (1) seule laisse b inconnu ; (2) seule laisse a inconnu. Ensemble, elles donnent S = 8 × 10 + 28 × 4 = 192 €. Réponse C.",
+    "shortMethod": "Écrire la formule générale de la somme (8a + 28b) montre immédiatement que les deux paramètres sont requis."
+  },
+  {
+    "id": "TR-COND-139",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-inegalites-signes",
+    "variantGroup": "cm-age-comparaison",
+    "difficulty": 2,
+    "prompt": "Paul fête aujourd’hui ses 12 ans. Est-il plus âgé que Karim ?",
+    "statements": [
+      "(1) Il y a trois ans, l’âge de Karim était le double de celui de Paul.",
+      "(2) Le frère cadet de Karim est plus âgé que le frère aîné de Paul."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 3,
+    "hint": "Dans (2), écris la chaîne complète d’inégalités reliant Karim, son cadet, l’aîné de Paul et Paul.",
+    "explanation": "(1) seule — Il y a 3 ans, Paul avait 9 ans, donc Karim avait 18 ans ; aujourd’hui Karim a 21 ans, donc Paul n’est pas plus âgé que Karim (réponse certaine : non). (2) seule — On a Karim > cadet de Karim > aîné de Paul > Paul, donc Karim est strictement plus âgé que Paul (réponse certaine : non). Réponse D.",
+    "shortMethod": "Une réponse certaine « Non » est tout aussi suffisante qu’un « Oui » en Conditions minimales."
+  },
+  {
+    "id": "TR-COND-140",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-pourcentages-ratios",
+    "variantGroup": "cm-placement-reparti",
+    "difficulty": 2,
+    "prompt": "Un épargnant place un capital total C pendant un an : une partie est placée au taux t₁, le reste au taux t₂. Au bout d’un an, il perçoit 360 € d’intérêts au total. Quelle est la valeur de C ?",
+    "statements": [
+      "(1) t₁ = 3 %.",
+      "(2) t₂ = 5 %."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 4,
+    "hint": "Sait-on quelle fraction du capital C est placée à 3 % et quelle fraction est placée à 5 % ?",
+    "explanation": "Même avec (1) et (2) réunies, on ignore comment C est réparti entre les deux placements : si tout est à 3 %, C = 12 000 € ; si tout est à 5 %, C = 7 200 € ; et toutes les valeurs intermédiaires sont possibles. Réponse E.",
+    "shortMethod": "Connaître deux taux et l’intérêt global ne fixe pas le capital tant que la répartition est inconnue."
+  },
+  {
+    "id": "TR-COND-141",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-test-separe",
+    "family": "cm-geometrie",
+    "variantGroup": "cm-cercle-diametre-pythagore",
+    "difficulty": 2,
+    "prompt": "Soient trois points distincts A, B et M du plan tels que AB = 8 cm. Quelle est la valeur de MA² + MB² ?",
+    "statements": [
+      "(1) M appartient au cercle de diamètre [AB].",
+      "(2) M appartient à la médiatrice du segment [AB]."
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 0,
+    "hint": "Que vaut l’angle AMB lorsque M est sur le cercle de diamètre [AB] ?",
+    "explanation": "(1) seule — Tout point M (distinct de A et B) du cercle de diamètre [AB] forme un triangle AMB rectangle en M, donc MA² + MB² = AB² = 64 : suffisant. (2) seule — Sur la médiatrice, MA = MB, mais cette distance peut être arbitrairement grande, donc MA² + MB² varie : insuffisant. Réponse A.",
+    "shortMethod": "Point sur le cercle de diamètre [AB] ⇒ triangle rectangle ⇒ MA² + MB² = AB² constant."
   }
 ]

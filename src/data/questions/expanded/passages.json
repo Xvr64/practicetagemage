@@ -393,5 +393,51 @@
       "Contrairement à une idée reçue dans l’analyse financière contemporaine, la concentration du marché bancaire ne réduit pas mécaniquement l’accès des petites entreprises au crédit. Une étude comparative menée entre 2012 et 2022 dans quatorze économies européennes montre que, dans les systèmes dominés par quelques grands établissements, les banques investissent davantage dans la collecte d’informations qualitatives sur leurs emprunteurs. Ce suivi relationnel atténue l’asymétrie d’information, en particulier lors des phases de contraction conjoncturelle, où les banques faiblement capitalisées tendent au contraire à rationner brusquement leurs prêts.",
       "Toutefois, cet effet stabilisateur ne s’observe pleinement que lorsque la concurrence demeure contestable grâce à des barrières réglementaires modérées à l’entrée. En l’absence d’une telle menace concurrentielle, la rente de situation l’emporte sur l’incitation à financer les projets innovants, dont le profil de risque reste difficilement modélisable."
     ]
+  },
+  {
+    "id": "PASS-TR-41",
+    "pool": "training",
+    "title": "La bioluminescence marine au service du diagnostic médical",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "Dans les grands fonds océaniques, où la lumière solaire ne pénètre jamais, près des trois quarts des organismes marins produisent leur propre lueur par réaction chimique. Cette bioluminescence repose sur l’oxydation d’une molécule appelée luciférine sous l’action d’une enzyme, la luciférase. Loin de se limiter à une curiosité biologique, ce mécanisme intéresse aujourd’hui de près les laboratoires biomédicaux, qui y voient un outil d’imagerie cellulaire d’une précision remarquable.",
+      "Contrairement à la fluorescence classique, qui exige d’éclairer un échantillon avec un laser au risque d’endommager les tissus fragiles, la bioluminescence fonctionne sans source lumineuse externe. Le signal émis est faible, mais le bruit de fond reste quasiment nul, ce qui permet de détecter des marqueurs tumoraux à des concentrations infimes. Toutefois, les enzymes naturelles issues de méduses ou de crustacés abyssaux supportent mal la température du corps humain et perdent vite leur activité hors de leur milieu marin.",
+      "Pour lever cet obstacle, des équipes de bio-ingénierie ont modifié par évolution dirigée des luciférases capables de rester stables à trente-sept degrés et d’émettre dans le proche infrarouge, une longueur d’onde qui traverse plus aisément les tissus superficiels. En France, plusieurs consortiums hospitaliers testent déjà ces sondes lumineuses pour suivre l’efficacité d’un traitement en temps réel, sans recourir à des traceurs radioactifs.",
+      "Les chercheurs se gardent néanmoins de présenter cette technique comme un substitut universel à l’imagerie hospitalière actuelle. Si la bioluminescence excelle pour les analyses de laboratoire et le suivi ciblé de certaines pathologies, elle ne remplacera ni l’IRM ni le scanner pour observer des organes profonds. Elle s’inscrit plutôt comme un procédé complémentaire, appelé à coexister avec les méthodes établies, à l’image de l’échographie lorsqu’elle fut introduite aux côtés de la radiographie."
+    ]
+  },
+  {
+    "id": "PASS-TR-42",
+    "pool": "training",
+    "title": "Trois conceptions de la ville durable en Europe",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "Derrière l’expression consensuelle de « ville durable », les urbanistes européens recouvrent en réalité des visions très contrastées de la transformation urbaine. Si tous s’accordent sur la nécessité de réduire les émissions de carbone et d’adapter les quartiers aux vagues de chaleur, leurs divergences apparaissent dès qu’il s’agit de définir le moteur prioritaire du changement. Pour clarifier un débat souvent confus, on peut distinguer trois modèles qui coexistent difficilement dans les politiques municipales.",
+      "Le premier, que l’on pourrait qualifier de modèle technique, aborde la ville comme un système d’infrastructures à optimiser. Réseaux de chaleur intelligents, capteurs de trafic, isolation normalisée des façades : la durabilité y est mesurable par des indicateurs chiffrés et pilotée par des ingénieurs. Efficace à court terme, cette approche tend cependant à traiter les habitants comme de simples usagers et peine à anticiper les effets rebond lorsque les comportements évoluent.",
+      "Le deuxième, le modèle organique, compare la cité à un écosystème vivant dont il faut restaurer les équilibres. Il privilégie la désimperméabilisation des sols, la trame verte et la mixité fonctionnelle, en acceptant une part d’adaptation progressive. Plus attentif au vivant et au climat local, ce modèle bute toutefois sur la rareté du foncier disponible et sur les arbitrages délicats entre densité urbaine et préservation d’espaces naturels.",
+      "Le troisième, le modèle coopératif, envisage la ville durable comme une construction sociale permanente, façonnée par la délibération entre riverains, associations et élus. Loin d’y voir un plan figé, ses partisans la décrivent comme un chantier ouvert où les usages se négocient au fil du temps. Schématique mais utile, cette tripartition montre que les hésitations actuelles des métropoles tiennent moins à un manque de solutions qu’à la difficulté de concilier ces trois logiques au sein d’un même territoire."
+    ]
+  },
+  {
+    "id": "PASS-TR-43",
+    "pool": "training",
+    "title": "Traçabilité industrielle : pourquoi les référentiels changent de statut",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "Longtemps cantonnés aux services qualité de quelques grands groupes aéronautiques ou pharmaceutiques, les référentiels de traçabilité occupent désormais une place centrale dans l’économie industrielle. Ils définissent des protocoles communs permettant de documenter l’origine des matières premières, les étapes de transformation et les contrôles effectués avant la mise sur le marché.",
+      "En Europe continentale, ce sujet est pourtant resté longtemps méconnu des petites et moyennes entreprises. Cette distance s’expliquait à la fois par le caractère technique des cahiers des charges, par un vocabulaire jugé rebutant et par l’habitude de nombreux industriels de s’en remettre à la seule réglementation publique. Depuis une dizaine d’années, la situation a nettement évolué : la fragmentation des chaînes d’approvisionnement, le recours accru à la sous-traitance internationale et le durcissement des exigences environnementales ont rendu indispensable un langage de référence partagé entre donneurs d’ordre et fournisseurs.",
+      "Parallèlement, la transformation des circuits de distribution a modifié les rapports entre producteurs et acheteurs. Les enseignes de détail, exposées à des consommateurs plus vigilants, exigent désormais des preuves vérifiables sur la composition et l’empreinte des produits qu’elles référencent. La qualité n’est plus conçue comme une simple inspection finale en bout de chaîne, mais comme un processus continu auquel chaque maillon — extracteur, transformateur, transporteur — doit apporter sa contribution documentée."
+    ]
+  },
+  {
+    "id": "PASS-TR-44",
+    "pool": "training",
+    "title": "Compétences interculturelles : un levier sous-estimé à l’export",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "On ne négocie pas un partenariat industriel à Osaka comme on le conduit à Casablanca ou à Francfort : les codes implicites, le rapport au temps et les attentes commerciales varient profondément d’un pays à l’autre. Une même enseigne européenne adapte d’ailleurs son assortiment, ses formats de vente et sa communication selon qu’elle s’implante en Asie orientale ou au Moyen-Orient, tant les habitudes de consommation divergent.",
+      "Les entreprises exportatrices sont donc confrontées à des cultures d’affaires parfois très éloignées de leur marché domestique. Pour franchir ces frontières sans multiplier les faux pas, elles ont besoin de médiateurs capables de décoder simultanément deux univers professionnels. Or la France dispose déjà d’un vivier précieux : les diplômés et salariés ayant grandi dans un environnement bilingue ou biculturel. On a longtemps considéré cette double appartenance comme un simple trait biographique sans portée managériale ; il serait temps d’y reconnaître un véritable avantage compétitif.",
+      "Bien entendu, un cadre monolingue formé tardivement peut lui aussi maîtriser les usages d’un marché étranger au fil de sa carrière. Il reste néanmoins plus rapide et plus fluide, pour quelqu’un qui circule entre deux langues depuis l’enfance, d’anticiper un malentendu commercial ou d’ajuster un argumentaire. Pourtant, les PME comme les organismes d’accompagnement à l’export mobilisent encore très peu ce potentiel. Faute de politiques de recrutement adaptées et d’actions concrètes de sensibilisation, les discours sur l’ouverture internationale risquent de rester lettre morte."
+    ]
   }
 ]

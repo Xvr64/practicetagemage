@@ -2959,5 +2959,383 @@
         "explanation": "On succède « à » quelqu’un (COI, pas de COD) : le participe passé de « se succéder » reste toujours invariable (« se sont succédé »)."
       }
     ]
+  },
+  {
+    "id": "TR-EXPR-122",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "variantGroup": "expr-syn-recrudescence",
+    "difficulty": 1,
+    "prompt": "Choisissez la reformulation la plus proche du passage entre guillemets : « Les autorités sanitaires observent une affection « qui connaît une recrudescence depuis trois ans ». »",
+    "choices": [
+      "Pour laquelle les traitements ont doublé depuis trois ans.",
+      "Qui avait nettement reculé mais recommence à progresser.",
+      "Qui demeure en rémission constante depuis trois années.",
+      "Dont le dépistage s’effectue désormais en laboratoire local.",
+      "Sur laquelle la recherche concentre de nouveaux financements."
+    ],
+    "correctIndex": 1,
+    "hint": "« Recrudescence » désigne un retour en force après une période d’accalmie.",
+    "explanation": "Une recrudescence désigne le retour vif d’un phénomène ou d’une maladie après une diminution temporaire (B). Une rémission (C) est le sens inverse.",
+    "shortMethod": "Recrudescence = reprise soudaine après un recul (à ne pas confondre avec rémission)."
+  },
+  {
+    "id": "TR-EXPR-123",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "variantGroup": "expr-syn-correlation",
+    "difficulty": 1,
+    "prompt": "Dans la phrase « L’étude met en évidence une « corrélation » entre le temps d’écran et la fatigue visuelle », quel terme est le plus proche du mot entre guillemets ?",
+    "choices": [
+      "Une subordination",
+      "Une opposition",
+      "Une connexion",
+      "Une causalité",
+      "Une exclusion"
+    ],
+    "correctIndex": 2,
+    "hint": "Attention à la différence classique entre corrélation (lien statistique) et causalité (cause à effet).",
+    "explanation": "Une corrélation désigne une liaison ou connexion réciproque entre deux variables (C), sans impliquer nécessairement un rapport de cause à effet (D).",
+    "shortMethod": "Corrélation = lien / connexion entre deux variables, jamais synonyme de causalité."
+  },
+  {
+    "id": "TR-EXPR-124",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "variantGroup": "expr-syn-endemique",
+    "difficulty": 2,
+    "prompt": "Choisissez la reformulation la plus proche du passage entre guillemets : « L’urbanisation rapide s’étend vers des vallées « où cette fièvre sévit de manière endémique ». »",
+    "choices": [
+      "Où cette fièvre demeure présente de façon permanente.",
+      "Dans lesquelles cette fièvre disparaît presque chaque hiver.",
+      "Où cette fièvre se soigne grâce aux campagnes locales.",
+      "Dans lesquelles cette fièvre menace très modérément.",
+      "Où cette fièvre apparaît seulement lors des sécheresses."
+    ],
+    "correctIndex": 0,
+    "hint": "En épidémiologie, « endémique » s’oppose à ponctuel ou sporadique.",
+    "explanation": "Un phénomène endémique sévit de manière habituelle et permanente dans une région donnée (A).",
+    "shortMethod": "Endémique = durablement installé dans une zone donnée."
+  },
+  {
+    "id": "TR-EXPR-125",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-lexique",
+    "variantGroup": "expr-antonyme-abscons",
+    "difficulty": 2,
+    "prompt": "Choisissez le mot dont le sens s’éloigne le plus du terme entre guillemets : « Le conférencier défendait sa théorie en des termes « abscons ». »",
+    "choices": [
+      "Hermétiques",
+      "Énigmatiques",
+      "Intelligibles",
+      "Impénétrables",
+      "Inextricables"
+    ],
+    "correctIndex": 2,
+    "hint": "« Abscons » signifie difficile à comprendre ; cherche donc son antonyme exact.",
+    "explanation": "« Abscons » signifie obscur, impénétrable, difficile à comprendre. Les choix A, B, D et E en sont des synonymes ; seul « intelligibles » (C) en est l’antonyme.",
+    "shortMethod": "Attention à la consigne « s’éloigne le plus » : on cherche l’antonyme, pas le synonyme."
+  },
+  {
+    "id": "TR-EXPR-126",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-nuance-modalite",
+    "variantGroup": "expr-reform-comparaison",
+    "difficulty": 2,
+    "prompt": "Quelle phrase reformule le plus fidèlement : « Il est plus aisé d’improviser un discours que de rédiger une note sans contenu » ?",
+    "choices": [
+      "Quand on manque d’idées, il est moins aisé de rédiger que d’improviser.",
+      "Quand on manque d’idées, il vaut toujours mieux improviser un discours.",
+      "Rédiger une note creuse demande moins d’effort qu’improviser à l’oral.",
+      "Improviser à l’oral signifie nécessairement qu’on n’a rien à exprimer.",
+      "Un discours improvisé reste toujours plus convaincant qu’une note écrite."
+    ],
+    "correctIndex": 0,
+    "hint": "Inverse simplement le sens de la comparaison : « A plus aisé que B » équivaut à « B moins aisé que A ».",
+    "explanation": "Dire que A (improviser) est plus aisé que B (rédiger sans contenu) équivaut exactement à dire que B est moins aisé que A (A). Les autres choix inversent la comparaison ou ajoutent un jugement absent.",
+    "shortMethod": "Vérifier l’équivalence logique « X plus aisé que Y ⇔ Y moins aisé que X » sans rien ajouter."
+  },
+  {
+    "id": "TR-EXPR-127",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-reformulation",
+    "family": "expr-reformulation-fidele",
+    "variantGroup": "expr-syn-negocier",
+    "difficulty": 2,
+    "prompt": "Quelle reformulation reprend le plus fidèlement : « Concilier consiste à rechercher un compromis pacifique entre des intérêts divergents » ?",
+    "choices": [
+      "Concilier, c’est imposer ses vues en réfutant chaque objection adverse.",
+      "Concilier, c’est trouver une issue acceptable en misant sur les gains mutuels.",
+      "Concilier, c’est céder sur l’essentiel afin d’éviter toute discussion longue.",
+      "Concilier, c’est convaincre son adversaire par la séduction ou la pression.",
+      "Concilier, c’est un marchandage où le plus habile obtient des concessions."
+    ],
+    "correctIndex": 1,
+    "hint": "Garde l’idée de solution pacifique acceptable pour les deux parties, sans vainqueur ni contrainte.",
+    "explanation": "La proposition B conserve la notion d’accord pacifique et équilibré entre deux parties. Les choix A, D et E introduisent un rapport de force ou de manipulation, tandis que C parle de capitulation.",
+    "shortMethod": "Conserver le registre neutre et l’équilibre sémantique de la définition initiale."
+  },
+  {
+    "id": "TR-EXPR-128",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "variantGroup": "expr-corr-dont-sujet",
+    "difficulty": 2,
+    "prompt": "Quelle formulation est grammaticalement correcte et sans redondance ?",
+    "choices": [
+      "Tu m’appelles pour t’indiquer le formateur dont tu sais que j’ai suivi le cours.",
+      "Tu m’appelles pour que je t’indique le formateur dont tu sais que j’ai suivi le cours.",
+      "Tu m’appelles pour que je t’indique le formateur dont tu sais que j’ai suivi son cours.",
+      "Tu m’appelles pour que je t’indique le formateur dont tu sais que j’en ai suivi le cours.",
+      "Tu m’appelles pour t’indiquer le formateur duquel j’ai suivi le cours, comme tu le sais."
+    ],
+    "correctIndex": 1,
+    "hint": "Vérifie d’abord le sujet de « indiquer » (« pour que je… »), puis élimine tout pléonasme avec « dont ».",
+    "explanation": "« Pour + infinitif » impose le même sujet que la principale (ce n’est pas toi qui t’indiques le nom) : il faut « pour que je t’indique ». De plus, « dont » remplace déjà « de ce formateur » : ajouter « son » (C) ou « en » (D) crée un pléonasme fautif. Seule B est correcte.",
+    "shortMethod": "Deux verbes à sujets différents exigent « pour que + subjonctif », et « dont » interdit « son » ou « en »."
+  },
+  {
+    "id": "TR-EXPR-129",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "variantGroup": "expr-corr-comparatif-meilleur",
+    "difficulty": 1,
+    "prompt": "Quelle formulation corrige le mieux la phrase : « Plus j’avançais dans ce roman et il devenait de mieux en mieux » ?",
+    "choices": [
+      "Plus j’avançais dans ce roman et il devenait mieux.",
+      "Plus j’avançais dans ce roman et il devenait plus bon.",
+      "Plus j’avançais dans ce roman et il était plus bon.",
+      "Plus j’avançais dans ce roman, plus il devenait mieux.",
+      "Plus j’avançais dans ce roman, meilleur il devenait."
+    ],
+    "correctIndex": 4,
+    "hint": "« Mieux » est un adverbe ; après le verbe d’état « devenir », il faut le comparatif de l’adjectif « bon ».",
+    "explanation": "Après le verbe d’état « devenir », on emploie l’adjectif comparatif « meilleur » (jamais « plus bon » ni l’adverbe « mieux »). La construction « Plus…, meilleur… » (E) est parfaitement correcte.",
+    "shortMethod": "Comparatif de l’adjectif « bon » = « meilleur » ; « mieux » est le comparatif de l’adverbe « bien »."
+  },
+  {
+    "id": "TR-EXPR-130",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "variantGroup": "expr-corr-chacun-accord",
+    "difficulty": 1,
+    "prompt": "Quelle phrase respecte les règles d’accord et de négation ?",
+    "choices": [
+      "Chacun des invités sont retournés à leur table après la fausse alerte.",
+      "Chacun des invités est retourné à leurs tables après la fausse alerte.",
+      "Chacun des invités est retourné à sa table après la fausse alerte.",
+      "Tous les invités sont retournés à leur table car c’était qu’une alerte.",
+      "Tous sont retournés à leurs tables car c’était qu’une fausse alerte."
+    ],
+    "correctIndex": 2,
+    "hint": "Avec « chacun des… », le verbe et le déterminant possessif s’accordent au singulier.",
+    "explanation": "« Chacun » impose le singulier pour le verbe (« est retourné ») et le possessif (« sa table ») : seule C est correcte. Les choix D et E omettent l’adverbe « ne » dans la locution restrictive « ne… que ».",
+    "shortMethod": "« Chacun des + pluriel » commande toujours un verbe au singulier et un possessif singulier."
+  },
+  {
+    "id": "TR-EXPR-131",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "variantGroup": "expr-corr-malgre",
+    "difficulty": 1,
+    "prompt": "Quelle fin de phrase est grammaticalement correcte après : « Elle gardait un studio près de la gare… » ?",
+    "choices": [
+      "malgré le loyer élevé de cette solution.",
+      "malgré que cette solution lui coûte cher.",
+      "malgré que cette solution lui coûte chère.",
+      "malgré l’occasion de ce loyer habituel.",
+      "malgré qu’elle paie un loyer très élevé."
+    ],
+    "correctIndex": 0,
+    "hint": "La préposition « malgré » s’emploie-t-elle devant une proposition introduite par « que » ?",
+    "explanation": "La préposition « malgré » se construit avec un groupe nominal (« malgré le loyer élevé… », A). L’emploi de « malgré que » suivi d’une subordonnée (B, C, E) est fautif (il faudrait « bien que »), et D n’a pas de sens cohérent.",
+    "shortMethod": "« Malgré » + nom ; pour introduire un verbe conjugué, employer « bien que » + subjonctif."
+  },
+  {
+    "id": "TR-EXPR-132",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-accords",
+    "variantGroup": "expr-corr-couleur-pronominal",
+    "difficulty": 2,
+    "prompt": "Quelle phrase ne contient aucune faute d’accord ni d’orthographe ?",
+    "choices": [
+      "Pour son voyage, elle s’est acheté des bottes noires et des gants marrons.",
+      "Pour son voyage, elle s’est achetée des bottes noires et des gants marron.",
+      "Pour son voyage, elle s’est acheté des bottes noires et des gants marron.",
+      "Pour son voyage, elle s’est achetés des bottes noires et des gants marron.",
+      "Pour son voyage, elle s’est acheté des bottes noire et des gants marrons."
+    ],
+    "correctIndex": 2,
+    "hint": "Vérifie l’accord du participe passé « acheté » (COD placé après) et l’invariabilité de l’adjectif de couleur « marron ».",
+    "explanation": "Dans « elle s’est acheté des bottes », « s’ » est COI (« elle a acheté à soi ») et le COD est placé après : « acheté » reste invariable. De plus, « marron » (issu d’un fruit) est invariable. Seule C respecte toutes les règles.",
+    "shortMethod": "Verbe pronominal à COD postposé ⇒ participe invariable ; adjectif de couleur issu d’un nom (marron, orange) ⇒ invariable."
+  },
+  {
+    "id": "TR-EXPR-133",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-precision",
+    "family": "expr-syntaxe-construction",
+    "variantGroup": "expr-corr-coherence-pronom",
+    "difficulty": 2,
+    "prompt": "Quelle proposition corrige toutes les fautes de registre, d’orthographe et d’accord ?",
+    "choices": [
+      "Au lieu de cette rivalité fatiguante, pensez-vous pas qu’on serait plus habile de s’associer ?",
+      "Au lieu de cette rivalité fatigante, ne pensez-vous pas que nous serions plus habiles de nous associer ?",
+      "Au lieu de cette rivalitée fatigante, ne pensez-vous pas que nous serions plus habiles de s’associer ?",
+      "Au lieu de cette rivalité fatiguante, ne pensez-vous pas que nous serions plus habiles de nous associer ?",
+      "Au lieu de cette rivalité fatigante, ne pensez-vous pas qu’on serait plus habiles de nous associer ?"
+    ],
+    "correctIndex": 1,
+    "hint": "Distigue l’adjectif « fatigante » (sans u) du participe présent, et contrôle la cohérence « nous… nous associer ».",
+    "explanation": "L’adjectif verbal s’écrit « fatigante » (sans u, contrairement au participe présent « fatiguant »). La négation exige « ne pensez-vous pas », et le sujet « nous » entraîne le réfléchi « nous associer » (B).",
+    "shortMethod": "Adjectif verbal « fatigant(e) » sans u ; maintenir l’accord du pronom réfléchi avec le sujet (« nous… nous »)."
+  },
+  {
+    "id": "TR-EXPR-134",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "variantGroup": "expr-coh-paradoxe",
+    "difficulty": 1,
+    "prompt": "Complétez avec l’exclamation la plus cohérente : « Les chaînes qui fabriquent la notoriété d’une compétition doivent verser des montants considérables pour obtenir le droit de la diffuser. … ! »",
+    "choices": [
+      "Quelle sagesse",
+      "Quelle dérision",
+      "Quelle surprise",
+      "Quel paradoxe",
+      "Quel contraste"
+    ],
+    "correctIndex": 3,
+    "hint": "Quelle figure désigne une situation contraire à la logique attendue ?",
+    "explanation": "Payer très cher pour diffuser un événement dont on crée soi-même la valeur relève d’une contradiction logique apparente : c’est un paradoxe (D).",
+    "shortMethod": "Situer le rapport logique exact de la phrase : une contradiction interne appelle « paradoxe »."
+  },
+  {
+    "id": "TR-EXPR-135",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "variantGroup": "expr-coh-invitation",
+    "difficulty": 1,
+    "prompt": "Complétez avec le nom le plus juste : « “Rejoignez notre plateforme d’achats groupés, proposent les industriels locaux aux artisans : vous réduirez vos coûts logistiques.” Pour l’heure, … reste peu suivie. »",
+    "choices": [
+      "cette invocation",
+      "cette convocation",
+      "cette invitation",
+      "cette interpellation",
+      "cette réclamation"
+    ],
+    "correctIndex": 2,
+    "hint": "Le verbe introducteur « proposent » exclut toute idée d’ordre ou de plainte.",
+    "explanation": "Les industriels formulent une proposition ouverte (« proposent »), ce qui correspond exactement à « cette invitation » (C). « Convocation » implique une obligation et « réclamation » une plainte.",
+    "shortMethod": "La reprise nominale doit correspondre au verbe de parole de la phrase précédente (« proposer » → « invitation »)."
+  },
+  {
+    "id": "TR-EXPR-136",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "variantGroup": "expr-coh-antonyme-contextuel",
+    "difficulty": 1,
+    "prompt": "Complétez le plus logiquement la phrase : « Dans le débat éducatif, on reproche parfois à l’émulation d’être incompatible avec … »",
+    "choices": [
+      "le libéralisme.",
+      "le corporatisme.",
+      "la sélection.",
+      "la concurrence.",
+      "la solidarité."
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche la valeur qui est habituellement opposée à l’émulation ou à la compétition.",
+    "explanation": "L’émulation (rivalité stimulante) est souvent opposée à la solidarité (entraide collective, E). Les choix C et D vont au contraire dans le même sens que l’émulation.",
+    "shortMethod": "Avec « incompatible avec », chercher la notion qui s’oppose directement au terme sujet."
+  },
+  {
+    "id": "TR-EXPR-137",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-suite-discours",
+    "variantGroup": "expr-coh-extrapole",
+    "difficulty": 2,
+    "prompt": "Complétez avec le verbe le plus précis : « Plusieurs centres commerciaux ouverts en périphérie ont enregistré moitié moins de visiteurs que prévu : les études préalables avaient … des chiffres issus d’autres pays aux habitudes très différentes. »",
+    "choices": [
+      "abandonné",
+      "extrapolé",
+      "sous-estimé",
+      "dissimulé",
+      "contredit"
+    ],
+    "correctIndex": 1,
+    "hint": "Quel verbe signifie étendre abusivement des données d’un contexte à un autre ?",
+    "explanation": "« Extrapoler » (B) signifie étendre des données ou tendances observées dans un cadre à un autre contexte, ce qui explique ici l’erreur de prévision par excès.",
+    "shortMethod": "Transposer des ratios d’un contexte A vers un contexte B différent = « extrapoler »."
+  },
+  {
+    "id": "TR-EXPR-138",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "variantGroup": "expr-coh-connecteur-consequence",
+    "difficulty": 2,
+    "prompt": "Complétez avec le connecteur le plus cohérent : « Beaucoup d’internautes croient que seuls les novices tombent dans les pièges d’hameçonnage. …, lorsqu’un message frauduleux imite parfaitement leur banque, ils baissent la garde et se font piéger. »",
+    "choices": [
+      "Moyennant quoi",
+      "En contrepartie",
+      "Par opposition",
+      "Sans compter",
+      "Nonobstant cela"
+    ],
+    "correctIndex": 0,
+    "hint": "La seconde phrase est la conséquence directe de la croyance décrite dans la première.",
+    "explanation": "La fausse confiance décrite dans la première phrase entraîne directement le comportement de la seconde : il faut un connecteur de conséquence (« Moyennant quoi », A). Les choix C, D et E marquent une opposition ou une concession.",
+    "shortMethod": "Déterminer d’abord la relation logique (cause, conséquence, opposition) avant de tester les connecteurs."
+  },
+  {
+    "id": "TR-EXPR-139",
+    "pool": "training",
+    "subtest": "expression",
+    "skillId": "expr-coherence",
+    "family": "expr-connecteurs",
+    "variantGroup": "expr-coh-connecteur-opposition",
+    "difficulty": 2,
+    "prompt": "Complétez avec le connecteur le plus juste : « Les ventes de vélos électriques ont bondi de 30 % en ville cette année. …, la fréquentation des parkings automobiles du centre a reculé d’un cinquième. »",
+    "choices": [
+      "Par conséquent",
+      "En revanche",
+      "De surcroît",
+      "Par ailleurs",
+      "Autrement dit"
+    ],
+    "correctIndex": 1,
+    "hint": "Observe les deux mouvements : une forte hausse d’un côté, un recul de l’autre.",
+    "explanation": "Les deux phrases mettent en contraste deux évolutions de sens contraires (hausse vs recul) : « En revanche » (B) marque précisément cette opposition symétrique.",
+    "shortMethod": "Deux évolutions en sens inverse (hausse / baisse) s’articulent avec un connecteur de contraste (« En revanche »)."
   }
 ]

@@ -2542,5 +2542,530 @@
         "explanation": "50 % est la nouvelle part de la gamme Alpha en 2025, pas le taux d’augmentation de cette part entre 2024 et 2025."
       }
     ]
+  },
+  {
+    "id": "TR-CALC-122",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-nombres",
+    "variantGroup": "calc-consecutifs-somme",
+    "difficulty": 1,
+    "prompt": "La somme de trois entiers naturels consécutifs vaut 219. Quelle est la valeur du plus grand de ces trois entiers ?",
+    "choices": [
+      "71",
+      "72",
+      "74",
+      "75",
+      "76"
+    ],
+    "correctIndex": 2,
+    "hint": "Divise la somme par 3 pour trouver immédiatement l’entier du milieu.",
+    "explanation": "La moyenne de trois entiers consécutifs est l’entier central : 219 ÷ 3 = 73. Les trois nombres sont donc 72, 73 et 74. Le plus grand vaut 74.",
+    "shortMethod": "Entier central = S ÷ 3, puis +1 pour obtenir le plus grand."
+  },
+  {
+    "id": "TR-CALC-123",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-geometrie",
+    "family": "calc-aires-perimetres",
+    "variantGroup": "calc-rect-variations",
+    "difficulty": 3,
+    "prompt": "Un bassin rectangulaire conserve exactement la même aire si on augmente sa longueur de 6 m et qu’on réduit sa largeur de 4 m. En revanche, si on augmente sa longueur de 15 m et qu’on réduit sa largeur de 9 m, son aire augmente de 45 m². Quelle est la largeur initiale de ce bassin ?",
+    "choices": [
+      "64 m",
+      "72 m",
+      "78 m",
+      "84 m",
+      "90 m"
+    ],
+    "correctIndex": 3,
+    "hint": "Développe les deux équations d’aire : le terme L × l disparaît dans chacune.",
+    "explanation": "Soit L la longueur et l la largeur. D’abord (L + 6)(l − 4) = L·l donne −4L + 6l = 24, soit −2L + 3l = 12. Ensuite (L + 15)(l − 9) = L·l + 45 donne −9L + 15l = 180, soit −3L + 5l = 60. En multipliant la première par 3 (−6L + 9l = 36) et la seconde par 2 (−6L + 10l = 120), on obtient par soustraction l = 84 m.",
+    "shortMethod": "Développer (L + a)(l − b) = L·l pour éliminer le produit L·l et obtenir un système linéaire."
+  },
+  {
+    "id": "TR-CALC-124",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-abonnement-seuil",
+    "difficulty": 1,
+    "prompt": "Une salle de cinéma propose deux formules : 12 € la séance au tarif plein, ou une carte annuelle à 36 € ramenant la séance à 7 €. À partir de combien de séances la carte annuelle devient-elle strictement plus avantageuse ?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctIndex": 2,
+    "hint": "Calcule l’économie réalisée à chaque séance, puis divise le prix de la carte par cette économie.",
+    "explanation": "Chaque séance avec la carte fait économiser 12 − 7 = 5 €. Pour amortir les 36 € de la carte, il faut 36 ÷ 5 = 7,2 séances. La formule avec carte devient donc strictement plus avantageuse dès la 8e séance.",
+    "shortMethod": "Seuil = prix de l’abonnement ÷ économie par séance, arrondi à l’entier strictement supérieur."
+  },
+  {
+    "id": "TR-CALC-125",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-moyennes",
+    "variantGroup": "calc-moyenne-ponderee-seuil",
+    "difficulty": 2,
+    "prompt": "Un examen comporte un écrit de coefficient 4 et un oral de coefficient 3, tous deux notés sur 20. Pour être reçu, il faut obtenir une moyenne de 13 sur 20. Après avoir eu 11,5 à l’écrit, quelle note minimale un candidat doit-il obtenir à l’oral ?",
+    "choices": [
+      "14",
+      "14,5",
+      "15",
+      "15,5",
+      "16"
+    ],
+    "correctIndex": 2,
+    "hint": "Raisonne sur les points d’écart par rapport à la moyenne visée (13).",
+    "explanation": "Il faut 7 × 13 = 91 points au total. L’écrit rapporte 4 × 11,5 = 46 points. Il manque 91 − 46 = 45 points sur un coefficient 3, soit 45 ÷ 3 = 15 sur 20.",
+    "shortMethod": "Total requis = moyenne × somme des coefficients ; retrancher les points déjà acquis."
+  },
+  {
+    "id": "TR-CALC-126",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-identite-remarquable",
+    "difficulty": 2,
+    "prompt": "Deux nombres positifs x et y vérifient x² + y² = 169 et x · y = 60. Que vaut x + y ?",
+    "choices": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "correctIndex": 2,
+    "hint": "Développe (x + y)² pour faire apparaître x² + y² et 2xy.",
+    "explanation": "On a (x + y)² = x² + y² + 2xy = 169 + 2 × 60 = 289. Comme x et y sont positifs, x + y = √289 = 17.",
+    "shortMethod": "Utiliser (x + y)² = (x² + y²) + 2xy sans chercher x et y séparément."
+  },
+  {
+    "id": "TR-CALC-127",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-vitesses-debits",
+    "variantGroup": "calc-train-deux-vitesses",
+    "difficulty": 2,
+    "prompt": "Un train quitte une gare à 21 h 30 pour parcourir 540 km. Il effectue le premier tiers du trajet à 90 km/h, puis le reste à 120 km/h. À quelle heure arrive-t-il à destination ?",
+    "choices": [
+      "2 h 15",
+      "2 h 30",
+      "2 h 45",
+      "3 h 00",
+      "3 h 15"
+    ],
+    "correctIndex": 1,
+    "hint": "Calcule séparément la durée de chaque tronçon en heures.",
+    "explanation": "Le premier tiers mesure 540 ÷ 3 = 180 km, parcourus à 90 km/h en 2 h. Les deux tiers restants mesurent 360 km, parcourus à 120 km/h en 3 h. Le trajet dure 5 h : 21 h 30 + 5 h = 2 h 30.",
+    "shortMethod": "Additionner les durées t₁ = d₁/v₁ et t₂ = d₂/v₂ avant d’ajouter à l’heure de départ."
+  },
+  {
+    "id": "TR-CALC-128",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-prix-initial",
+    "variantGroup": "calc-remise-inverse",
+    "difficulty": 1,
+    "prompt": "Après une remise de 22 %, une veste est vendue 117 €. Quel était son prix avant la remise ?",
+    "choices": [
+      "142 €",
+      "145 €",
+      "148 €",
+      "150 €",
+      "154 €"
+    ],
+    "correctIndex": 3,
+    "hint": "Un prix réduit de 22 % représente 78 % du prix de départ.",
+    "explanation": "Une baisse de 22 % correspond au coefficient 1 − 0,22 = 0,78. Le prix initial vaut donc 117 ÷ 0,78 = 150 €.",
+    "shortMethod": "Diviser le prix soldé par (1 − taux de remise)."
+  },
+  {
+    "id": "TR-CALC-129",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-transfert-ratio",
+    "difficulty": 2,
+    "prompt": "Nora possède 4 fois plus de timbres que Rémi. Si Nora donnait 8 timbres à Rémi, elle n’en aurait plus que 2 fois plus que lui. Combien de timbres Nora possède-t-elle actuellement ?",
+    "choices": [
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+    ],
+    "correctIndex": 1,
+    "hint": "Exprime le nombre de timbres de chacun en fonction de celui de Rémi avant et après le don.",
+    "explanation": "Soit R le nombre de timbres de Rémi ; Nora en possède 4R. Après le don de 8 timbres, on a 4R − 8 = 2(R + 8), soit 4R − 8 = 2R + 16, donc 2R = 24 et R = 12. Nora possède donc 4 × 12 = 48 timbres.",
+    "shortMethod": "Ne pas oublier de retrancher le don au donneur ET de l’ajouter au receveur."
+  },
+  {
+    "id": "TR-CALC-130",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-ratio-partage",
+    "variantGroup": "calc-rapport-algebrique",
+    "difficulty": 2,
+    "prompt": "Si u est égal au cinquième de (u − v), avec u ≠ 0, quelle est la valeur de v / u ?",
+    "choices": [
+      "−5",
+      "−4",
+      "−3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiplie les deux membres par 5 puis isole v en fonction de u.",
+    "explanation": "L’égalité u = (u − v) / 5 équivaut à 5u = u − v, soit v = −4u. En divisant par u (non nul), on obtient v / u = −4.",
+    "shortMethod": "Chasser le dénominateur, exprimer v en fonction de u, puis former le quotient v / u."
+  },
+  {
+    "id": "TR-CALC-131",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-proportion-base",
+    "variantGroup": "calc-remise-nette-cotisation",
+    "difficulty": 2,
+    "prompt": "Une librairie accorde 5 % de remise aux membres de son club, dont l’adhésion coûte 30 €. Un client adhère au club et achète pour 1 500 € de livres dans l’année. Quelle est sa réduction nette réelle, cotisation comprise ?",
+    "choices": [
+      "2 %",
+      "2,5 %",
+      "3 %",
+      "3,5 %",
+      "4 %"
+    ],
+    "correctIndex": 2,
+    "hint": "Calcule l’économie brute en euros, retranche la cotisation, puis rapporte le gain net à 1 500 €.",
+    "explanation": "La remise brute vaut 5 % de 1 500 €, soit 75 €. Après déduction des 30 € d’adhésion, l’économie nette est de 45 €, ce qui représente 45 / 1 500 = 3 %.",
+    "shortMethod": "Taux net = (remise brute − cotisation) ÷ montant total des achats."
+  },
+  {
+    "id": "TR-CALC-132",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-systeme-prix-kg",
+    "difficulty": 2,
+    "prompt": "Sur un marché, 3 kg de pommes et 4 kg de poires coûtent 23 €, tandis que 2 kg de pommes et 5 kg de poires coûtent 22,80 €. Quel est le prix d’un kilogramme de poires ?",
+    "choices": [
+      "3,10 €",
+      "3,20 €",
+      "3,40 €",
+      "3,60 €",
+      "3,80 €"
+    ],
+    "correctIndex": 1,
+    "hint": "Élimine le prix des pommes en multipliant la première équation par 2 et la seconde par 3.",
+    "explanation": "Soit x le prix d’1 kg de pommes et y celui d’1 kg de poires. On a 3x + 4y = 23 et 2x + 5y = 22,80. En formant 3(2x + 5y) − 2(3x + 4y) = 68,40 − 46, on obtient 7y = 22,40, d’où y = 3,20 €.",
+    "shortMethod": "Égaliser le coefficient de l’inconnue non demandée pour isoler directement la bonne."
+  },
+  {
+    "id": "TR-CALC-133",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-nombres",
+    "variantGroup": "calc-fractions-budget-reste",
+    "difficulty": 1,
+    "prompt": "Pour un séjour, Camille consacre un tiers de son budget au transport et deux cinquièmes à l’hébergement. Il lui reste exactement 360 € pour ses autres dépenses. Quel était son budget total ?",
+    "choices": [
+      "1 200 €",
+      "1 280 €",
+      "1 350 €",
+      "1 440 €",
+      "1 500 €"
+    ],
+    "correctIndex": 2,
+    "hint": "Mets les deux fractions sur le même dénominateur (15) pour connaître la fraction restante.",
+    "explanation": "La part déjà engagée vaut 1/3 + 2/5 = 5/15 + 6/15 = 11/15. Il reste donc 4/15 du budget, qui valent 360 €. Le budget total est 360 × 15 ÷ 4 = 1 350 €.",
+    "shortMethod": "Calculer la fraction restante, puis diviser le reste en euros par cette fraction."
+  },
+  {
+    "id": "TR-CALC-134",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-lots-benefice",
+    "difficulty": 3,
+    "prompt": "Un négociant achète un stock de café pour 12 000 € et le répartit en sacs identiques. Il vend chaque sac 720 € et réalise un bénéfice total exactement égal au prix d’achat de 4 sacs. En combien de sacs le stock a-t-il été réparti ?",
+    "choices": [
+      "18",
+      "20",
+      "22",
+      "24",
+      "25"
+    ],
+    "correctIndex": 1,
+    "hint": "Exprime le prix d’achat d’un sac (12 000 / n) puis écris que recette − coût = 4 × coût unitaire.",
+    "explanation": "Soit n le nombre de sacs. Le prix de revient d’un sac vaut 12 000 / n. Le bénéfice vaut 720n − 12 000 = 4 × (12 000 / n). En multipliant par n et en divisant par 240, on obtient 3n² − 50n − 200 = 0, soit (n − 20)(3n + 10) = 0. Donc n = 20 sacs.",
+    "shortMethod": "Poser n le nombre de lots et vérifier rapidement les choix dans l’équation 720n − 12 000 = 48 000 / n."
+  },
+  {
+    "id": "TR-CALC-135",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-nombres",
+    "variantGroup": "calc-puissances-simplification",
+    "difficulty": 2,
+    "prompt": "Quelle est la valeur de l’expression (9³ − 3²) / 3² ?",
+    "choices": [
+      "80",
+      "242",
+      "81",
+      "728",
+      "26"
+    ],
+    "correctIndex": 0,
+    "hint": "Écris 9 comme une puissance de 3 avant de simplifier la fraction.",
+    "explanation": "Comme 9 = 3², on a 9³ = (3²)³ = 3⁶. La fraction devient (3⁶ − 3²) / 3² = 3⁴ − 1 = 81 − 1 = 80.",
+    "shortMethod": "Convertir toutes les bases en une même base première avant de factoriser ou simplifier."
+  },
+  {
+    "id": "TR-CALC-136",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-moyennes",
+    "variantGroup": "calc-moyenne-deux-groupes",
+    "difficulty": 1,
+    "prompt": "Dans un atelier, 40 candidats passent un test pratique. Les 16 candidats du matin obtiennent une moyenne de 12 et les 24 candidats de l’après-midi une moyenne de 14,5. Quelle est la moyenne générale des 40 candidats ?",
+    "choices": [
+      "13,25",
+      "13,4",
+      "13,5",
+      "13,6",
+      "13,75"
+    ],
+    "correctIndex": 2,
+    "hint": "Les effectifs 16 et 24 sont dans le rapport 2 pour 3 : tu peux pondérer directement par 2 et 3.",
+    "explanation": "Les effectifs 16 et 24 représentent 2/5 et 3/5 du total. La moyenne vaut (2 × 12 + 3 × 14,5) ÷ 5 = (24 + 43,5) ÷ 5 = 67,5 ÷ 5 = 13,5.",
+    "shortMethod": "Simplifier les effectifs par leur PGCD (ici 8) allège immédiatement le calcul de la moyenne pondérée."
+  },
+  {
+    "id": "TR-CALC-137",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-denombrement",
+    "variantGroup": "calc-bureau-arrangements",
+    "difficulty": 2,
+    "prompt": "De combien de façons une association de 10 membres peut-elle élire un bureau composé d’un président, d’un trésorier et d’un secrétaire (les trois postes étant distincts et non cumulables) ?",
+    "choices": [
+      "120",
+      "360",
+      "640",
+      "720",
+      "1 000"
+    ],
+    "correctIndex": 3,
+    "hint": "Les rôles sont distincts : l’ordre compte, il s’agit donc d’arrangements sans répétition.",
+    "explanation": "Il y a 10 choix pour le président, puis 9 pour le trésorier, puis 8 pour le secrétaire : 10 × 9 × 8 = 720 bureaux possibles.",
+    "shortMethod": "Postes distincts sans cumul → multiplier les choix décroissants : n × (n − 1) × (n − 2)."
+  },
+  {
+    "id": "TR-CALC-138",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-denombrement",
+    "variantGroup": "calc-poignees-mains",
+    "difficulty": 2,
+    "prompt": "Lors d’un séminaire, chaque participant serre exactement une fois la main à tous les autres. On compte au total 91 poignées de main. Combien de participants assistent à ce séminaire ?",
+    "choices": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correctIndex": 2,
+    "hint": "Le nombre de paires parmi n personnes vaut n(n − 1) / 2.",
+    "explanation": "On résout n(n − 1) / 2 = 91, soit n(n − 1) = 182. Comme 14 × 13 = 182, il y a 14 participants.",
+    "shortMethod": "Doubler le nombre de poignées de main puis chercher deux entiers consécutifs dont c’est le produit."
+  },
+  {
+    "id": "TR-CALC-139",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-identite-brahmagupta",
+    "difficulty": 3,
+    "prompt": "Sachant que a² + b² = 4 et c² + d² = 9, quelle est la valeur de (ac + bd)² + (ad − bc)² ?",
+    "choices": [
+      "13",
+      "25",
+      "32",
+      "36",
+      "81"
+    ],
+    "correctIndex": 3,
+    "hint": "Développe les deux carrés : les doubles produits s’annulent exactement.",
+    "explanation": "En développant, (ac + bd)² + (ad − bc)² = a²c² + 2abcd + b²d² + a²d² − 2abcd + b²c² = (a² + b²)(c² + d²) = 4 × 9 = 36.",
+    "shortMethod": "Identité remarquable : (ac + bd)² + (ad − bc)² = (a² + b²)(c² + d²)."
+  },
+  {
+    "id": "TR-CALC-140",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-prix-initial",
+    "variantGroup": "calc-revente-deux-pertes",
+    "difficulty": 2,
+    "prompt": "Un brocanteur achète deux tableaux au même prix. Il revend le premier avec 15 % de perte et le second avec 35 % de perte. Les deux ventes lui rapportent au total 450 €. Quel était le prix d’achat d’un tableau ?",
+    "choices": [
+      "250 €",
+      "280 €",
+      "300 €",
+      "320 €",
+      "360 €"
+    ],
+    "correctIndex": 2,
+    "hint": "Additionne les deux coefficients de revente appliqués au même prix d’achat P.",
+    "explanation": "Soit P le prix d’achat d’un tableau. Le premier est vendu 0,85P et le second 0,65P. La recette totale vaut (0,85 + 0,65)P = 1,50P = 450 €, d’où P = 450 ÷ 1,5 = 300 €.",
+    "shortMethod": "Additionner les coefficients multiplicateurs quand ils portent sur une même base P."
+  },
+  {
+    "id": "TR-CALC-141",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-geometrie",
+    "family": "calc-aires-perimetres",
+    "variantGroup": "calc-pythagore-demi-disques",
+    "difficulty": 2,
+    "prompt": "Soit un triangle EFG rectangle en E. On construit extérieurement trois demi-disques de diamètres [FG], [EF] et [EG], d’aires respectives A₁, A₂ et A₃. Si A₂ = 18 cm² et A₃ = 32 cm², que vaut A₁ ?",
+    "choices": [
+      "25 cm²",
+      "40 cm²",
+      "50 cm²",
+      "54 cm²",
+      "64 cm²"
+    ],
+    "correctIndex": 2,
+    "hint": "L’aire d’un demi-disque est proportionnelle au carré de son diamètre.",
+    "explanation": "L’aire d’un demi-disque de diamètre d vaut (π/8)d². D’après Pythagore, FG² = EF² + EG², donc A₁ = A₂ + A₃ = 18 + 32 = 50 cm².",
+    "shortMethod": "Des figures semblables bâties sur les côtés d’un triangle rectangle vérifient toujours Aire(hypoténuse) = somme des deux autres aires."
+  },
+  {
+    "id": "TR-CALC-142",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-pourcentages-successifs",
+    "family": "calc-variations-successives",
+    "variantGroup": "calc-interets-composes-seuil",
+    "difficulty": 2,
+    "prompt": "Un capital est placé à intérêts composés au taux annuel de 20 %. Au bout de combien d’années entières les intérêts cumulés dépassent-ils pour la première fois le capital initial ?",
+    "choices": [
+      "3 ans",
+      "4 ans",
+      "5 ans",
+      "6 ans",
+      "7 ans"
+    ],
+    "correctIndex": 1,
+    "hint": "Les intérêts dépassent le capital dès que le capital final dépasse le double du capital de départ (1,2ⁿ > 2).",
+    "explanation": "On cherche le plus petit entier n tel que 1,2ⁿ > 2. On calcule 1,2¹ = 1,2 ; 1,2² = 1,44 ; 1,2³ = 1,728 ; 1,2⁴ = 2,0736 > 2. Il faut donc 4 années entières.",
+    "shortMethod": "Intérêts > capital ⇔ coefficient cumulé (1 + t)ⁿ > 2."
+  },
+  {
+    "id": "TR-CALC-143",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-recurrence-arriere",
+    "difficulty": 3,
+    "prompt": "Un tonneau de cidre est entièrement vidé en 5 tirages successifs. À chaque tirage, on prélève la moitié du contenu restant plus 0,5 litre. Quelle quantité initiale de cidre contenait le tonneau ?",
+    "choices": [
+      "29 L",
+      "30 L",
+      "31 L",
+      "32 L",
+      "33 L"
+    ],
+    "correctIndex": 2,
+    "hint": "Remonte depuis la fin (0 L après le 5e tirage) en appliquant l’opération inverse : +0,5 puis ×2.",
+    "explanation": "En remontant à rebours depuis 0 L : avant le 5e tirage il y avait (0 + 0,5) × 2 = 1 L ; avant le 4e : (1 + 0,5) × 2 = 3 L ; avant le 3e : 7 L ; avant le 2e : 15 L ; avant le 1er : (15 + 0,5) × 2 = 31 L.",
+    "shortMethod": "Remonter depuis le reste final (0) par la règle inverse r → 2(r + 0,5) donne 2⁵ − 1 = 31 L."
+  },
+  {
+    "id": "TR-CALC-144",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-empilement-deux-tailles",
+    "difficulty": 1,
+    "prompt": "Une pile de 28 caisses mesure exactement 71 dm de hauteur. Certaines caisses ont une hauteur de 3 dm et les autres de 2 dm. Combien la pile compte-t-elle de caisses de 2 dm ?",
+    "choices": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "correctIndex": 2,
+    "hint": "Suppose d’abord que les 28 caisses mesurent toutes 3 dm, puis compare à 71 dm.",
+    "explanation": "Si les 28 caisses mesuraient toutes 3 dm, la pile atteindrait 28 × 3 = 84 dm. Chaque remplacement d’une caisse de 3 dm par une caisse de 2 dm réduit la hauteur de 1 dm. Pour combler l’écart de 84 − 71 = 13 dm, il faut exactement 13 caisses de 2 dm.",
+    "shortMethod": "Méthode de la fausse supposition : (28 × 3 − 71) ÷ (3 − 2) = 13."
+  },
+  {
+    "id": "TR-CALC-145",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-arithmetique",
+    "family": "calc-nombres",
+    "variantGroup": "calc-produit-minimal-relatifs",
+    "difficulty": 1,
+    "prompt": "Léo choisit trois nombres distincts parmi −6 ; −4 ; −1 ; 2 ; 5 et 7, puis les multiplie entre eux. Quel est le plus petit résultat qu’il peut obtenir ?",
+    "choices": [
+      "−210",
+      "−168",
+      "−140",
+      "−84",
+      "−24"
+    ],
+    "correctIndex": 0,
+    "hint": "Pour obtenir un produit négatif minimal, il faut un nombre impair de facteurs négatifs et la plus grande valeur absolue possible.",
+    "explanation": "Le produit doit être négatif (1 ou 3 facteurs négatifs) et de valeur absolue maximale. Avec 1 facteur négatif et 2 positifs : (−6) × 5 × 7 = −210. Avec 3 facteurs négatifs : (−6) × (−4) × (−1) = −24. Le minimum est donc −210.",
+    "shortMethod": "Prendre le plus grand négatif en valeur absolue multiplié par les deux plus grands positifs (ou vérifier le produit des 3 négatifs)."
+  },
+  {
+    "id": "TR-CALC-146",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-equations-vitesses",
+    "family": "calc-mise-en-equation",
+    "variantGroup": "calc-addition-deficit-excedent",
+    "difficulty": 2,
+    "prompt": "Un groupe d’amis partage équitablement une facture. Si chacun verse 22 €, il manque 13 €. Si chacun verse 27 €, il y a 22 € en trop. Combien d’amis composent ce groupe ?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 2,
+    "hint": "Ajoute le manque et l’excédent pour trouver la somme supplémentaire totale versée entre les deux essais.",
+    "explanation": "En passant de 22 € à 27 € par personne (+5 € chacun), la cagnotte passe d’un déficit de 13 € à un excédent de 22 €, soit un écart total de 13 + 22 = 35 €. Il y a donc 35 ÷ 5 = 7 amis.",
+    "shortMethod": "Nombre de personnes = (manque + excédent) ÷ écart de cotisation individuelle."
   }
 ]

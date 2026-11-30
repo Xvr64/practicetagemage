@@ -4728,5 +4728,631 @@
         "explanation": "La réduction de l’asymétrie d’information est précisément le mécanisme qui produit l’effet stabilisateur, pas la condition qui y met fin."
       }
     ]
+  },
+  {
+    "id": "TR-COMP-162",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-biolum-1",
+    "difficulty": 1,
+    "passageId": "PASS-TR-41",
+    "prompt": "Quel avantage technique distingue la bioluminescence de la fluorescence classique selon le texte ?",
+    "choices": [
+      "Elle conserve une activité constante à toutes les températures.",
+      "Elle évite tout éclairage laser et réduit le bruit de fond.",
+      "Elle produit une lumière plus vive dans les organes profonds.",
+      "Elle fonctionne sans enzyme grâce à une simple exposition thermique.",
+      "Elle remplace durablement les examens d’IRM dans les hôpitaux."
+    ],
+    "correctIndex": 1,
+    "hint": "Relis le début du deuxième paragraphe où les deux techniques sont comparées.",
+    "shortMethod": "Comparer directement les deux procédés dans la phrase exacte qui oppose bioluminescence et fluorescence.",
+    "passageEvidence": "« Contrairement à la fluorescence classique, qui exige d’éclairer un échantillon avec un laser » ; « la bioluminescence fonctionne sans source lumineuse externe » ; « le bruit de fond reste quasiment nul »",
+    "explanation": "Le deuxième paragraphe oppose explicitement les deux techniques : contrairement à la fluorescence qui nécessite un laser, la bioluminescence fonctionne sans source lumineuse externe et présente un bruit de fond quasiment nul. Les autres choix contredisent le texte (le signal est faible, les enzymes naturelles résistent mal à la chaleur corporelle, et la technique ne remplace pas l’IRM).",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contresens sur l’intensité",
+        "explanation": "Le texte indique au contraire que « le signal émis est faible » et que la méthode ne convient pas aux organes profonds."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Affirmation contredite",
+        "explanation": "Le dernier paragraphe précise explicitement qu’« elle ne remplacera ni l’IRM ni le scanner »."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-163",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-biolum-2",
+    "difficulty": 2,
+    "passageId": "PASS-TR-41",
+    "prompt": "Parmi les affirmations suivantes sur les luciférases modifiées, lesquelles figurent dans le texte ?\n1) Elles restent stables à la température du corps humain.\n2) Elles émettent dans le proche infrarouge.\n3) Elles permettent déjà de remplacer les scanners thoraciques.",
+    "choices": [
+      "Seulement 1 et 3.",
+      "Toutes les trois.",
+      "Aucune des trois.",
+      "Seulement 1 et 2.",
+      "Seulement 2 et 3."
+    ],
+    "correctIndex": 3,
+    "hint": "Vérifie chacune des trois propositions séparément dans les paragraphes 3 et 4.",
+    "shortMethod": "Dans une question 1/2/3, valide chaque énoncé mot à mot dans le texte avant de combiner.",
+    "passageEvidence": "« capables de rester stables à trente-sept degrés et d’émettre dans le proche infrarouge » ; « elle ne remplacera ni l’IRM ni le scanner »",
+    "explanation": "Les affirmations 1 et 2 sont explicitement présentes au troisième paragraphe (stabilité à trente-sept degrés et émission dans le proche infrarouge). En revanche, l’affirmation 3 est directement démentie par le dernier paragraphe : la technique ne remplace ni l’IRM ni le scanner.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Oubli de la négation finale",
+        "explanation": "L’affirmation 3 est contredite au dernier paragraphe, où l’auteur exclut le remplacement du scanner."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-164",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-role-exemple",
+    "variantGroup": "comp-ann-biolum-3",
+    "difficulty": 2,
+    "passageId": "PASS-TR-41",
+    "prompt": "Pourquoi l’auteur mentionne-t-il l’échographie à la fin du texte ?",
+    "choices": [
+      "Pour montrer que la bioluminescence complétera les outils existants.",
+      "Pour rappeler que l’échographie a fini par supplanter la radiographie.",
+      "Pour souligner que les hôpitaux rejettent toute innovation biologique.",
+      "Pour illustrer le coût élevé des nouveaux équipements d’imagerie.",
+      "Pour prouver que les ondes lumineuses valent les ultrasons médicaux."
+    ],
+    "correctIndex": 0,
+    "hint": "Lis la phrase entière qui introduit la comparaison avec l’échographie.",
+    "shortMethod": "Un exemple sert toujours l’idée exprimée juste avant lui dans le même paragraphe.",
+    "passageEvidence": "« Elle s’inscrit plutôt comme un procédé complémentaire, appelé à coexister avec les méthodes établies, à l’image de l’échographie lorsqu’elle fut introduite aux côtés de la radiographie. »",
+    "explanation": "La comparaison avec l’échographie introduite aux côtés de la radiographie illustre directement l’idée qui la précède : la bioluminescence est un procédé complémentaire appelé à coexister avec les méthodes établies, et non à les éliminer.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Inversion du sens de l’exemple",
+        "explanation": "L’auteur cite l’échographie comme méthode ayant coexisté avec la radiographie, pas comme un substitut qui l’aurait remplacée."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-165",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-point-de-vue",
+    "variantGroup": "comp-ann-biolum-4",
+    "difficulty": 2,
+    "passageId": "PASS-TR-41",
+    "prompt": "Quelle posture les chercheurs adoptent-ils face à l’avenir de cette technique ?",
+    "choices": [
+      "Une méfiance générale envers les modifications de bio-ingénierie.",
+      "Une indifférence prudente tant que le milieu marin reste instable.",
+      "Une approche mesurée qui reconnaît ses atouts et ses limites.",
+      "Un enthousiasme absolu visant à abandonner l’imagerie actuelle.",
+      "Un scepticisme marqué face au manque de fiabilité des essais."
+    ],
+    "correctIndex": 2,
+    "hint": "Observe comment le dernier paragraphe nuance les promesses présentées plus haut.",
+    "shortMethod": "La posture décrite dans un texte scientifique se repère aux verbes de nuance et aux restrictions explicites.",
+    "passageEvidence": "« Les chercheurs se gardent néanmoins de présenter cette technique comme un substitut universel à l’imagerie hospitalière actuelle. »",
+    "explanation": "Les chercheurs soulignent les progrès réels (stabilité, suivi sans radioactivité), tout en se gardant de présenter le procédé comme un substitut universel : c’est une position mesurée, attentive aux atouts comme aux limites.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Exagération de la thèse",
+        "explanation": "Le texte précise explicitement que les chercheurs refusent de parler de substitut universel."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-166",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-inference",
+    "variantGroup": "comp-ann-biolum-5",
+    "difficulty": 3,
+    "passageId": "PASS-TR-41",
+    "prompt": "Que peut-on déduire du texte sur les essais menés par les consortiums hospitaliers français ?",
+    "choices": [
+      "Ils utilisent exclusivement des enzymes prélevées sur des méduses.",
+      "Ils visent à diagnostiquer en priorité des lésions très profondes.",
+      "Ils ont déjà abouti à la généralisation clinique dans chaque hôpital.",
+      "Ils emploient des lasers puissants pour amplifier la lumière émise.",
+      "Ils cherchent à évaluer un traitement sans traceurs radioactifs."
+    ],
+    "correctIndex": 4,
+    "hint": "Relis la dernière phrase du troisième paragraphe en vérifiant chaque précision.",
+    "shortMethod": "Retiens uniquement ce qui découle directement de la phrase cible, sans généraliser ni contredire.",
+    "passageEvidence": "« plusieurs consortiums hospitaliers testent déjà ces sondes lumineuses pour suivre l’efficacité d’un traitement en temps réel, sans recourir à des traceurs radioactifs. »",
+    "explanation": "Le texte indique que ces consortiums testent les sondes modifiées pour suivre l’efficacité d’un traitement en temps réel sans recourir à des traceurs radioactifs. Les enzymes sont modifiées (non brutes), les essais sont en cours (non généralisés) et ne ciblent pas les organes profonds.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-hors-texte",
+        "label": "Extrapolation d’un test en généralisation",
+        "explanation": "Le verbe « testent » montre qu’il s’agit d’essais en cours, pas d’une généralisation achevée."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-167",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-ville-1",
+    "difficulty": 2,
+    "passageId": "PASS-TR-42",
+    "prompt": "Quelles caractéristiques appartiennent au modèle technique selon le texte ?\n1) Il s’appuie sur des indicateurs chiffrés.\n2) Il anticipe aisément les effets rebond liés aux usages.\n3) Il tend à considérer les habitants comme de simples usagers.",
+    "choices": [
+      "Les points 1, 2 et 3.",
+      "Les points 1 et 3.",
+      "Les points 1 et 2.",
+      "Les points 2 et 3.",
+      "Le point 1 tout seul."
+    ],
+    "correctIndex": 1,
+    "hint": "Relis le deuxième paragraphe consacré au modèle technique.",
+    "shortMethod": "Vérifie la polarité de chaque affirmation : le texte dit souvent l’inverse exact d’un distracteur.",
+    "passageEvidence": "« la durabilité y est mesurable par des indicateurs chiffrés » ; « cette approche tend cependant à traiter les habitants comme de simples usagers et peine à anticiper les effets rebond »",
+    "explanation": "Le deuxième paragraphe attribue au modèle technique des indicateurs chiffrés (1) et une tendance à traiter les habitants comme de simples usagers (3). En revanche, il précise qu’il « peine à anticiper les effets rebond », ce qui invalide (2).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Lecture inversée de « peine à »",
+        "explanation": "Le texte écrit que ce modèle « peine à anticiper les effets rebond », non qu’il les anticipe aisément."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-168",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-ville-2",
+    "difficulty": 2,
+    "passageId": "PASS-TR-42",
+    "prompt": "À quelle difficulté principale se heurte le modèle organique dans le texte ?",
+    "choices": [
+      "L’absence d’indicateurs climatiques dans les quartiers.",
+      "Le coût élevé des capteurs sur les réseaux.",
+      "L’hostilité des habitants face aux sols perméables.",
+      "Le manque de foncier et l’arbitrage densité-nature.",
+      "Le refus des élus de consulter les associations."
+    ],
+    "correctIndex": 3,
+    "hint": "Repère le connecteur d’opposition « toutefois » dans le troisième paragraphe.",
+    "shortMethod": "Dans un texte présentant des modèles, les limites de chaque modèle suivent un marqueur comme « cependant » ou « toutefois ».",
+    "passageEvidence": "« ce modèle bute toutefois sur la rareté du foncier disponible et sur les arbitrages délicats entre densité urbaine et préservation d’espaces naturels. »",
+    "explanation": "Le troisième paragraphe énonce explicitement les deux freins du modèle organique : la rareté du foncier disponible et les arbitrages délicats entre densité urbaine et préservation d’espaces naturels.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Confusion entre modèles",
+        "explanation": "Les capteurs et réseaux relèvent du modèle technique (paragraphe 2), pas du modèle organique (paragraphe 3)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-169",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-point-de-vue",
+    "variantGroup": "comp-ann-ville-3",
+    "difficulty": 2,
+    "passageId": "PASS-TR-42",
+    "prompt": "Comment l’auteur se positionne-t-il par rapport aux trois modèles présentés ?",
+    "choices": [
+      "Il reste analytique sans en désigner un comme supérieur aux autres.",
+      "Il défend ouvertement le modèle technique pour son efficacité rapide.",
+      "Il rejette les trois approches pour proposer un quatrième cadre.",
+      "Il privilégie le modèle organique face aux limites du participatif.",
+      "Il juge la tripartition dépassée au profit d’une gestion centralisée."
+    ],
+    "correctIndex": 0,
+    "hint": "Examine le ton d’ensemble et la conclusion du dernier paragraphe.",
+    "shortMethod": "Si l’auteur expose les forces et les limites de chaque camp puis conclut sur leur conciliation difficile, sa posture est analytique et équilibrée.",
+    "passageEvidence": "« Schématique mais utile, cette tripartition montre que les hésitations actuelles des métropoles tiennent moins à un manque de solutions qu’à la difficulté de concilier ces trois logiques »",
+    "explanation": "L’auteur présente tour à tour les atouts et les limites de chaque modèle sans prendre parti, qualifie sa grille de « schématique mais utile » et conclut sur la difficulté de concilier ces trois logiques.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Partialité attribuée à tort",
+        "explanation": "L’auteur reconnaît l’efficacité à court terme du modèle technique, mais en souligne aussitôt les angles morts."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-170",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-sens-contexte",
+    "variantGroup": "comp-ann-ville-4",
+    "difficulty": 2,
+    "passageId": "PASS-TR-42",
+    "prompt": "Dans le premier paragraphe, comment les trois modèles coexistent-ils dans les politiques municipales ?",
+    "choices": [
+      "De façon apaisée.",
+      "De façon éphémère.",
+      "De façon difficile.",
+      "De façon harmonieuse.",
+      "De façon identique."
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche la dernière phrase du premier paragraphe.",
+    "shortMethod": "Un adverbe précis dans le texte (« difficilement ») correspond à une reformulation fidèle de même intensité.",
+    "passageEvidence": "« on peut distinguer trois modèles qui coexistent difficilement dans les politiques municipales. »",
+    "explanation": "Le premier paragraphe indique mot pour mot que ces trois modèles « coexistent difficilement », ce que reformule exactement « Avec difficulté ».",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-hors-texte",
+        "label": "Glissement de sens",
+        "explanation": "« Difficilement » porte sur la friction entre les modèles, non sur leur durée dans le temps."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-171",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-idee-centrale",
+    "variantGroup": "comp-ann-ville-5",
+    "difficulty": 2,
+    "passageId": "PASS-TR-42",
+    "prompt": "Selon la conclusion du texte, d’où proviennent surtout les hésitations actuelles des métropoles ?",
+    "choices": [
+      "De l’absence d’outils techniques pour isoler les bâtiments anciens.",
+      "Du désaccord complet des urbanistes sur la baisse des émissions.",
+      "Du manque d’intérêt des citoyens pour la qualité de leur quartier.",
+      "De l’impossibilité financière de planter des arbres en zone dense.",
+      "De la difficulté à articuler ensemble trois logiques concurrentes."
+    ],
+    "correctIndex": 4,
+    "hint": "Relis la toute dernière phrase du texte.",
+    "shortMethod": "Dans les structures « tiennent moins à X qu’à Y », la cause principale retenue par l’auteur est toujours Y.",
+    "passageEvidence": "« les hésitations actuelles des métropoles tiennent moins à un manque de solutions qu’à la difficulté de concilier ces trois logiques au sein d’un même territoire. »",
+    "explanation": "La conclusion attribue les hésitations non à un manque de solutions, mais à la difficulté de concilier les trois logiques (technique, organique et coopérative) sur un même territoire.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contradiction avec le paragraphe 1",
+        "explanation": "Le premier paragraphe affirme au contraire que « tous s’accordent sur la nécessité de réduire les émissions de carbone »."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-172",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-traca-1",
+    "difficulty": 1,
+    "passageId": "PASS-TR-43",
+    "prompt": "Depuis combien de temps la situation de la traçabilité a-t-elle nettement évolué en Europe continentale ?",
+    "choices": [
+      "Aucun repère n’est donné.",
+      "Depuis dix ans environ.",
+      "Depuis deux ans environ.",
+      "Depuis trente ans environ.",
+      "Depuis six mois environ."
+    ],
+    "correctIndex": 1,
+    "hint": "Repère le marqueur temporel au milieu du deuxième paragraphe.",
+    "shortMethod": "Pour une question de date ou de durée, localise le repère temporel exact dans le paragraphe concerné.",
+    "passageEvidence": "« Depuis une dizaine d’années, la situation a nettement évolué »",
+    "explanation": "Le deuxième paragraphe donne explicitement la durée : « Depuis une dizaine d’années, la situation a nettement évolué ».",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Omission d’un repère explicite",
+        "explanation": "La durée est bien indiquée noir sur blanc dans le deuxième paragraphe (« une dizaine d’années »)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-173",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-traca-2",
+    "difficulty": 2,
+    "passageId": "PASS-TR-43",
+    "prompt": "Quelles raisons expliquent l’ancienne méconnaissance des référentiels chez les PME selon le texte ?\n1) Des cahiers des charges jugés techniques.\n2) Un vocabulaire perçu comme rebutant.\n3) Le refus des grands groupes de partager leurs normes.",
+    "choices": [
+      "Les points 2 et 3.",
+      "Le point 2 tout seul.",
+      "Les points 1, 2 et 3.",
+      "Les points 1 et 2.",
+      "Les points 1 et 3."
+    ],
+    "correctIndex": 3,
+    "hint": "Relis la deuxième phrase du deuxième paragraphe qui énumère trois causes.",
+    "shortMethod": "Compte les causes réellement citées dans l’énumération et écarte celle qui est inventée.",
+    "passageEvidence": "« Cette distance s’expliquait à la fois par le caractère technique des cahiers des charges, par un vocabulaire jugé rebutant et par l’habitude de nombreux industriels de s’en remettre à la seule réglementation publique. »",
+    "explanation": "Les deux premières causes (cahiers des charges techniques et vocabulaire rebutant) figurent dans le texte. La troisième cause citée est l’habitude de s’en remettre à la réglementation publique, et non un refus des grands groupes.",
+    "traps": [
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-hors-texte",
+        "label": "Cause ajoutée hors texte",
+        "explanation": "Le texte ne mentionne aucun refus des grands groupes de partager leurs référentiels."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-174",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-traca-3",
+    "difficulty": 2,
+    "passageId": "PASS-TR-43",
+    "prompt": "Comment la notion de qualité est-elle désormais envisagée d’après la fin du texte ?",
+    "choices": [
+      "Comme une démarche continue mobilisant chaque maillon de la chaîne.",
+      "Comme un contrôle unique réalisé juste avant l’expédition finale.",
+      "Comme une obligation réservée aux seuls fabricants pharmaceutiques.",
+      "Comme une garantie fiscale délivrée par la réglementation publique.",
+      "Comme un argument commercial indépendant des preuves documentées."
+    ],
+    "correctIndex": 0,
+    "hint": "Lis la dernière phrase du troisième paragraphe.",
+    "shortMethod": "Dans une opposition « n’est plus X, mais Y », la définition actuelle correspond à Y.",
+    "passageEvidence": "« La qualité n’est plus conçue comme une simple inspection finale en bout de chaîne, mais comme un processus continu auquel chaque maillon — extracteur, transformateur, transporteur — doit apporter sa contribution documentée. »",
+    "explanation": "La dernière phrase oppose l’ancienne vision (inspection finale) à la conception actuelle : un processus continu auquel chaque maillon (extracteur, transformateur, transporteur) contribue par des éléments documentés.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Confusion entre ancien et nouveau",
+        "explanation": "L’inspection finale en bout de chaîne est justement la conception dépassée que le texte écarte (« n’est plus conçue comme »)."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-175",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-idee-centrale",
+    "variantGroup": "comp-ann-traca-4",
+    "difficulty": 2,
+    "passageId": "PASS-TR-43",
+    "prompt": "Quel titre correspond le mieux à l’orientation générale et au ton de ce texte ?",
+    "choices": [
+      "Pourquoi les consommateurs boudent les labels verts.",
+      "L’aéronautique, modèle unique du commerce européen.",
+      "Le nouvel enjeu des référentiels de traçabilité.",
+      "La disparition prochaine de toute norme publique.",
+      "Les dérives coûteuses de la sous-traitance mondiale."
+    ],
+    "correctIndex": 2,
+    "hint": "Formule mentalement le sujet qui couvre les trois paragraphes sans en privilégier un seul.",
+    "shortMethod": "Un bon titre couvre l’ensemble du texte (évolution + rôle actuel) et respecte son ton informatif.",
+    "passageEvidence": "« les référentiels de traçabilité occupent désormais une place centrale dans l’économie industrielle. »",
+    "explanation": "Le texte retrace comment les référentiels de traçabilité sont passés d’un outil spécialisé à un enjeu central de l’économie industrielle et de la distribution. Les autres titres déforment le sujet ou ne retiennent qu’un détail.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Détail pris pour le thème",
+        "explanation": "L’aéronautique n’est citée qu’une seule fois au début comme ancien domaine d’application."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-176",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-inference",
+    "variantGroup": "comp-ann-traca-5",
+    "difficulty": 2,
+    "passageId": "PASS-TR-43",
+    "prompt": "Quel rôle jouent les enseignes de distribution dans l’essor de la traçabilité selon le texte ?",
+    "choices": [
+      "Elles financent directement les laboratoires des PME européennes.",
+      "Elles suppriment tout contrôle intermédiaire chez les transporteurs.",
+      "Elles privilégient les fournisseurs ignorant les cahiers des charges.",
+      "Elles limitent leurs exigences aux produits de santé réglementés.",
+      "Elles réclament des preuves vérifiables face à des clients vigilants."
+    ],
+    "correctIndex": 4,
+    "hint": "Relis la deuxième phrase du troisième paragraphe.",
+    "shortMethod": "Rattache l’action des enseignes à la cause exacte mentionnée dans la même phrase.",
+    "passageEvidence": "« Les enseignes de détail, exposées à des consommateurs plus vigilants, exigent désormais des preuves vérifiables sur la composition et l’empreinte des produits qu’elles référencent. »",
+    "explanation": "Exposées à des consommateurs plus vigilants, les enseignes de détail exigent désormais des preuves vérifiables sur la composition et l’empreinte des produits référencés.",
+    "traps": [
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contresens sur la chaîne de contrôle",
+        "explanation": "Le texte explique au contraire que chaque maillon, y compris le transporteur, doit documenter sa contribution."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-177",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "variantGroup": "comp-ann-interc-1",
+    "difficulty": 2,
+    "passageId": "PASS-TR-44",
+    "prompt": "Quels bénéfices l’auteur associe-t-il aux collaborateurs biculturels pour une entreprise exportatrice ?\n1) Mieux anticiper un malentendu commercial.\n2) Ajuster plus rapidement un argumentaire de vente.\n3) Rendre inutile toute adaptation locale des produits.",
+    "choices": [
+      "Les points 1, 2 et 3.",
+      "Les points 1 et 2.",
+      "Les points 1 et 3.",
+      "Les points 2 et 3.",
+      "Le point 1 tout seul."
+    ],
+    "correctIndex": 1,
+    "hint": "Vérifie chaque proposition dans les paragraphes 1 et 3.",
+    "shortMethod": "Valide chaque item séparément : un seul mot contraire au texte suffit à éliminer une proposition.",
+    "passageEvidence": "« d’anticiper un malentendu commercial ou d’ajuster un argumentaire » ; « adapte d’ailleurs son assortiment, ses formats de vente et sa communication »",
+    "explanation": "Le troisième paragraphe mentionne explicitement l’anticipation des malentendus commerciaux (1) et l’ajustement d’un argumentaire (2). L’item (3) contredit le premier paragraphe, qui insiste sur la nécessité d’adapter l’assortiment et les formats selon les marchés.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contradiction avec l’ouverture du texte",
+        "explanation": "Le premier paragraphe montre justement que les enseignes doivent adapter leurs produits et formats à chaque marché."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-178",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-point-de-vue",
+    "variantGroup": "comp-ann-interc-2",
+    "difficulty": 2,
+    "passageId": "PASS-TR-44",
+    "prompt": "Quelle position l’auteur défend-il principalement dans ce texte ?",
+    "choices": [
+      "Il dénonce l’implantation des enseignes européennes sur les marchés asiatiques.",
+      "Il soutient que les différences culturelles s’effacent grâce au commerce mondial.",
+      "Il conseille aux PME françaises de se recentrer sur leur marché domestique.",
+      "Il plaide pour valoriser les profils biculturels dans le développement export.",
+      "Il affirme qu’un cadre monolingue ne peut jamais comprendre un marché étranger."
+    ],
+    "correctIndex": 3,
+    "hint": "Dégage la thèse centrale qui relie les trois paragraphes.",
+    "shortMethod": "Écarte les choix qui exagèrent une nuance ou contredisent une concession explicite de l’auteur.",
+    "passageEvidence": "« il serait temps d’y reconnaître un véritable avantage compétitif » ; « les PME comme les organismes d’accompagnement à l’export mobilisent encore très peu ce potentiel. »",
+    "explanation": "L’auteur défend l’idée que les profils bilingues ou biculturels représentent un avantage compétitif sous-exploité pour les entreprises exportatrices. Il nuance explicitement son propos en reconnaissant qu’un cadre monolingue peut aussi apprendre les usages d’un marché étranger.",
+    "traps": [
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Oubli de la concession",
+        "explanation": "Le troisième paragraphe écrit au contraire qu’« un cadre monolingue formé tardivement peut lui aussi maîtriser les usages d’un marché étranger »."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-179",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-idee-principale",
+    "family": "comp-idee-centrale",
+    "variantGroup": "comp-ann-interc-3",
+    "difficulty": 2,
+    "passageId": "PASS-TR-44",
+    "prompt": "Parmi ces propositions, quel serait le plus mauvais titre pour ce texte ?",
+    "choices": [
+      "Uniformiser les méthodes commerciales pour réussir partout dans le monde",
+      "Les profils biculturels, un levier encore méconnu pour l’exportation",
+      "Exporter efficacement : pourquoi la médiation culturelle fait la différence",
+      "Double culture et commerce international : un potentiel sous-exploité",
+      "Adapter son recrutement pour mieux décoder les marchés étrangers"
+    ],
+    "correctIndex": 0,
+    "hint": "Attention à la négation : on cherche le titre qui contredit ou déforme le plus le texte.",
+    "shortMethod": "Pour un « plus mauvais titre », repère les quatre titres alignés avec la thèse et isole celui qui la contredit.",
+    "passageEvidence": "« On ne négocie pas un partenariat industriel à Osaka comme on le conduit à Casablanca ou à Francfort » ; « tant les habitudes de consommation divergent. »",
+    "explanation": "Toute la démonstration repose sur la diversité des marchés et la nécessité de s’adapter culturellement. Le titre prônant d’« uniformiser les méthodes commerciales » va directement à l’encontre du texte : c’est donc le plus mauvais titre.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Oubli de la consigne inversée",
+        "explanation": "Ce titre résume très bien le texte, alors que la question demande précisément le plus mauvais titre."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-180",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-sens-contexte",
+    "variantGroup": "comp-ann-interc-4",
+    "difficulty": 2,
+    "passageId": "PASS-TR-44",
+    "prompt": "Que signifie la remarque « les discours sur l’ouverture internationale risquent de rester lettre morte » ?",
+    "choices": [
+      "Les organismes d’accompagnement refusent d’aider les grandes firmes.",
+      "Les cadres bilingues préfèrent éviter les carrières à l’international.",
+      "Les intentions affichées resteront sans effet sans mesures concrètes.",
+      "Les entreprises devraient cesser toute communication sur leurs exportations.",
+      "Les langues étrangères disparaîtront progressivement des négociations."
+    ],
+    "correctIndex": 2,
+    "hint": "Relis le début de la même phrase (« Faute de politiques de recrutement adaptées… »).",
+    "shortMethod": "L’expression « rester lettre morte » signifie ne produire aucun effet concret dans la réalité.",
+    "passageEvidence": "« Faute de politiques de recrutement adaptées et d’actions concrètes de sensibilisation, les discours sur l’ouverture internationale risquent de rester lettre morte. »",
+    "explanation": "L’auteur souligne que sans politiques de recrutement adaptées ni actions concrètes, les discours favorables à l’ouverture internationale ne seront suivis d’aucun effet pratique.",
+    "traps": [
+      {
+        "choiceIndex": 3,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contresens sur la critique",
+        "explanation": "L’auteur ne demande pas d’arrêter de parler d’export, mais d’accompagner les discours d’actions concrètes."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-181",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-inference",
+    "family": "comp-inference",
+    "variantGroup": "comp-ann-interc-5",
+    "difficulty": 2,
+    "passageId": "PASS-TR-44",
+    "prompt": "Pourquoi l’auteur évoque-t-il le cas d’un cadre monolingue au début du troisième paragraphe ?",
+    "choices": [
+      "Pour démontrer que la formation tardive surpasse le bilinguisme précoce.",
+      "Pour expliquer pourquoi les PME rejettent les diplômés biculturels.",
+      "Pour suggérer que la maîtrise des langues importe peu en négociation.",
+      "Pour prouver que seule une longue carrière garantit un succès export.",
+      "Pour éviter toute caricature et nuancer son propos sans l’affaiblir."
+    ],
+    "correctIndex": 4,
+    "hint": "Observe l’articulation « Bien entendu… Il reste néanmoins… ».",
+    "shortMethod": "La structure « Bien entendu… néanmoins… » marque une concession destinée à nuancer la thèse avant de la confirmer.",
+    "passageEvidence": "« Bien entendu, un cadre monolingue formé tardivement peut lui aussi maîtriser les usages d’un marché étranger au fil de sa carrière. Il reste néanmoins plus rapide et plus fluide »",
+    "explanation": "Cette concession évite un propos caricatural ou exclusif : l’auteur admet qu’un cadre monolingue peut aussi y parvenir, tout en réaffirmant l’avantage de rapidité et de fluidité des profils biculturels.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Inversion de la hiérarchie",
+        "explanation": "L’auteur affirme que l’adaptation reste plus rapide et fluide pour quelqu’un qui circule entre deux langues depuis l’enfance."
+      }
+    ]
   }
 ]

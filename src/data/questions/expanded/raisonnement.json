@@ -3136,5 +3136,320 @@
         "explanation": "Si la majorité des clients viennent à pied, la rotation des véhicules automobiles explique difficilement l’écart de 18 % : cela affaiblit la thèse."
       }
     ]
+  },
+  {
+    "id": "TR-RAIS-122",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "variantGroup": "rais-ordre-transitif",
+    "difficulty": 1,
+    "prompt": "L’ordinateur d’Alice est plus rapide que celui de Bruno. L’ordinateur de David est plus rapide que celui d’Éric. L’ordinateur d’Éric est moins rapide que celui de Farid. Bruno et Farid possèdent deux ordinateurs exactement aussi rapides.\n\nLaquelle de ces propositions est certainement vraie ?",
+    "choices": [
+      "L’ordinateur de Bruno est moins rapide que celui de David.",
+      "L’ordinateur d’Alice est plus rapide que celui d’Éric.",
+      "L’ordinateur de David est plus rapide que celui de Farid.",
+      "L’ordinateur de Bruno est moins rapide que celui d’Éric.",
+      "L’ordinateur de David est plus rapide que celui d’Alice."
+    ],
+    "correctIndex": 1,
+    "hint": "Enchaîne les inégalités qui relient Alice, Bruno, Farid et Éric.",
+    "explanation": "On a Alice > Bruno = Farid > Éric, donc Alice a certainement un ordinateur plus rapide que celui d’Éric (B). David est seulement situé au-dessus d’Éric, ce qui ne permet de le comparer ni à Bruno, ni à Farid, ni à Alice.",
+    "shortMethod": "Représenter les comparaisons sur un axe orienté et ne retenir que la chaîne continue sans branche isolée."
+  },
+  {
+    "id": "TR-RAIS-123",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-conclusion",
+    "variantGroup": "rais-investissement-public",
+    "difficulty": 2,
+    "prompt": "Les infrastructures financées par l’État essuient souvent des critiques portant sur leur coût élevé et la lourdeur de leur gestion. Pourtant, un réseau ferré à grande vitesse n’aurait jamais vu le jour sans capitaux publics, aucun acteur privé ne pouvant porter un tel risque sur trente ans. La vraie question consiste donc à identifier les secteurs peu rentables à court terme mais essentiels à la prospérité collective.\n\nQuelle proposition résume le mieux ce texte ?",
+    "choices": [
+      "Les infrastructures financées par l’État coûtent toujours trop cher.",
+      "Certains investissements publics restent indispensables au bien commun.",
+      "La gestion des réseaux publics manque durablement de réactivité.",
+      "Les entreprises privées répondent mieux à tous les besoins collectifs.",
+      "Le financement des réseaux dépend surtout de l’histoire fiscale locale."
+    ],
+    "correctIndex": 1,
+    "hint": "Repère la phrase qui commence par « La vraie question consiste donc… ».",
+    "explanation": "L’auteur reconnaît les critiques habituelles avant de montrer, avec l’exemple du réseau ferré, que certains investissements publics sont indispensables lorsque le secteur privé ne peut assumer le risque de long terme (B).",
+    "shortMethod": "Dans un paragraphe en deux temps (« critiques… pourtant… donc… »), la thèse se trouve après le connecteur d’opposition."
+  },
+  {
+    "id": "TR-RAIS-124",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-jugement",
+    "variantGroup": "rais-recrutement-filtre",
+    "difficulty": 2,
+    "prompt": "Face aux incivilités nocturnes, plusieurs communes ont autorisé des patrouilles citoyennes. Celles qui ont recruté uniquement sur simple inscription volontaire ont connu de sérieux dérapages : manque de formation juridique et présence de personnes peu fiables. Ces incidents invitent à revoir l’encadrement de tels dispositifs.\n\nQuelle conclusion pratique peut-on tirer de ce constat ?",
+    "choices": [
+      "Toutes les initiatives locales contre les incivilités doivent cesser.",
+      "Les patrouilles citoyennes suffisent à remplacer la police municipale.",
+      "Ces dispositifs attirent uniquement des profils inadaptés au terrain.",
+      "Les patrouilles citoyennes doivent filtrer et former leurs membres.",
+      "Les communes manquent systématiquement de moyens pour l’éclairage."
+    ],
+    "correctIndex": 3,
+    "hint": "Identifie la cause précise des dérapages décrite dans le texte.",
+    "explanation": "Le texte relie directement les dérapages à un recrutement sans filtre ni formation. La conclusion mesurée et directe est qu’il faut sélectionner et former les participants (D), sans tomber dans les extrêmes (A, B, C) ni le hors-sujet (E).",
+    "shortMethod": "Écarter les conclusions extrêmes (« toutes », « uniquement ») et cibler le levier exact mis en cause."
+  },
+  {
+    "id": "TR-RAIS-125",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-conclusion",
+    "variantGroup": "rais-leadership-redressement",
+    "difficulty": 2,
+    "prompt": "La trajectoire d’une entreprise dépend à la fois de son marché et de ses dirigeants. Un constructeur naval accumulait des pertes lourdes depuis huit ans. L’arrivée d’une nouvelle directrice générale a changé la donne : concertation interne, arbitrages budgétaires exigeants et nouvelle culture opérationnelle ont permis de renouer avec les bénéfices dès l’exercice suivant.\n\nQuelle proposition reflète le mieux l’idée du texte ?",
+    "choices": [
+      "Une entreprise en difficulté doit toujours réduire son effectif total.",
+      "Le redressement obtenu par ce chantier naval demeurera très fragile.",
+      "Le dirigeant constitue le seul facteur de santé d’une firme.",
+      "Les réformes internes provoquent toujours de graves conflits durables.",
+      "L’impulsion d’un dirigeant joue un rôle majeur de redressement."
+    ],
+    "correctIndex": 4,
+    "hint": "Attention au mot « seul » dans la proposition C : relis la toute première phrase.",
+    "explanation": "La première phrase précise que la réussite dépend « à la fois de son marché et de ses dirigeants », ce qui élimine C (« seul facteur »). L’exemple illustre le rôle majeur du dirigeant dans un redressement (E).",
+    "shortMethod": "Vérifier les marqueurs d’exclusivité (« seul », « toujours ») qui trahissent une nuance du texte."
+  },
+  {
+    "id": "TR-RAIS-126",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-raisonnement-parallele",
+    "variantGroup": "rais-structure-condition",
+    "difficulty": 3,
+    "prompt": "Sur la porte d’une salle d’escalade figure cet avis : « Un grimpeur débutant ne doit pas franchir le mur de dix mètres sans assurage ; par conséquent, ne tentez cette voie qu’après validation de votre assurage. »\n\nQuel raisonnement suit la même logique (absence de condition nécessaire ⇒ interdiction de l’action) ?",
+    "choices": [
+      "S’il neige demain, la route sera fermée ; or la météo annonce du soleil, donc nous partirons tôt.",
+      "Si j’obtiens la moyenne, je passe en master ; j’ai obtenu quatorze mais j’ai changé d’orientation.",
+      "Une subvention est nécessaire pour rénover le toit ; aucune aide n’est accordée, donc le chantier est reporté.",
+      "Luc nage plus vite que Marc qui court plus vite que Luc ; Luc est donc plus complet que Marc.",
+      "Une hausse des taux freine l’immobilier ; certaines régions résistent encore mais cela ne rassure pas les banques."
+    ],
+    "correctIndex": 2,
+    "hint": "Repère la proposition qui conclut à l’impossibilité d’une action parce que sa condition préalable fait défaut.",
+    "explanation": "L’avis énonce une condition nécessaire (validation de l’assurage) sans laquelle l’action est exclue. La proposition C suit exactement cette forme : la subvention est nécessaire pour rénover ; elle manque, donc on ne lance pas le chantier.",
+    "shortMethod": "Formaliser la structure en « condition nécessaire absente ⇒ action impossible » avant de lire les choix."
+  },
+  {
+    "id": "TR-RAIS-127",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-conclusion",
+    "variantGroup": "rais-contre-exemple-ironique",
+    "difficulty": 2,
+    "prompt": "Dès qu’il est question d’autoriser la vente de lunettes de lecture en supermarché, certains opticiens dénoncent un risque grave pour la santé visuelle. Pourtant, chaque fois que j’achète une paire de loupes en boutique spécialisée, on me la tend en caisse sans le moindre examen ni conseil.\n\nVers quelle conclusion tend ce propos ?",
+    "choices": [
+      "Acheter des lunettes en boutique reste simple sans autre canal.",
+      "Le conseil personnalisé en boutique surpasse largement le libre-service actuel.",
+      "En pratique, la vente en boutique équivaut au libre-service courant.",
+      "L’avis de l’opticien complète utilement la prescription du médecin spécialiste.",
+      "Les acheteurs connaissent déjà tous leur correction visuelle exacte aujourd’hui."
+    ],
+    "correctIndex": 2,
+    "hint": "Pourquoi l’auteur oppose-t-il le discours alarmiste des boutiques à son expérience concrète en caisse ?",
+    "explanation": "L’auteur sape l’argument du conseil indispensable en montrant qu’il n’en reçoit aucun en boutique : son constat conduit à conclure qu’il n’y a guère de différence pratique entre les deux canaux de vente (C).",
+    "shortMethod": "Quand un témoignage contredit une mise en garde corporatiste, la conclusion implicite invalide la distinction revendiquée."
+  },
+  {
+    "id": "TR-RAIS-128",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-renforcer",
+    "variantGroup": "rais-analogie-renforcement",
+    "difficulty": 2,
+    "prompt": "Lorsqu’on apprend la programmation pour travailler sur des projets réels, il faut intégrer tôt une part d’autonomie : ainsi l’étudiant évitera de se retrouver paralysé face à un problème inédit en entreprise.\n\nQuel argument renforce le mieux cette conclusion ?",
+    "choices": [
+      "Un enseignant présent en permanence accélère la mémorisation des bases.",
+      "Un manuel exhaustif permet de couvrir toute la syntaxe d’un langage.",
+      "Les projets en entreprise exigent surtout de maîtriser un seul outil.",
+      "Apprendre en groupe rend les séances d’exercices bien plus conviviales.",
+      "On ne passe pas sans risque d’exercices guidés à une autonomie totale."
+    ],
+    "correctIndex": 4,
+    "hint": "Cherche la phrase qui appuie directement la transition progressive vers l’autonomie.",
+    "explanation": "La proposition E renforce exactement le lien entre entraînement autonome progressif et capacité à affronter l’inconnu sans blocage : passer brutalement du tout-guidé à l’autonomie totale expose à l’échec.",
+    "shortMethod": "Un bon renforcement justifie la transition ou le mécanisme causal qui relie la prémisse à la conclusion."
+  },
+  {
+    "id": "TR-RAIS-129",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-jugement",
+    "variantGroup": "rais-intrus-illustration",
+    "difficulty": 2,
+    "prompt": "Dans les zones touristiques, il devient difficile de flâner sans être abordé par des personnes qui sollicitent de l’argent en jouant sur la culpabilité ou en adoptant une insistance gênante.\n\nQuel élément illustre le moins bien cette situation ?",
+    "choices": [
+      "Des agents municipaux dressant une contravention de stationnement.",
+      "Des vendeurs à la sauvette proposant des souvenirs insistants.",
+      "Des faux pétitionnaires réclamant un don après signature.",
+      "Des démarcheurs interpellant les passants devant les gares.",
+      "Des artistes de rue exigeant un paiement après photo."
+    ],
+    "correctIndex": 0,
+    "hint": "Repère qui exerce une mission réglementaire sans jouer sur la pitié ni l’insistance commerciale.",
+    "explanation": "Des agents municipaux verbalisant un véhicule mal garé (A) appliquent le code de la route et n’ont rien à voir avec une sollicitation financière jouant sur la culpabilité ou l’insistance envers les passants.",
+    "shortMethod": "Dans une question « illustre le moins », identifier les quatre cas qui partagent le critère central et isoler l’intrus."
+  },
+  {
+    "id": "TR-RAIS-130",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-jugement",
+    "variantGroup": "rais-analogie-exacte",
+    "difficulty": 2,
+    "prompt": "Dans un débat, l’écoute calme de votre interlocuteur désarme votre certitude bien plus sûrement qu’une opposition frontale qui ne fait que la durcir.\n\nQuelle comparaison illustre le mieux cette observation ?",
+    "choices": [
+      "Comme le gardien qui plonge pour bloquer un tir puissant au dernier moment.",
+      "Comme le pisteur qui se dissimule dans les bois pour surprendre sa proie.",
+      "Comme le judoka qui cède à la poussée adverse pour priver l’autre d’appui.",
+      "Comme l’arbitre qui attend la fin du match pour rédiger son rapport complet.",
+      "Comme le torrent qui emporte tous les obstacles situés sur son passage."
+    ],
+    "correctIndex": 2,
+    "hint": "Cherche la comparaison où l’absence de résistance frontale prive l’adversaire de son point d’appui.",
+    "explanation": "Le judoka qui ne s’oppose pas frontalement à la force de l’autre (C) prive son adversaire de point d’appui, exactement comme l’écoute calme désarme une certitude qu’une confrontation directe aurait renforcée.",
+    "shortMethod": "Une bonne analogie reproduit la relation dynamique exacte (ici : céder pour déséquilibrer plutôt que résister)."
+  },
+  {
+    "id": "TR-RAIS-131",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-jugement",
+    "variantGroup": "rais-interaction-facteurs",
+    "difficulty": 2,
+    "prompt": "Chez un sportif, la part des prédispositions naturelles et celle de l’entraînement restent difficiles à séparer : l’influence de chacune varie fortement selon les conditions de pratique.\n\nQuelle affirmation illustre le mieux cette idée ?",
+    "choices": [
+      "Certains parents inscrivent très tôt leurs enfants au club du quartier.",
+      "Une blessure mal soignée peut freiner un talent qu’un suivi adapté eût révélé.",
+      "Les recruteurs mesurent la taille des jeunes joueurs dès leur entrée en centre.",
+      "Un athlète progresse vite lorsque son entourage valorise l’effort quotidien.",
+      "La sélection de chevaux de course repose sur l’étude précise des lignées."
+    ],
+    "correctIndex": 1,
+    "hint": "Cherche le seul choix qui fait intervenir SIMULTANÉMENT prédisposition (talent) et environnement (suivi / blessure).",
+    "explanation": "Seule la proposition B montre l’interaction entre potentiel inné (le talent) et circonstances extérieures (blessure vs suivi adapté). Les autres n’illustrent que l’un des deux facteurs isolément.",
+    "shortMethod": "Quand la thèse porte sur l’interaction de deux facteurs, écarter les exemples qui n’en mentionnent qu’un seul."
+  },
+  {
+    "id": "TR-RAIS-132",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-structure",
+    "family": "rais-conclusion",
+    "variantGroup": "rais-metaphore-partenariat",
+    "difficulty": 2,
+    "prompt": "Avant de signer une coentreprise avec un grand groupe étranger, une PME doit comprendre comment ce partenaire envisage l’alliance : il compare souvent ce type d’accord à deux tubes de diamètres inégaux que l’on emboîte l’un dans l’autre.\n\nVers quelle conclusion tend cette image ?",
+    "choices": [
+      "Ce type d’alliance industrielle est juridiquement impossible à signer.",
+      "La solidité de l’accord exige une fusion complète des deux marques.",
+      "Dans cette vision, l’alliance repose sur un partenaire dominant et un subordonné.",
+      "Une PME ne devrait jamais exporter en dehors de son marché national.",
+      "Les deux entreprises conservent toujours un pouvoir de décision égal."
+    ],
+    "correctIndex": 2,
+    "hint": "Si un tube entre à l’intérieur d’un autre de diamètre plus grand, les deux rôles sont-ils symétriques ?",
+    "explanation": "L’image de deux tubes de diamètres inégaux emboîtés l’un dans l’autre traduit une relation asymétrique où l’un englobe l’autre : un dominant et un dominé (C), non une égalité (E) ni une impossibilité (A).",
+    "shortMethod": "Décoder la propriété géométrique ou concrète de la métaphore (ici l’asymétrie d’emboîtement)."
+  },
+  {
+    "id": "TR-RAIS-133",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "variantGroup": "rais-disjonction-forcee",
+    "difficulty": 1,
+    "prompt": "En cinq ans, le déficit d’une mutuelle a triplé. Trois options existent : relever les cotisations, réduire les remboursements ou financer l’écart par l’emprunt. Or un recours prolongé à l’emprunt deviendrait vite insoutenable.\n\nQuelle proposition découle nécessairement de ce passage ?",
+    "choices": [
+      "L’emprunt constitue la solution la plus durable pour équilibrer les comptes.",
+      "La hausse des cotisations est l’unique mesure envisageable à long terme.",
+      "La baisse des remboursements s’imposera inévitablement dès l’an prochain.",
+      "Le déficit de la mutuelle disparaîtra spontanément sans aucune réforme.",
+      "À terme, il faudra relever les cotisations ou réduire les remboursements."
+    ],
+    "correctIndex": 4,
+    "hint": "Sur trois options, une est écartée à terme : que reste-t-il nécessairement ?",
+    "explanation": "Si l’on écarte l’emprunt à long terme parmi les trois options exhaustives, il reste nécessairement l’alternative entre les deux autres : relever les cotisations ou réduire les remboursements (E). On ne peut en revanche pas imposer une seule des deux (B ou C).",
+    "shortMethod": "Éliminer 1 branche d’une alternative à 3 termes impose la disjonction des 2 autres (A ou B), jamais l’une seule."
+  },
+  {
+    "id": "TR-RAIS-134",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "variantGroup": "rais-combinatoire-maisons",
+    "difficulty": 2,
+    "prompt": "Dans une ruelle, trois chalets sont peints soit en bleu, soit en vert, et possèdent chacun un ou deux étages. On sait que :\n1) Un seul chalet est peint en bleu.\n2) Aucun couple de chalets n’a à la fois la même couleur et le même nombre d’étages.\n\nLaquelle de ces affirmations est impossible ?",
+    "choices": [
+      "Le seul chalet à deux étages est peint en vert.",
+      "Le seul chalet à un étage est peint en bleu.",
+      "Le chalet peint en bleu possède un seul étage.",
+      "L’un des chalets peints en vert possède un étage.",
+      "Le chalet peint en bleu possède deux étages."
+    ],
+    "correctIndex": 1,
+    "hint": "Puisque deux chalets sont verts et doivent différer, quels sont obligatoirement leurs nombres d’étages ?",
+    "explanation": "Il y a un chalet bleu et deux chalets verts. Comme les deux chalets verts ne peuvent être identiques, l’un a obligatoirement 1 étage et l’autre 2 étages. Il existe donc forcément un chalet vert à 1 étage : il est impossible que le seul chalet à 1 étage soit bleu (B).",
+    "shortMethod": "Commencer par les deux éléments de même couleur : ils occupent obligatoirement toutes les valeurs de l’autre attribut."
+  },
+  {
+    "id": "TR-RAIS-135",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-deduction-jugement",
+    "family": "rais-deduction-certaine",
+    "variantGroup": "rais-menteur-temporel",
+    "difficulty": 3,
+    "prompt": "Claire a dit la vérité aujourd’hui en affirmant : « Toute la semaine prochaine je mentirai systématiquement, mais pas cette semaine. »\n\nQuelle proposition est certainement vraie ?",
+    "choices": [
+      "La semaine prochaine, Claire pourra dire : « J’ai dit la vérité. »",
+      "La semaine prochaine, Claire pourra affirmer sincèrement : « Je mens aujourd’hui. »",
+      "Cette semaine, Claire peut affirmer : « La semaine prochaine je serai franche. »",
+      "La semaine prochaine, Claire ne pourra pas dire : « Je mens. »",
+      "Cette semaine, Claire mentira au moins une fois avant dimanche soir."
+    ],
+    "correctIndex": 3,
+    "hint": "Si quelqu’un ment systématiquement, peut-il prononcer une phrase qui est vraie (« Je mens ») ?",
+    "explanation": "La semaine prochaine, Claire mentira à chacune de ses déclarations. Dire « Je mens » serait alors une vérité, ce qui est contradictoire : elle ne pourra donc pas dire « Je mens » (D). De même, « La semaine dernière, j’ai dit la vérité » serait vrai, donc impossible pour elle la semaine prochaine (A faux).",
+    "shortMethod": "Un menteur systématique ne peut jamais énoncer une proposition vraie, y compris « Je mens »."
+  },
+  {
+    "id": "TR-RAIS-136",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-hypothese-implicite",
+    "variantGroup": "rais-menu-affiche-diversite",
+    "difficulty": 2,
+    "prompt": "Dans une entreprise, les salariés commandent habituellement leur déjeuner sur une application proposant un menu varié. Un matin, l’application tombe en panne et chacun doit inscrire son plat sur une feuille affichée dans le couloir. Une salariée prévoit aussitôt que la diversité des plats commandés ce jour-là sera plus faible que d’habitude.\n\nQuelle supposition ne permet PAS d’expliquer sa prévision ?",
+    "choices": [
+      "Sans accès au menu du jour, beaucoup choisiront les quelques plats classiques connus.",
+      "Par crainte du regard collectif, beaucoup opteront pour les plats les moins chers.",
+      "Par facilité, de nombreux collègues recopieront un plat déjà inscrit sur la feuille.",
+      "Faute de se souvenir du menu, chacun recommandera le même plat que la veille.",
+      "Les membres d’une même équipe s’accorderont pour choisir ensemble un seul plat."
+    ],
+    "correctIndex": 3,
+    "hint": "Si chaque salarié reprend exactement sa commande de la veille, la variété totale change-t-elle par rapport à la veille ?",
+    "explanation": "Si chaque employé commande exactement le même plat que la veille (D), l’ensemble des plats commandés est identique à celui de la veille : la diversité ne diminue donc pas. En revanche, les quatre autres mécanismes (A, B, C, E) poussent les salariés à converger vers un sous-ensemble plus restreint de plats.",
+    "shortMethod": "Tester chaque supposition : si elle conserve la distribution d’hier inchangée, elle n’explique pas une baisse de diversité."
   }
 ]

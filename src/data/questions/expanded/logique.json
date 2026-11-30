@@ -9554,5 +9554,467 @@
         "explanation": "Q 30 M respecte Q et la somme (17 + 13 = 30), mais la seconde lettre recule de −3 à chaque étape : O (15) − 3 = L (12), pas M (13)."
       }
     ]
+  },
+  {
+    "id": "TR-LOG-122",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-multiples-9-5",
+    "difficulty": 1,
+    "prompt": "Double série (intersection) :\n• Série 1 : 18 — 45 — 63 — 81\n• Série 2 : 25 — 40 — 65 — 95\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "90",
+      "36",
+      "75",
+      "84",
+      "52"
+    ],
+    "correctIndex": 0,
+    "hint": "Cherche un diviseur commun simple pour chaque série.",
+    "explanation": "Série 1 : tous les nombres sont des multiples de 9. Série 2 : tous sont des multiples de 5. L’unique choix multiple à la fois de 9 et de 5 est 90 (A).",
+    "shortMethod": "Multiples de 9 ∩ multiples de 5 = multiples de 45 → 90."
+  },
+  {
+    "id": "TR-LOG-123",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-somme-consecutifs",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 18 — 36 — 54 — 81\n• Série 2 : 12 — 34 — 67 — 89\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "27",
+      "45",
+      "56",
+      "72",
+      "35"
+    ],
+    "correctIndex": 1,
+    "hint": "Additionne les deux chiffres dans la Série 1 ; regarde l’écart entre les deux chiffres dans la Série 2.",
+    "explanation": "Série 1 : la somme des chiffres vaut 9 (1+8, 3+6, 5+4, 8+1). Série 2 : le second chiffre vaut le premier + 1 (chiffres consécutifs croissants). Seul 45 vérifie 4+5 = 9 et 5 = 4 + 1 (B).",
+    "shortMethod": "Somme des chiffres = 9 ∩ chiffres consécutifs croissants → 45."
+  },
+  {
+    "id": "TR-LOG-124",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-carres-cubes",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 16 — 49 — 81 — 121\n• Série 2 : 8 — 27 — 125 — 343\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "36",
+      "64",
+      "100",
+      "216",
+      "144"
+    ],
+    "correctIndex": 1,
+    "hint": "Reconnais des puissances remarquables dans chaque série.",
+    "explanation": "Série 1 : carrés parfaits (4², 7², 9², 11²). Série 2 : cubes parfaits (2³, 3³, 5³, 7³). L’unique choix qui est à la fois un carré (8²) et un cube (4³) est 64 (B).",
+    "shortMethod": "Carré parfait ∩ cube parfait = puissance 6e → 64."
+  },
+  {
+    "id": "TR-LOG-125",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-n-et-cube",
+    "difficulty": 3,
+    "prompt": "Double série (intersection) :\n• Série 1 : 28 — 327 — 5125 — 6216\n• Série 2 : 14 — 35 — 56 — 77\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "464",
+      "7343",
+      "49",
+      "9729",
+      "21"
+    ],
+    "correctIndex": 1,
+    "hint": "Dans la Série 1, sépare le premier chiffre du reste du nombre ; dans la Série 2, cherche un diviseur commun.",
+    "explanation": "Série 1 : chaque nombre accole un chiffre n et son cube n³ (2|8, 3|27, 5|125, 6|216). Série 2 : multiples de 7. Parmi les choix, 7343 accole 7 et 7³ = 343 et est divisible par 7 (7 343 = 7 × 1 049). Réponse B.",
+    "shortMethod": "Format n|n³ ∩ multiple de 7 → seul 7343 convient."
+  },
+  {
+    "id": "TR-LOG-126",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-somme-ext-repdigit",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 235 — 415 — 167 — 358\n• Série 2 : 121 — 353 — 646 — 828\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "444",
+      "555",
+      "347",
+      "707",
+      "448"
+    ],
+    "correctIndex": 3,
+    "hint": "Dans la Série 1, additionne les deux premiers chiffres ; dans la Série 2, observe la symétrie des chiffres.",
+    "explanation": "Série 1 : le 1er chiffre + le 2e chiffre = le 3e chiffre (2+3=5, 4+1=5, 1+6=7, 3+5=8). Série 2 : nombres palindromes (1er chiffre = 3e chiffre). Seul 707 vérifie 7 + 0 = 7 et la symétrie (D).",
+    "shortMethod": "d₁ + d₂ = d₃ ∩ palindrome (d₁ = d₃) impose d₂ = 0 → 707."
+  },
+  {
+    "id": "TR-LOG-127",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-multiples-13-somme-9",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 26 — 52 — 65 — 91\n• Série 2 : 108 — 234 — 414 — 621\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "104",
+      "117",
+      "130",
+      "153",
+      "143"
+    ],
+    "correctIndex": 1,
+    "hint": "Teste la divisibilité par 13 dans la Série 1 et la somme des chiffres dans la Série 2.",
+    "explanation": "Série 1 : multiples de 13 (26, 52, 65, 91). Série 2 : la somme des chiffres vaut 9 (multiple de 9). Seul 117 (= 13 × 9, avec 1 + 1 + 7 = 9) vérifie les deux critères (B).",
+    "shortMethod": "Multiple de 13 ∩ somme des chiffres = 9 → 117."
+  },
+  {
+    "id": "TR-LOG-128",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-quatre-chiffres-somme-paires",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 2314 — 5124 — 3425 — 6235\n• Série 2 : 1928 — 4655 — 3719 — 8264\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "4527",
+      "3618",
+      "2846",
+      "5436",
+      "1726"
+    ],
+    "correctIndex": 2,
+    "hint": "Additionne les deux premiers chiffres d’un côté et les deux derniers de l’autre.",
+    "explanation": "Série 1 : la somme des deux premiers chiffres égale celle des deux derniers (2+3 = 1+4, etc.). Série 2 : chaque paire de chiffres a pour somme 10 (1+9 = 2+8 = 10, etc.). Seul 2846 vérifie 2+8 = 10 et 4+6 = 10 (C).",
+    "shortMethod": "Comparer (d₁ + d₂) et (d₃ + d₄) : ici chaque paire doit sommer à 10 → 2846."
+  },
+  {
+    "id": "TR-LOG-129",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-premiers-somme-8",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 11 — 19 — 31 — 43\n• Série 2 : 17 — 26 — 44 — 62\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "35",
+      "53",
+      "72",
+      "29",
+      "80"
+    ],
+    "correctIndex": 1,
+    "hint": "Repère les nombres premiers dans la Série 1 et la somme des chiffres dans la Série 2.",
+    "explanation": "Série 1 : nombres premiers. Série 2 : la somme des chiffres vaut 8 (1+7, 2+6, 4+4, 6+2). Parmi les choix, seul 53 est à la fois premier et de somme de chiffres égale à 8 (B).",
+    "shortMethod": "Nombre premier ∩ somme des chiffres = 8 → 53."
+  },
+  {
+    "id": "TR-LOG-130",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-multiples-11-somme-chiffres",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : 33 — 77 — 121 — 165\n• Série 2 : 246 — 156 — 366 — 426\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "132",
+      "143",
+      "154",
+      "209",
+      "242"
+    ],
+    "correctIndex": 0,
+    "hint": "Vérifie la divisibilité par 11 dans la Série 1 et par 6 (pair et multiple de 3) dans la Série 2.",
+    "explanation": "Série 1 : multiples de 11. Série 2 : nombres pairs multiples de 3 (donc multiples de 6). Seul 132 (= 11 × 12) est à la fois multiple de 11 et de 6 (A).",
+    "shortMethod": "Multiple de 11 ∩ multiple de 6 → 132."
+  },
+  {
+    "id": "TR-LOG-131",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-produit-ext-milieu",
+    "difficulty": 3,
+    "prompt": "Double série (intersection) :\n• Série 1 : 263 — 188 — 393 — 284\n• Série 2 : 24 — 36 — 48 — 72\nQuel nombre appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "242",
+      "362",
+      "482",
+      "144",
+      "282"
+    ],
+    "correctIndex": 3,
+    "hint": "Dans la Série 1, multiplie les deux chiffres extrêmes ; dans la Série 2, cherche le diviseur commun.",
+    "explanation": "Série 1 : le produit du 1er et du 3e chiffre donne le chiffre central (2×3=6, 1×8=8, 3×3=9, 2×4=8). Série 2 : multiples de 12. Seul 144 vérifie 1 × 4 = 4 et 144 = 12 × 12 (D).",
+    "shortMethod": "d₁ × d₃ = d₂ ∩ multiple de 12 → 144."
+  },
+  {
+    "id": "TR-LOG-132",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-communes",
+    "difficulty": 1,
+    "prompt": "Double série (intersection) :\n• Série 1 : MVR — KRL — PQR — ZRT\n• Série 2 : DAU — UBL — GUC — WUY\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "TRU",
+      "KUL",
+      "RMP",
+      "VUO",
+      "BXR"
+    ],
+    "correctIndex": 0,
+    "hint": "Repère la lettre commune présente dans tous les groupes de chaque série.",
+    "explanation": "Série 1 : chaque groupe contient la lettre R. Série 2 : chaque groupe contient la lettre U. L’unique proposition contenant à la fois R et U est TRU (A).",
+    "shortMethod": "Présence de R ∩ présence de U → TRU."
+  },
+  {
+    "id": "TR-LOG-133",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-consecutives-inv",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : BAF — MLQ — TSR — ZYW\n• Série 2 : KJL — PBQ — VDW — RNS\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "OMQ",
+      "GFH",
+      "EDG",
+      "PON",
+      "SRV"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare les rangs des deux premières lettres dans la Série 1, puis de la première et de la troisième dans la Série 2.",
+    "explanation": "Série 1 : la 2e lettre précède immédiatement la 1re dans l’alphabet (B→A, M→L, T→S, Z→Y). Série 2 : la 3e lettre suit immédiatement la 1re (K→L, P→Q, V→W, R→S). Seul GFH vérifie F = G − 1 et H = G + 1 (B).",
+    "shortMethod": "L₂ = L₁ − 1 ∩ L₃ = L₁ + 1 → GFH."
+  },
+  {
+    "id": "TR-LOG-134",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-palindrome-double",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : ABA — KMK — RDR — ZPZ\n• Série 2 : BFF — CKK — HPP — MWW\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "DTT",
+      "LLL",
+      "GKG",
+      "NNM",
+      "VSV"
+    ],
+    "correctIndex": 1,
+    "hint": "Observe quelles positions portent des lettres identiques dans chaque série.",
+    "explanation": "Série 1 : la 1re et la 3e lettre sont identiques (format ABA). Série 2 : la 2e et la 3e lettre sont identiques (format ABB). Réunir les deux impose trois lettres identiques : seul LLL convient (B).",
+    "shortMethod": "L₁ = L₃ ∩ L₂ = L₃ ⇒ L₁ = L₂ = L₃ → LLL."
+  },
+  {
+    "id": "TR-LOG-135",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-position-fixe",
+    "difficulty": 1,
+    "prompt": "Double série (intersection) :\n• Série 1 : GNA — LNP — RNT — VNZ\n• Série 2 : CAL — FBL — HCL — PDL\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "BNM",
+      "MNS",
+      "KNT",
+      "WNY",
+      "DNL"
+    ],
+    "correctIndex": 4,
+    "hint": "Regarde quelle lettre occupe une position fixe dans la Série 1 et dans la Série 2.",
+    "explanation": "Série 1 : la lettre centrale est toujours N. Série 2 : la dernière lettre est toujours L. Seul DNL place N au centre et L à la fin (E).",
+    "shortMethod": "Position 2 = N ∩ Position 3 = L → DNL."
+  },
+  {
+    "id": "TR-LOG-136",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-ecart-constant",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : ACE — GIK — MOQ — SUW\n• Série 2 : ABK — EFM — ILP — OQR\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "CEG",
+      "DFH",
+      "EGJ",
+      "FHJ",
+      "IKM"
+    ],
+    "correctIndex": 4,
+    "hint": "Calcule l’écart entre les lettres dans la Série 1 et regarde la nature de la première lettre dans la Série 2.",
+    "explanation": "Série 1 : les trois lettres progressent de +2 en +2 dans l’alphabet. Série 2 : chaque groupe commence par une voyelle (A, E, I, O). Parmi les choix, EGJ progresse de +2 puis +3 ; seul IKM (I=9, K=11, M=13) commence par une voyelle et suit +2 / +2 (E).",
+    "shortMethod": "Progression +2 / +2 ∩ initiale voyelle → IKM."
+  },
+  {
+    "id": "TR-LOG-137",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-somme-rangs",
+    "difficulty": 3,
+    "prompt": "Double série (intersection) :\n• Série 1 : BDF — CEH — DGK — EFL\n• Série 2 : AAB — BBD — CCF — EEJ\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "FFL",
+      "GGM",
+      "HHQ",
+      "DDI",
+      "CCJ"
+    ],
+    "correctIndex": 0,
+    "hint": "Convertis chaque lettre en son rang (A = 1, B = 2…) dans la Série 1 ; repère les lettres doublées dans la Série 2.",
+    "explanation": "Série 1 : rang(1re lettre) + rang(2e lettre) = rang(3e lettre) (B2+D4=F6, C3+E5=H8, D4+G7=K11, E5+F6=K11). Série 2 : les deux premières lettres sont identiques. Seul FFL vérifie F = F et 6 + 6 = 12 (L). Réponse A.",
+    "shortMethod": "rang(L₁) + rang(L₂) = rang(L₃) ∩ L₁ = L₂ → FFL."
+  },
+  {
+    "id": "TR-LOG-138",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-symetrie-alphabet",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : AZ — BY — CX — DW\n• Série 2 : AE — IM — OT — UB\nQuel groupe de deux lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "IR",
+      "JQ",
+      "KP",
+      "LO",
+      "MN"
+    ],
+    "correctIndex": 0,
+    "hint": "Additionne les rangs alphabétiques des deux lettres dans la Série 1 ; observe la première lettre dans la Série 2.",
+    "explanation": "Série 1 : les deux lettres sont symétriques dans l’alphabet (somme des rangs = 27 : A1+Z26, B2+Y25, C3+X24, D4+W23). Série 2 : la première lettre est une voyelle. Seul IR (I=9, R=18, 9+18=27 et I voyelle) vérifie les deux règles (A).",
+    "shortMethod": "Somme des rangs = 27 ∩ initiale voyelle → IR."
+  },
+  {
+    "id": "TR-LOG-139",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-ordre-croissant-voyelles",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : BFJ — CGK — DHL — MQU\n• Série 2 : EAI — OEU — IAO — UEA\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "AEO",
+      "EIU",
+      "IOA",
+      "UOI",
+      "AEI"
+    ],
+    "correctIndex": 4,
+    "hint": "Calcule les écarts entre les rangs dans la Série 1, puis observe la catégorie des lettres dans la Série 2.",
+    "explanation": "Série 1 : les rangs progressent de +4 en +4 (B2-F6-J10, C3-G7-K11, D4-H8-L12, M13-Q17-U21). Série 2 : groupes composés uniquement de voyelles. Seul AEI (1, 5, 9) respecte les deux critères (E).",
+    "shortMethod": "Écarts +4 / +4 ∩ voyelles uniquement → AEI."
+  },
+  {
+    "id": "TR-LOG-140",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-consecutives-fin",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : TCD — AGH — UKL — HWX\n• Série 2 : OPB — JKF — DEW — MNZ\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "ANO",
+      "CDK",
+      "MNO",
+      "WFD",
+      "AIO"
+    ],
+    "correctIndex": 2,
+    "hint": "Repère quelles paires de lettres se suivent immédiatement dans l’alphabet pour chaque série.",
+    "explanation": "Série 1 : les deux dernières lettres sont consécutives (CD, GH, KL, WX). Série 2 : les deux premières lettres sont consécutives (OP, JK, DE, MN). L’intersection exige trois lettres consécutives : seul MNO convient (C).",
+    "shortMethod": "L₂–L₃ consécutives ∩ L₁–L₂ consécutives ⇒ trois lettres consécutives → MNO."
+  },
+  {
+    "id": "TR-LOG-141",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "variantGroup": "log-ds-lettres-consonnes-double",
+    "difficulty": 2,
+    "prompt": "Double série (intersection) :\n• Série 1 : BKL — MPR — STV — DFG\n• Série 2 : KAA — MBB — PDD — RFF\nQuel groupe de lettres appartient à la fois à la Série 1 et à la Série 2 ?",
+    "choices": [
+      "NEE",
+      "LTT",
+      "TUU",
+      "BII",
+      "KOO"
+    ],
+    "correctIndex": 1,
+    "hint": "Vérifie la présence éventuelle de voyelles dans la Série 1, et les lettres répétées dans la Série 2.",
+    "explanation": "Série 1 : aucune voyelle (consonnes uniquement). Série 2 : les deux dernières lettres sont identiques. Seul LTT ne contient aucune voyelle et termine par deux lettres identiques (B).",
+    "shortMethod": "Consonnes uniquement ∩ L₂ = L₃ → LTT."
+  },
+  {
+    "id": "TR-LOG-142",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-serie-operations",
+    "variantGroup": "log-coins-barres-carres",
+    "difficulty": 2,
+    "prompt": "On observe trois cartes comportant chacune une lettre et un nombre placés dans deux coins adjacents, qui tournent d’un quart de tour dans le sens horaire d’une carte à la suivante :\n• Carte 1 : E (haut-gauche) et 25 (haut-droite)\n• Carte 2 : N (haut-droite) et 16 (bas-droite)\n• Carte 3 : T (bas-droite) et 9 (bas-gauche)\nQuelle est la Carte 4 ?",
+    "choices": [
+      "I (bas-gauche) et 4 (haut-gauche)",
+      "I (haut-gauche) et 4 (bas-gauche)",
+      "F (bas-gauche) et 4 (haut-gauche)",
+      "I (bas-gauche) et 3 (haut-gauche)",
+      "L (bas-gauche) et 4 (haut-gauche)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compte le nombre de segments rectilignes (barres) qui forment chaque lettre, et identifie les carrés parfaits.",
+    "explanation": "Trois règles agissent ensemble : 1) le nombre de barres des lettres décroît de 1 (E = 4, N = 3, T = 2, donc I = 1 barre) ; 2) les nombres sont les carrés décroissants 5² = 25, 4² = 16, 3² = 9, donc 2² = 4 ; 3) chaque élément avance d’un coin dans le sens horaire, ce qui place I en bas-gauche et 4 en haut-gauche (A).",
+    "shortMethod": "Décomposer séparément lettres (barres : 4→3→2→1), nombres (carrés : 25→16→9→4) et rotation horaire."
+  },
+  {
+    "id": "TR-LOG-143",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-serie-critere",
+    "family": "log-serie-ecarts",
+    "variantGroup": "log-triplets-premiers",
+    "difficulty": 2,
+    "prompt": "Chaque case regroupe trois nombres premiers consécutifs dans l’ordre croissant :\n• Case 1 : (2 ; 3 ; 5)\n• Case 2 : (7 ; 11 ; 13)\n• Case 3 : (17 ; 19 ; 23)\nQuel triplet complète la Case 4 ?",
+    "choices": [
+      "(25 ; 29 ; 31)",
+      "(27 ; 29 ; 31)",
+      "(29 ; 31 ; 37)",
+      "(29 ; 33 ; 37)",
+      "(31 ; 37 ; 41)"
+    ],
+    "correctIndex": 2,
+    "hint": "Vérifie que chaque nombre du triplet est premier (25 = 5×5, 27 = 3×9 et 33 = 3×11 ne le sont pas).",
+    "explanation": "La suite énumère les nombres premiers consécutifs trois par trois. Après 23, les trois nombres premiers suivants sont 29, 31 et 37 (C).",
+    "shortMethod": "Éliminer d’emblée les triplets contenant un multiple évident de 3 ou 5 (25, 27, 33)."
   }
 ]
