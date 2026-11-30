@@ -383,5 +383,15 @@
       "Une restauratrice trouve dans un cahier de comptes une page évidée d’un petit rectangle. Elle imagine un chiffre compromettant découpé par un caissier. Lorsqu’elle ferme le cahier, vingt pages plus loin, une vieille gravure de cheval apparaît exactement dans la fenêtre. Sur les bords du trou, la main d’un enfant a tracé un rideau.",
       "Elle inscrit les deux observations dans sa fiche. L’histoire du petit théâtre lui paraît désormais plus vraisemblable. Elle s’arrête pourtant avant de raconter que l’enfant a découpé la page : il a très bien pu dessiner autour d’un trou déjà là."
     ]
+  },
+  {
+    "id": "PASS-TR-40",
+    "pool": "training",
+    "title": "Concentration bancaire et accès des petites entreprises au crédit",
+    "sourceNote": "Texte original d’entraînement Déclic",
+    "paragraphs": [
+      "Contrairement à une idée reçue dans l’analyse financière contemporaine, la concentration du marché bancaire ne réduit pas mécaniquement l’accès des petites entreprises au crédit. Une étude comparative menée entre 2012 et 2022 dans quatorze économies européennes montre que, dans les systèmes dominés par quelques grands établissements, les banques investissent davantage dans la collecte d’informations qualitatives sur leurs emprunteurs. Ce suivi relationnel atténue l’asymétrie d’information, en particulier lors des phases de contraction conjoncturelle, où les banques faiblement capitalisées tendent au contraire à rationner brusquement leurs prêts.",
+      "Toutefois, cet effet stabilisateur ne s’observe pleinement que lorsque la concurrence demeure contestable grâce à des barrières réglementaires modérées à l’entrée. En l’absence d’une telle menace concurrentielle, la rente de situation l’emporte sur l’incitation à financer les projets innovants, dont le profil de risque reste difficilement modélisable."
+    ]
   }
 ]

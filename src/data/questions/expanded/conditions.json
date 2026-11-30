@@ -3364,5 +3364,55 @@
         "explanation": "Tu as cru qu’il fallait (1) pour le nombre de joueurs et (2) pour le nombre de parties par joueur, alors que chacun détermine déjà l’autre."
       }
     ]
+  },
+  {
+    "id": "TR-COND-121",
+    "pool": "training",
+    "subtest": "conditions",
+    "skillId": "cond-contre-exemple",
+    "family": "cm-equations",
+    "difficulty": 3,
+    "prompt": "Soit n un entier relatif. Quelle est la valeur de n ?",
+    "statements": [
+      "(1) n³ = 4n",
+      "(2) n(n + 4) = −4"
+    ],
+    "choices": [
+      "L’information (1) seule suffit pour répondre, mais l’information (2) seule ne suffit pas.",
+      "L’information (2) seule suffit pour répondre, mais l’information (1) seule ne suffit pas.",
+      "Les informations (1) et (2) prises ensemble suffisent, mais aucune des deux prise seule ne suffit.",
+      "Chaque information prise séparément suffit pour répondre.",
+      "Les deux informations, même prises ensemble, ne suffisent pas pour répondre."
+    ],
+    "correctIndex": 1,
+    "hint": "Ne divise jamais une équation par n sans tester n = 0, et développe (2) pour vérifier s’il s’agit d’une identité remarquable.",
+    "explanation": "(1) seule : n³ − 4n = n(n − 2)(n + 2) = 0, donc n ∈ {−2 ; 0 ; 2}. Trois valeurs entières conviennent → (1) ne suffit pas. (2) seule : n(n + 4) = −4 équivaut à n² + 4n + 4 = 0, soit (n + 2)² = 0, ce qui impose l’unique solution n = −2 (cohérente avec (1)). L’information (2) seule suffit : réponse B.",
+    "shortMethod": "Factorise toujours au lieu de diviser par l’inconnue (qui masque n = 0), et ramène une équation du second degré à zéro pour repérer un carré parfait (solution unique).",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Oubli des cas nul et négatif dans (1)",
+        "explanation": "Diviser n³ = 4n par n élimine la solution n = 0, et prendre la racine positive de n² = 4 oublie n = −2 : (1) laisse trois valeurs possibles."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "conditions-melange-1-et-2",
+        "label": "Équation du second degré jugée insuffisante à tort",
+        "explanation": "Une équation du second degré peut n’avoir qu’une seule solution : n² + 4n + 4 = (n + 2)² = 0 fixe déjà n = −2 sans recourir à (1)."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "conditions-oubli-contre-exemple",
+        "label": "Contre-exemple manqué sur (1)",
+        "explanation": "Même si (2) suffit seule, (1) admet trois solutions (−2, 0 et 2) et ne permet donc pas de conclure isolément."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "conditions-confusion-c-et-e",
+        "label": "Solution unique non identifiée dans (2)",
+        "explanation": "En développant (2), on obtient (n + 2)² = 0, ce qui détermine une valeur unique (n = −2)."
+      }
+    ]
   }
 ]

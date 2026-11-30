@@ -8,15 +8,15 @@
     "difficulty": 1,
     "prompt": "Une cantine veut réduire les restes de pain. Elle proposera des demi-pains avec possibilité d’en reprendre à volonté. « Ceux qui ont peu faim en jetteront moins », prévoit la gérante.\n\nQuelle condition implicite relie le dispositif à la prévision ?",
     "choices": [
-      "Tous les convives prendront exactement un demi-pain.",
-      "Le pain restant pourra être vendu le lendemain.",
-      "Certains convives qui laissent du pain choisiront d’abord une plus petite portion.",
-      "Le prix de la farine restera stable.",
-      "Personne ne reviendra chercher de pain."
+      "Tous les convives prendront systématiquement un seul demi-pain au repas.",
+      "Le pain non consommé au service pourra être revendu dès le lendemain.",
+      "Certains convives qui jettent du pain prendront d’abord un demi-pain.",
+      "Le coût d’achat des demi-pains restera équivalent au budget précédent.",
+      "Aucun convive ayant peu faim ne reviendra demander une seconde part."
     ],
     "correctIndex": 2,
     "hint": "Imagine ce qui arriverait si les convives reprenaient d’emblée autant de pain qu’avant.",
-    "explanation": "Le changement de quantité servie doit modifier au moins certaines prises initiales. Une reprise ultérieure reste compatible avec le dispositif et le prix de la farine ne change pas ce mécanisme.",
+    "explanation": "Le dispositif ne réduit le gaspillage que si au moins certains convives qui laissent du pain choisissent d’abord un demi-pain (C). Il n’impose pas que tous le fassent (A) ni qu’aucun ne reprenne du pain (E), et le budget (D) ou la revente (B) ne conditionnent pas la baisse des restes.",
     "shortMethod": "L’hypothèse implicite est le maillon manquant indispensable : si tu la nies, la conclusion ne tient plus.",
     "family": "rais-hypothese-implicite"
   },
@@ -29,15 +29,15 @@
     "difficulty": 2,
     "prompt": "Le kiosque A a enregistré 18 retours de livres abîmés cette année, le kiosque B seulement 9. La responsable affirme qu’un livre emprunté à A risque davantage d’être rendu abîmé.\n\nQuelle donnée manque le plus directement ?",
     "choices": [
-      "Le prix du livre le plus cher dans chaque kiosque.",
-      "Le nombre de jours de pluie dans la région.",
-      "La proportion de livres illustrés dans la collection nationale.",
-      "Le nombre de kiosques disparus l’an dernier.",
-      "Le nombre total de prêts dans chaque kiosque pendant cette année."
+      "Le coût moyen de remplacement des livres abîmés dans chaque kiosque.",
+      "La part de lecteurs empruntant des ouvrages fragiles dans le secteur.",
+      "La proportion de livres illustrés présents dans la collection locale.",
+      "Le nombre de retours abîmés enregistrés par les kiosques l’an passé.",
+      "Le nombre total de prêts réalisés dans chaque kiosque sur l’année."
     ],
     "correctIndex": 4,
     "hint": "Transforme les nombres de retours en risques par prêt.",
-    "explanation": "Dix-huit retours sur 1 800 prêts représentent un risque inférieur à neuf sur 90. Le prix peut modifier le coût du dommage mais ne fournit pas le dénominateur.",
+    "explanation": "Dix-huit retours sur 1 800 prêts représentent un risque inférieur à neuf sur 90 : il manque le nombre total de prêts (E) pour calculer un taux. Le coût de remplacement (A), la fragilité (B), les illustrations (C) ou l’historique (D) ne fournissent pas ce dénominateur.",
     "shortMethod": "Nomme précisément l’erreur de passage entre prémisses et conclusion (corrélation/causalité, échantillon biaisé, glissement de sens).",
     "family": "rais-faille"
   },
@@ -50,15 +50,15 @@
     "difficulty": 1,
     "prompt": "« Il faut maintenir l’arrêt du samedi. Cet arrêt est peu fréquenté, je le reconnais. Mais pour plusieurs habitants sans voiture, c’est le seul moyen d’aller au marché. »\n\nQuelle proposition la personne cherche-t-elle à faire accepter ?",
     "choices": [
-      "L’arrêt du samedi mérite d’être maintenu.",
-      "L’arrêt attire peu de voyageurs.",
-      "Plusieurs habitants n’ont pas de voiture.",
-      "Le marché se tient le samedi.",
-      "La ligne est bénéficiaire le samedi."
+      "L’arrêt de bus du samedi doit être maintenu.",
+      "Cet arrêt attire peu de voyageurs le samedi.",
+      "Plusieurs habitants du bourg sont sans voiture.",
+      "Le marché hebdomadaire se tient chaque samedi.",
+      "La ligne de bus est rentable chaque samedi."
     ],
     "correctIndex": 0,
     "hint": "Distingue la recommandation du constat qui lui sert d’appui.",
-    "explanation": "Le maintien est la décision défendue dès la première phrase. La faible fréquentation est une concession et l’absence d’alternative fournit un motif.",
+    "explanation": "Le maintien de l’arrêt est la décision défendue dès la première phrase (A). La faible fréquentation (B) est une concession, l’absence de voiture (C) une prémisse, la tenue du marché (D) un contexte et la rentabilité (E) une extrapolation.",
     "shortMethod": "Distingue l’affirmation que l’auteur cherche à établir (la conclusion) des faits ou raisons avancés pour l’étayer (les prémisses).",
     "family": "rais-conclusion"
   },
@@ -71,15 +71,15 @@
     "difficulty": 2,
     "prompt": "Dans un atelier, une signalétique colorée semble réduire les erreurs de rangement. Le même mois, l’équipe a aussi suivi une formation au rangement.\n\nQuelle observation aiderait le plus à isoler l’apport des couleurs ?",
     "choices": [
-      "Les agents disent avoir apprécié la formation.",
-      "Le prix des étiquettes était inférieur au budget prévu.",
-      "Le nombre d’erreurs a diminué après la mise en place des deux mesures.",
-      "À formation identique, des zones comparables attribuées au hasard avec couleurs présentent moins d’erreurs que celles sans couleurs.",
-      "La formation citait l’exemple d’autres ateliers."
+      "Les agents déclarent avoir jugé la formation claire et la signalétique très utile.",
+      "Le coût total des étiquettes colorées est resté inférieur au prix de la formation.",
+      "Le taux d’erreurs a nettement chuté le mois suivant l’application des mesures.",
+      "À formation identique, les zones tirées au sort avec couleurs font moins d’erreurs.",
+      "D’autres ateliers ayant suivi la même formation ont aussi réduit leurs erreurs."
     ],
     "correctIndex": 3,
     "hint": "Cherche une comparaison où la formation reste la même.",
-    "explanation": "Les zones avec et sans couleurs diffèrent sur le facteur à tester. La simple baisse après les deux mesures les laisse confondues, et la satisfaction ne mesure pas les erreurs.",
+    "explanation": "Comparer des zones tirées au sort avec et sans couleurs à formation identique (D) isole directement l’effet propre de la signalétique. La baisse globale (C) laisse les deux facteurs confondus, l’avis des agents (A) ou le coût (B) ne mesurent pas l’efficacité, et d’autres ateliers formés (E) soutiennent plutôt l’effet de la formation.",
     "shortMethod": "Pour renforcer un argument, retiens l’information qui consolide le lien entre preuve et conclusion ou écarte une cause concurrente.",
     "family": "rais-renforcer"
   },
@@ -94,13 +94,13 @@
     "choices": [
       "Toute exposition itinérante emploie des projecteurs anciens.",
       "Certaines expositions itinérantes nécessitent une visite technique.",
-      "Seules les expositions itinérantes nécessitent une visite.",
-      "Toute exposition visitée emploie un projecteur ancien.",
-      "Il existe une exposition itinérante qui n’a pas besoin de visite."
+      "Seules les expositions itinérantes nécessitent cette visite.",
+      "Toute exposition visitée emploie des projecteurs anciens.",
+      "Certaines expositions itinérantes évitent toute visite technique."
     ],
     "correctIndex": 1,
     "hint": "Suis les expositions dont l’existence est effectivement annoncée.",
-    "explanation": "Celles qui sont à la fois itinérantes et équipées de projecteurs anciens entrent dans la règle. La règle ne s’inverse pas et ne porte pas sur toutes les itinérantes.",
+    "explanation": "Les expositions qui sont à la fois itinérantes et équipées de projecteurs anciens entrent dans la règle et nécessitent donc une visite technique (B). La règle ne vaut pas pour toutes les itinérantes (A), ne leur est pas réservée (C), ne s’inverse pas (D) et n’exclut pas que toutes nécessitent une visite (E).",
     "shortMethod": "Ne retiens que ce qui est logiquement garanti par les prémisses, sans extrapoler ni inverser une implication.",
     "family": "rais-deduction-certaine"
   },
@@ -113,15 +113,15 @@
     "difficulty": 2,
     "prompt": "À la sortie d’un concert gratuit, 94 % des spectateurs interrogés souhaitent que tous les concerts municipaux soient gratuits. Un élu attribue ce souhait à 94 % de la population.\n\nQuelle objection vise le passage des réponses à la population ?",
     "choices": [
-      "Le questionnaire a été imprimé en noir.",
-      "Le concert s’est terminé après le dernier morceau.",
-      "Les personnes venues à un concert gratuit peuvent être particulièrement sensibles au prix.",
-      "Certains spectateurs se sont déplacés en tramway.",
-      "Le résultat a été arrondi à l’unité."
+      "Le questionnaire a été soumis oralement par des bénévoles favorables au projet.",
+      "La gratuité généralisée des concerts obligerait la commune à réduire son budget.",
+      "Les spectateurs venus à un concert gratuit sont plus sensibles à la gratuité.",
+      "Une part importante des spectateurs présents habite déjà le quartier du concert.",
+      "Les réponses recueillies ont été arrondies à l’unité sur le bilan communiqué."
     ],
     "correctIndex": 2,
     "hint": "Compare les personnes accessibles à l’enquête et celles que désigne la conclusion.",
-    "explanation": "Le public recruté par la gratuité risque de différer des habitants absents. Un arrondi peut déplacer légèrement le chiffre mais ne résout pas ce biais de recrutement.",
+    "explanation": "L’échantillon est recruté précisément sur un événement gratuit : les personnes présentes sont surreprésentées parmi celles qui valorisent la gratuité (C), ce qui empêche d’extrapoler à toute la population. L’impact budgétaire (B) déplace le débat hors de la représentativité statistique.",
     "shortMethod": "Nomme précisément l’erreur de passage entre prémisses et conclusion (corrélation/causalité, échantillon biaisé, glissement de sens).",
     "family": "rais-faille"
   },
@@ -134,15 +134,15 @@
     "difficulty": 3,
     "prompt": "« La place manque pour les ateliers associatifs. Donnons le créneau libre à l’atelier qui accueillera le plus de personnes, même si un autre est le seul accessible aux débutants. »\n\nQuel principe de décision ce raisonnement privilégie-t-il ?",
     "choices": [
-      "Tout atelier très fréquenté est accessible aux débutants.",
-      "Un atelier débutant ne reçoit jamais assez d’inscriptions.",
-      "Aucun autre atelier ne pourra être créé.",
-      "Les ateliers associatifs devraient tous durer aussi longtemps.",
-      "À ce créneau, le nombre de bénéficiaires doit primer sur l’accessibilité aux débutants."
+      "Tout atelier très fréquenté reste par principe accessible aux personnes débutantes.",
+      "Un atelier destiné aux débutants recueille toujours trop peu de nouvelles demandes.",
+      "Aucun autre créneau associatif ne pourra être ouvert avant la saison prochaine.",
+      "Tous les ateliers associatifs devraient obtenir un créneau de durée identique.",
+      "Sur ce créneau, le nombre de bénéficiaires prime sur l’accès des débutants."
     ],
     "correctIndex": 4,
     "hint": "Repère les deux valeurs que le choix met en concurrence.",
-    "explanation": "La recommandation tranche explicitement entre effectif et accès des novices. Elle n’affirme ni incompatibilité générale ni impossibilité d’agir plus tard.",
+    "explanation": "La recommandation tranche explicitement en faveur de l’effectif au détriment de l’accessibilité aux débutants sur ce créneau (E). Elle n’affirme ni compatibilité générale (A), ni échec systématique des ateliers débutants (B), ni impossibilité d’ouvrir un autre créneau plus tard (C).",
     "shortMethod": "L’hypothèse implicite est le maillon manquant indispensable : si tu la nies, la conclusion ne tient plus.",
     "family": "rais-hypothese-implicite"
   },
@@ -155,15 +155,15 @@
     "difficulty": 2,
     "prompt": "Dans les quartiers où l’on compte beaucoup de mécaniciens à vélo, les vélos sont aussi plus nombreux. « Installer un mécanicien suffit donc à faire naître la demande », conclut un commerçant.\n\nQuel scénario propose le plus directement le sens causal inverse ?",
     "choices": [
-      "Les mécaniciens choisissent de s’établir là où une clientèle cycliste existe déjà.",
-      "Une baisse de loyer encourage tous les commerces du quartier.",
-      "Les mécaniciens vendent des outils de plusieurs marques.",
-      "Les clients se déplacent parfois à pied.",
-      "Les vélos sont plus visibles au printemps."
+      "Les mécaniciens s’implantent là où une clientèle cycliste nombreuse existe déjà.",
+      "La création de pistes cyclables attire simultanément des habitants et des ateliers.",
+      "Les ateliers de réparation vendent aussi des accessoires à des passants locaux.",
+      "La plupart des habitants du quartier alternent chaque semaine marche et vélo.",
+      "La fréquentation cycliste progresse au printemps dans la majorité des quartiers."
     ],
     "correctIndex": 0,
     "hint": "Inverse la direction précise du lien proposé.",
-    "explanation": "Une clientèle préexistante qui attire les ateliers fait aller la cause des vélos vers les mécaniciens. Un loyer favorable serait une cause commune, ce qui est une autre objection.",
+    "explanation": "Si les mécaniciens choisissent les quartiers déjà riches en cyclistes (A), la causalité va de la demande vers l’installation d’ateliers, à l’inverse exact de la thèse du commerçant. Les pistes cyclables (B) renvoient à une troisième cause commune plutôt qu’à la causalité inversée.",
     "shortMethod": "Pour affaiblir un argument, attaque directement l’hypothèse implicite ou introduis une explication alternative crédible.",
     "family": "rais-affaiblir-objection"
   },
@@ -176,15 +176,15 @@
     "difficulty": 1,
     "prompt": "« Certes, aligner tous les pupitres facilite le nettoyage. Cela ne suffit pas à justifier cet agencement, puisque notre répétition exige que les musiciens se voient. »\n\nQuel rôle joue la première phrase ?",
     "choices": [
-      "Elle énonce la décision finale d’aligner les pupitres.",
-      "Elle refuse que le nettoyage soit facilité.",
-      "Elle présente la condition nécessaire pour se voir.",
-      "Elle admet un avantage dont l’importance est ensuite limitée.",
-      "Elle formule une objection contre tout nettoyage."
+      "Elle énonce la décision définitive d’aligner les pupitres.",
+      "Elle conteste que cet agencement facilite le nettoyage.",
+      "Elle formule la condition nécessaire pour bien se voir.",
+      "Elle concède un avantage dont la portée reste limitée.",
+      "Elle oppose un argument de principe contre le nettoyage."
     ],
     "correctIndex": 3,
     "hint": "Observe ce que l’auteur accorde avant de défendre sa priorité.",
-    "explanation": "La facilité d’entretien est reconnue. La seconde phrase en limite le poids face aux besoins musicaux, sans nier qu’elle existe.",
+    "explanation": "Introduite par « Certes », la première phrase concède un avantage réel (la facilité de nettoyage) dont la seconde phrase limite aussitôt le poids face aux besoins de la répétition (D).",
     "shortMethod": "Distingue l’affirmation que l’auteur cherche à établir (la conclusion) des faits ou raisons avancés pour l’étayer (les prémisses).",
     "family": "rais-conclusion"
   },
@@ -197,15 +197,15 @@
     "difficulty": 1,
     "prompt": "Un règlement serait, dit-on, « compris par toute personne qui sait lire la langue dans laquelle il est écrit ».\n\nQuel cas réfuterait cette affirmation ?",
     "choices": [
-      "Un lecteur trouve le règlement long et le comprend.",
-      "Une lectrice de cette langue explique correctement les mots mais se méprend sur la règle formulée.",
-      "Une personne ne sachant pas lire demande une explication.",
-      "Une traduction du règlement existe.",
-      "Un lecteur applique la règle sans la relire."
+      "Un lecteur maîtrisant cette langue juge le texte complexe mais saisit la règle.",
+      "Une lectrice de cette langue comprend les mots mais méconnaît la règle posée.",
+      "Une personne ne lisant pas cette langue demande une explication orale du texte.",
+      "Une version traduite du règlement comporte des formulations jugées trop ambiguës.",
+      "Un lecteur applique spontanément la règle d’usage sans avoir relu le règlement."
     ],
     "correctIndex": 1,
     "hint": "Pour réfuter « toute personne », cherche un cas qui remplit la condition et manque le résultat.",
-    "explanation": "La lectrice entre dans le groupe visé et ne comprend pas la règle. Une personne qui ne lit pas la langue est extérieure à la condition.",
+    "explanation": "Pour réfuter « toute personne qui sait lire la langue comprend le règlement », il faut un contre-exemple qui remplit la condition (lire la langue) sans vérifier le résultat (comprendre la règle) : c’est le cas en B. Une personne qui ne lit pas la langue (C) est hors périmètre.",
     "shortMethod": "Pour affaiblir un argument, attaque directement l’hypothèse implicite ou introduis une explication alternative crédible.",
     "family": "rais-affaiblir-objection"
   },
@@ -218,15 +218,15 @@
     "difficulty": 2,
     "prompt": "La malle sera livrée soit au dépôt, soit à la salle, à l’exclusion de tout autre lieu. Si elle arrive à la salle, la gardienne envoie un message le jour même. La journée de livraison est passée sans message de la gardienne.\n\nQuelle conclusion suit des règles annoncées ?",
     "choices": [
-      "La gardienne était nécessairement au dépôt.",
+      "La gardienne attendait la livraison au dépôt.",
       "La malle a été livrée dans les deux lieux.",
-      "La malle a été livrée au dépôt.",
-      "La salle était fermée.",
-      "Tout message de la gardienne annoncerait une livraison."
+      "La malle a nécessairement été livrée au dépôt.",
+      "La salle de réception est restée fermée ce jour.",
+      "Tout message envoyé annonce une livraison reçue."
     ],
     "correctIndex": 2,
     "hint": "Écarte le lieu dont la conséquence obligatoire manque.",
-    "explanation": "L’absence de message exclut la salle, et le dépôt est la seule autre destination. La cause de l’absence de message et la présence de la gardienne au dépôt ne sont pas données.",
+    "explanation": "L’absence de message exclut une arrivée à la salle (contraposée), et le dépôt est l’unique autre lieu possible (C). La présence de la gardienne au dépôt (A), la fermeture de la salle (D) et la réciproque sur les messages (E) ne sont pas garanties.",
     "shortMethod": "Ne retiens que ce qui est logiquement garanti par les prémisses, sans extrapoler ni inverser une implication.",
     "family": "rais-deduction-certaine"
   },
@@ -239,15 +239,15 @@
     "difficulty": 3,
     "prompt": "Une école attribue à sa nouvelle méthode ses meilleurs résultats de juin par rapport à juin dernier. L’examen a changé d’une année sur l’autre.\n\nQuelle information soutiendrait le plus directement la comparabilité des deux moyennes ?",
     "choices": [
-      "Les sujets de cette année étaient imprimés sur le même papier.",
-      "La nouvelle méthode demande moins de cahiers.",
-      "Les professeurs ont corrigé plus vite cette année.",
-      "Les deux versions comportaient le mot « examen ».",
-      "Un échantillon indépendant de même niveau a obtenu des scores équivalents aux deux versions dans des conditions identiques."
+      "Les deux sessions d’examen ont respecté la même durée et le même barème.",
+      "La nouvelle méthode a permis aux enseignants de finir le programme plus tôt.",
+      "Les copies des deux promotions ont été corrigées par les mêmes professeurs.",
+      "Les deux sujets portaient sur les mêmes chapitres officiels du programme.",
+      "Un groupe témoin de niveau égal a obtenu les mêmes scores aux deux versions."
     ],
     "correctIndex": 4,
     "hint": "Vérifie si la difficulté de l’instrument de mesure est comparable.",
-    "explanation": "Des performances équivalentes à niveau et conditions fixés soutiennent une difficulté comparable. La vitesse de correction et l’aspect matériel ne le garantissent pas.",
+    "explanation": "Des scores équivalents obtenus par un groupe témoin de niveau identique aux deux versions (E) prouvent directement que la difficulté de l’examen n’a pas baissé. Même durée (A), mêmes correcteurs (C) ou mêmes chapitres (D) n’empêchent pas un sujet plus facile.",
     "shortMethod": "Nomme précisément l’erreur de passage entre prémisses et conclusion (corrélation/causalité, échantillon biaisé, glissement de sens).",
     "family": "rais-faille"
   },
@@ -260,15 +260,15 @@
     "difficulty": 2,
     "prompt": "« Trois équipes ont essayé le casier à clés. Pour deux d’entre elles, les échanges de clés ont gagné du temps. Il serait raisonnable de proposer un essai aux autres équipes volontaires. »\n\nQuelle reformulation conserve la portée de la conclusion ?",
     "choices": [
-      "Les résultats donnent une raison d’offrir un essai aux autres équipes intéressées.",
-      "Toutes les équipes doivent installer immédiatement le casier.",
-      "La troisième équipe a nécessairement perdu du temps.",
-      "Le casier a supprimé tous les problèmes de clés.",
+      "Ces résultats justifient de proposer un essai aux équipes volontaires.",
+      "Toutes les équipes du service doivent installer le casier sans délai.",
+      "La troisième équipe a nécessairement perdu du temps avec le casier.",
+      "Le casier à clés a définitivement résolu tous les retards d’échange.",
       "Les autres équipes gagneront autant de temps que les deux premières."
     ],
     "correctIndex": 0,
     "hint": "Préserve le statut d’essai et le caractère volontaire.",
-    "explanation": "La conclusion justifie une proposition limitée. Ni l’obligation générale ni la promesse d’un gain futur ne figurent dans l’argument.",
+    "explanation": "La conclusion propose seulement un essai aux équipes volontaires (A). L’obligation générale (B), la perte de temps certaine de la troisième équipe (C), la disparition de tout retard (D) et la promesse d’un gain identique (E) dépassent toutes sa portée.",
     "shortMethod": "Distingue l’affirmation que l’auteur cherche à établir (la conclusion) des faits ou raisons avancés pour l’étayer (les prémisses).",
     "family": "rais-conclusion"
   },
@@ -281,15 +281,15 @@
     "difficulty": 2,
     "prompt": "Un relieur suppose que les pages de certains carnets se détachent parce que la nouvelle colle sèche mal quand l’atelier est froid.\n\nQuel résultat soutiendrait le plus précisément ce mécanisme ?",
     "choices": [
-      "La nouvelle colle arrive dans des pots plus petits.",
-      "Les carnets concernés ont une couverture appréciée.",
-      "Deux fournisseurs vendent la colle au même tarif.",
-      "À papier et collage identiques, la nouvelle colle reste humide plus longtemps au froid et les pages concernées se détachent davantage.",
-      "On a signalé des pages détachées dans d’autres villes sans relever la température."
+      "La nouvelle colle provient d’un fournisseur différent et se stocke moins bien.",
+      "Les carnets défectueux utilisent tous un papier plus épais que l’ancien stock.",
+      "L’atelier a constaté une hausse des retours clients après le changement de colle.",
+      "À papier égal, cette colle sèche plus lentement au froid et tient moins bien.",
+      "D’autres relieurs signalent des pages détachées sans avoir mesuré la température."
     ],
     "correctIndex": 3,
     "hint": "Cherche l’enchaînement température, séchage et tenue des pages.",
-    "explanation": "Le résultat relie les deux étapes supposées dans des conditions comparables. Des signalements sans mesure thermique ne testent pas le rôle du froid.",
+    "explanation": "L’observation D confirme directement l’enchaînement supposé (froid → séchage ralenti → moindre tenue) à papier constant. Un papier plus épais (B) introduit une cause concurrente, tandis que C et E n’isolent pas le rôle du froid.",
     "shortMethod": "Pour renforcer un argument, retiens l’information qui consolide le lien entre preuve et conclusion ou écarte une cause concurrente.",
     "family": "rais-renforcer"
   },
@@ -302,15 +302,15 @@
     "difficulty": 2,
     "prompt": "Pour choisir un local, la chorale élimine d’abord tout lieu sans accès de plain-pied, puis retient le moins cher parmi les lieux restants. L’Annexe coûte 40 € et a deux marches. Le Foyer coûte 55 € de plain-pied. La Serre coûte 60 € de plain-pied. Ces trois offres sont les seules.\n\nQuelle décision applique la règle ?",
     "choices": [
-      "Choisir l’Annexe.",
-      "Choisir le Foyer.",
-      "Choisir la Serre.",
-      "Tirer au sort entre le Foyer et la Serre.",
-      "Additionner les trois prix avant de choisir."
+      "Choisir l’Annexe parce qu’elle offre le tarif minimal.",
+      "Choisir le Foyer parmi les locaux de plain-pied.",
+      "Choisir la Serre parmi les locaux de plain-pied.",
+      "Tirer au sort entre les deux locaux de plain-pied.",
+      "Comparer le prix moyen des trois salles proposées."
     ],
     "correctIndex": 1,
     "hint": "Applique le critère éliminatoire avant le critère de classement.",
-    "explanation": "L’Annexe est exclue malgré son tarif. Parmi les lieux accessibles, 55 € est inférieur à 60 €, donc le Foyer l’emporte.",
+    "explanation": "Le critère d’accès de plain-pied est éliminatoire : l’Annexe est donc écartée malgré son tarif de 40 € (A). Entre le Foyer (55 €) et la Serre (60 €), le moins cher est le Foyer (B).",
     "shortMethod": "Ne retiens que ce qui est logiquement garanti par les prémisses, sans extrapoler ni inverser une implication.",
     "family": "rais-deduction-certaine"
   },
@@ -323,15 +323,15 @@
     "difficulty": 3,
     "prompt": "Un atelier annonce que chaque tasse réutilisable vendue évite la fabrication d’un gobelet jetable. Il compte ainsi toutes les tasses écoulées comme des gobelets évités.\n\nQuelle observation affaiblit le plus directement ce calcul ?",
     "choices": [
-      "Les tasses sont plus lourdes que les gobelets.",
-      "L’atelier vend aussi des théières.",
-      "Une partie des acheteurs utilisent déjà leur propre tasse et achètent la nouvelle pour remplacer celle-ci.",
-      "Les gobelets ont plusieurs couleurs.",
-      "Le tarif de la tasse est affiché à l’unité."
+      "La fabrication d’une tasse réutilisable consomme plus d’énergie que celle d’un gobelet.",
+      "L’atelier propose aussi des gourdes isothermes destinées aux mêmes clients quotidiens.",
+      "De nombreux acheteurs remplacent simplement une tasse réutilisable qu’ils utilisaient déjà.",
+      "Le prix unitaire d’une tasse réutilisable reste nettement supérieur à celui d’un gobelet.",
+      "Certains acheteurs conservent leur tasse réutilisable pendant plusieurs années au bureau."
     ],
     "correctIndex": 2,
     "hint": "Demande-toi ce que l’acheteur aurait utilisé sans l’achat.",
-    "explanation": "Le remplacement d’une tasse déjà réutilisable évite zéro gobelet dans ce cas. Le poids pourrait affecter un bilan environnemental mais ne dit rien sur le nombre de gobelets substitués.",
+    "explanation": "Remplacer une tasse déjà réutilisable n’évite aucun gobelet jetable, ce qui gonfle directement le décompte de l’atelier. Le coût énergétique ou le prix unitaire portent sur un autre critère, vendre des gourdes est hors sujet, et conserver sa tasse plusieurs années n’invalide pas la substitution initiale.",
     "shortMethod": "Nomme précisément l’erreur de passage entre prémisses et conclusion (corrélation/causalité, échantillon biaisé, glissement de sens).",
     "family": "rais-faille"
   },
@@ -344,15 +344,15 @@
     "difficulty": 2,
     "prompt": "« Une répétition générale révèle des difficultés invisibles quand chaque musicien travaille seul. Une journée d’essai avec toute l’équipe d’accueil devrait donc révéler des problèmes qui échappent aux formations individuelles. »\n\nQuelle ressemblance rend l’analogie pertinente ?",
     "choices": [
-      "Les deux équipes utilisent forcément la même salle.",
-      "Les musiciens et les agents ont les mêmes horaires.",
-      "Un essai ne peut réussir qu’en présence d’un public payant.",
-      "Les deux métiers exigent une lecture de partition.",
-      "La coordination entre participants peut soulever des difficultés absentes du travail individuel."
+      "Les deux activités mobilisent des équipes disposant d’un effectif strictement identique.",
+      "Les musiciens comme les agents d’accueil travaillent selon des horaires fixés à l’avance.",
+      "Dans les deux cas, tout essai collectif nécessite la présence d’un public extérieur.",
+      "Les deux métiers exigent un encadrement hiérarchique constant durant tout le service.",
+      "Dans les deux cas, la coordination soulève des difficultés absentes du travail individuel."
     ],
     "correctIndex": 4,
     "hint": "Repère la relation commune aux deux situations.",
-    "explanation": "L’argument transfère une propriété du travail collectif, celle de la coordination. Les détails matériels et les qualifications particulières ne portent pas l’analogie.",
+    "explanation": "L’analogie repose sur une propriété structurelle du travail collectif : la coordination entre membres fait apparaître des défauts invisibles à l’échelle individuelle. L’effectif identique, les horaires, la hiérarchie ou la présence d’un public extérieur ne fondent pas ce rapprochement.",
     "shortMethod": "Abstrais le squelette logique (si A alors B, cause, échantillon) indépendamment du thème pour repérer la même structure.",
     "family": "rais-raisonnement-parallele"
   },
@@ -366,14 +366,14 @@
     "prompt": "Un commerce attribue sa hausse de clientèle de mars à une campagne d’affichage. Une vérification des dates est proposée.\n\nQuel résultat rendrait cette attribution chronologiquement impossible ?",
     "choices": [
       "Les premières affiches ont été posées en avril, sans aucune annonce préalable.",
-      "Les affiches ont été posées le premier jour de mars.",
-      "Les relevés de clientèle sont faits à la fin du mois.",
-      "La campagne a duré trois semaines.",
-      "Les affiches indiquaient les nouveaux horaires."
+      "Les premières affiches ont été installées dès le premier jour de mars.",
+      "Les relevés mensuels de fréquentation sont compilés seulement à la fin de mars.",
+      "La campagne d’affichage n’a duré que trois semaines dès le début de mars.",
+      "Un commerce concurrent de la rue voisine a fermé ses portes début mars."
     ],
     "correctIndex": 0,
     "hint": "Vérifie que la cause supposée précède l’effet observé.",
-    "explanation": "Une campagne encore inconnue en mars ne peut expliquer la fréquentation déjà observée ce mois-là. Une campagne courte pourrait en revanche avoir un effet.",
+    "explanation": "Une cause ne peut pas être postérieure à son effet : des affiches posées en avril sans annonce préalable ne peuvent expliquer la fréquentation de mars. Un affichage dès début mars ou de trois semaines reste compatible, la date de compilation des relevés est neutre, et la fermeture d’un concurrent affaiblit la causalité sans créer d’impossibilité chronologique.",
     "shortMethod": "Pour affaiblir un argument, attaque directement l’hypothèse implicite ou introduis une explication alternative crédible.",
     "family": "rais-affaiblir-objection"
   },
@@ -386,15 +386,15 @@
     "difficulty": 3,
     "prompt": "Pour recevoir le prix du comité, un dossier doit être lisible et présenter une réalisation achevée. La présidente confirme qu’un dossier est lisible mais ne dit rien de plus.\n\nQuelle affirmation est justifiée ?",
     "choices": [
-      "Le dossier recevra le prix si la réalisation est achevée.",
-      "La réalisation est nécessairement inachevée.",
-      "La lisibilité constitue la seule condition d’attribution.",
-      "Une condition nécessaire est satisfaite ; l’attribution du prix reste indéterminée.",
-      "Le dossier ne peut plus concourir."
+      "Le dossier recevra certainement le prix si sa réalisation est également achevée.",
+      "Le silence de la présidente implique que la réalisation demeure encore inachevée.",
+      "La lisibilité du dossier constitue la seule condition d’attribution du prix.",
+      "Une condition nécessaire est remplie, mais l’attribution du prix reste indéterminée.",
+      "Le dossier est exclu du concours faute de précision sur son achèvement."
     ],
     "correctIndex": 3,
     "hint": "Distingue une exigence de l’ensemble des conditions qui garantiraient le prix.",
-    "explanation": "La lisibilité est acquise. Même une réalisation achevée ne rendrait pas l’attribution certaine, car les exigences énoncées sont présentées comme nécessaires.",
+    "explanation": "La lisibilité est une condition nécessaire déjà vérifiée, mais rien n’indique si la réalisation est achevée ni s’il existe d’autres critères de sélection : l’attribution reste donc indéterminée. Même une réalisation achevée ne garantirait pas le prix, et le silence de la présidente ne prouve ni l’inachèvement ni l’exclusion du dossier.",
     "shortMethod": "Ne retiens que ce qui est logiquement garanti par les prémisses, sans extrapoler ni inverser une implication.",
     "family": "rais-deduction-certaine"
   },
@@ -407,15 +407,15 @@
     "difficulty": 2,
     "prompt": "Une plateforme de lecture compte les ouvertures de chaque chapitre. Elle annonce que le chapitre le plus ouvert est celui que les lecteurs ont le mieux compris.\n\nQuelle objection attaque l’interprétation de l’indicateur ?",
     "choices": [
-      "Le livre possède une couverture illustrée.",
-      "Un chapitre obscur peut être rouvert plusieurs fois justement parce qu’il résiste à la compréhension.",
-      "Certains lecteurs préfèrent les livres reliés.",
-      "Les chapitres ont tous un numéro.",
-      "La plateforme a publié les chiffres un lundi."
+      "Certains lecteurs préfèrent encore les ouvrages imprimés aux éditions numériques de la plateforme.",
+      "Un chapitre difficile peut être rouvert souvent précisément parce qu’il résiste à la compréhension.",
+      "Le nombre total d’abonnés actifs sur la plateforme a fortement progressé depuis le semestre dernier.",
+      "La plateforme met automatiquement à jour son compteur d’ouvertures chaque nuit sur ses serveurs.",
+      "Les éditeurs partenaires reçoivent chaque trimestre un rapport détaillant les chapitres les plus lus."
     ],
     "correctIndex": 1,
     "hint": "Demande si une même valeur élevée peut correspondre au phénomène inverse.",
-    "explanation": "Des réouvertures peuvent traduire une difficulté. L’indicateur ne distingue pas maîtrise et incompréhension, indépendamment du support préféré.",
+    "explanation": "Des réouvertures répétées peuvent traduire une difficulté plutôt qu’une maîtrise : le nombre d’ouvertures ne permet pas de distinguer compréhension et incompréhension. La préférence pour le papier, la hausse globale des abonnés, la mise à jour nocturne du compteur ou les rapports aux éditeurs ne remettent pas en cause le sens donné à l’indicateur.",
     "shortMethod": "Nomme précisément l’erreur de passage entre prémisses et conclusion (corrélation/causalité, échantillon biaisé, glissement de sens).",
     "family": "rais-faille"
   },
@@ -428,15 +428,15 @@
     "difficulty": 1,
     "prompt": "« Tu dis qu’il faut annuler la sortie à cause de la pluie. Je conviens qu’il pleuvra. Mais le parcours se déroule entièrement sous une galerie couverte ; je propose donc de le maintenir. »\n\nSur quoi porte le désaccord explicite ?",
     "choices": [
-      "Sur l’existence des prévisions de pluie.",
-      "Sur le fait que le parcours est une sortie.",
+      "Sur la venue effective de la pluie annoncée.",
+      "Sur le caractère couvert de la galerie du parcours.",
       "Sur la décision à tirer de la pluie annoncée.",
-      "Sur la date de construction de la galerie.",
-      "Sur le nombre de participants attendus."
+      "Sur le choix de l’itinéraire retenu pour la sortie.",
+      "Sur le nombre de personnes inscrites à la sortie."
     ],
     "correctIndex": 2,
     "hint": "Sépare le constat accepté par les deux personnes de la décision contestée.",
-    "explanation": "La pluie est admise. L’abri est invoqué pour défendre le maintien contre l’annulation, sans discuter les prévisions elles-mêmes.",
+    "explanation": "Les deux interlocuteurs s’accordent sur la venue de la pluie (« Je conviens qu’il pleuvra »). Leur désaccord explicite porte sur la décision à en tirer : annuler la sortie ou la maintenir grâce à la galerie couverte. Le caractère couvert de la galerie, l’itinéraire ou l’effectif ne font l’objet d’aucune contestation.",
     "shortMethod": "Distingue l’affirmation que l’auteur cherche à établir (la conclusion) des faits ou raisons avancés pour l’étayer (les prémisses).",
     "family": "rais-conclusion"
   },
@@ -449,15 +449,15 @@
     "difficulty": 3,
     "prompt": "Deux explications sont avancées pour une salle de lecture vide le matin : les lecteurs ignorent l’horaire, ou ils le connaissent mais ne sont libres que l’après-midi.\n\nQuel renseignement départagerait le mieux ces explications ?",
     "choices": [
-      "Combien d’étagères se trouvent dans la salle ?",
-      "Quel est le livre le plus emprunté du mois ?",
-      "Combien de pages compte le règlement intérieur ?",
-      "Quel jour le bâtiment a-t-il été inauguré ?",
-      "Parmi les lecteurs absents le matin, combien connaissent l’horaire et seraient disponibles à cette heure ?"
+      "Quelle proportion des places assises de la salle de lecture est occupée durant l’après-midi ?",
+      "Quels sont les types d’ouvrages les plus consultés par les lecteurs habituels de cette salle ?",
+      "Depuis quelle date les horaires d’ouverture du matin figurent-ils sur la porte de la bibliothèque ?",
+      "Combien de nouveaux lecteurs se sont inscrits dans la salle depuis le début de l’année ?",
+      "Parmi les lecteurs absents le matin, combien connaissent l’horaire et sont libres à cette heure ?"
     ],
     "correctIndex": 4,
     "hint": "Choisis une observation dont les résultats diffèrent selon les deux hypothèses.",
-    "explanation": "La connaissance et la disponibilité sont précisément les deux mécanismes en concurrence. Le choix des livres ou le mobilier peuvent intéresser le service sans départager ces hypothèses.",
+    "explanation": "Pour départager l’ignorance de l’horaire et l’indisponibilité matinale, il faut savoir directement si les lecteurs absents connaissent l’horaire et pourraient venir le matin. L’occupation de l’après-midi, les ouvrages consultés, la date d’affichage sur la porte ou les nouvelles inscriptions ne permettent pas de trancher entre ces deux mécanismes.",
     "shortMethod": "Privilégie la décision ou l’appréciation qui répond directement à l’objectif posé en tenant compte de toutes les contraintes.",
     "family": "rais-jugement"
   },
@@ -470,11 +470,11 @@
     "difficulty": 1,
     "prompt": "« La boulangerie de ma rue ouvre désormais à 6 h. Je pourrai donc acheter mon pain chaque matin avant de prendre le train de 6 h 20. »\n\nSur quelle supposition ce raisonnement repose-t-il ?",
     "choices": [
-      "La boulangerie de la rue est la seule du quartier à ouvrir aussi tôt.",
-      "Acheter le pain puis rejoindre la gare peut se faire en moins de vingt minutes, attente comprise.",
-      "La boulangerie ouvre désormais ses portes à 6 h chaque matin.",
-      "Le train de 6 h 20 part toujours à l’heure exacte.",
-      "Le pain de cette boulangerie est meilleur que celui vendu à la gare."
+      "La boulangerie de la rue est la seule du quartier à ouvrir aussi tôt le matin.",
+      "Acheter le pain puis rejoindre la gare prend moins de vingt minutes, attente comprise.",
+      "La boulangerie de la rue ouvre désormais ses portes à 6 h tous les matins.",
+      "Le train de 6 h 20 quitte toujours la gare à l’heure exacte sans aucun retard.",
+      "Le pain vendu par cette boulangerie est nettement meilleur que celui vendu à la gare."
     ],
     "correctIndex": 1,
     "hint": "Compare l’heure d’ouverture et l’heure du train : que faut-il pour que les deux s’accordent ?",
@@ -499,10 +499,10 @@
     "prompt": "« Deux places de parking de la résidence sont inoccupées depuis plus d’un an. Pendant ce temps, des vélos encombrent chaque soir le hall d’entrée, au point de gêner le passage des poussettes. Le conseil syndical devrait donc transformer ces deux places en abri à vélos. »\n\nQuelle est la conclusion de ce raisonnement ?",
     "choices": [
       "Deux places de parking de la résidence sont inoccupées depuis plus d’un an.",
-      "Les vélos qui encombrent le hall gênent le passage des poussettes.",
+      "Les vélos stationnés chaque soir dans le hall gênent le passage des poussettes.",
       "Les habitants devraient cesser de laisser leurs vélos dans le hall d’entrée.",
-      "Le conseil syndical devrait transformer les deux places inoccupées en abri à vélos.",
-      "La résidence manque de places de parking pour les voitures."
+      "Le conseil syndical devrait transformer les deux places vides en abri à vélos.",
+      "La résidence dispose de trop peu de places de parking pour les voitures."
     ],
     "correctIndex": 3,
     "hint": "Cherche la phrase que les deux autres servent à justifier.",
@@ -532,11 +532,11 @@
     "difficulty": 1,
     "prompt": "« Toutes les lignes de bus de nuit passent par la gare. Or la ligne 12 ne passe pas par la gare. La ligne 12 n’est donc pas une ligne de nuit. »\n\nQuel raisonnement a la même structure ?",
     "choices": [
-      "Tous les modèles de cette gamme sont garantis cinq ans. Or cet aspirateur n’est pas garanti cinq ans. Il n’appartient donc pas à cette gamme.",
-      "Tous les fromages de cette fromagerie sont au lait cru. Or ce fromage est au lait cru. Il vient donc de cette fromagerie.",
-      "Tous les adhérents du club possèdent un badge. Or ce visiteur n’est pas adhérent. Il n’a donc pas de badge.",
-      "Certains vols du matin sont retardés. Or ce vol part le matin. Il sera donc retardé.",
-      "Tous les arbitres ont suivi la formation, et tous ceux qui l’ont suivie connaissent la nouvelle règle. Tous les arbitres connaissent donc la nouvelle règle."
+      "Tous les modèles de cette gamme sont garantis cinq ans. Or cet aspirateur ne l’est pas. Il n’appartient donc pas à cette gamme.",
+      "Tous les fromages de cette fromagerie sont au lait cru. Or ce fromage est au lait cru. Il provient donc bien de cette fromagerie.",
+      "Tous les adhérents du club sportif possèdent un badge nominatif. Or ce visiteur n’est pas adhérent. Il n’a donc pas de badge.",
+      "Certains vols du matin au départ de ce terminal sont retardés. Or ce vol part le matin. Ce vol sera donc forcément retardé.",
+      "Tous les arbitres ont suivi le stage, et tous les stagiaires connaissent la nouvelle règle. Tous les arbitres connaissent donc cette règle."
     ],
     "correctIndex": 0,
     "hint": "Repère ce que l’argument nie : la propriété commune à tout le groupe, ou l’appartenance au groupe ?",
@@ -566,11 +566,11 @@
     "difficulty": 2,
     "prompt": "« Grâce à une bibliothèque de réponses préécrites, notre service client répond désormais aux courriels en 6 heures en moyenne, contre 48 heures auparavant. La satisfaction des clients qui nous écrivent va donc nettement progresser. »\n\nQuelle hypothèse ce raisonnement suppose-t-il sans l’énoncer ?",
     "choices": [
-      "La satisfaction des clients dépend uniquement du délai de réponse.",
-      "Les clients écrivent plus souvent au service client qu’ils ne lui téléphonent.",
-      "Le délai moyen de réponse aux courriels est passé de 48 heures à 6 heures.",
-      "Les conseillers rédigeaient auparavant chaque réponse entièrement à la main.",
-      "La qualité des réponses préécrites n’est pas dégradée au point d’annuler, pour les clients, le bénéfice d’une réponse plus rapide."
+      "La satisfaction des clients qui contactent le service dépend uniquement du délai de réponse.",
+      "Les clients écrivent désormais plus souvent par courriel qu’ils ne téléphonent au service client.",
+      "Le délai moyen de réponse aux courriels des clients est passé de 48 heures à 6 heures.",
+      "Les conseillers rédigeaient autrefois à la main chaque réponse envoyée par courriel aux clients.",
+      "La qualité des réponses préécrites ne baisse pas au point d’annuler le gain de rapidité."
     ],
     "correctIndex": 4,
     "hint": "Demande-toi ce qui pourrait gâcher le gain de vitesse aux yeux d’un client.",
@@ -594,11 +594,11 @@
     "difficulty": 2,
     "prompt": "« Après 19 h, les rues du centre-ville se vident et les horodateurs n’encaissent presque plus rien. Le stationnement payant du soir coûte donc davantage en agents de surveillance qu’il ne rapporte. La ville devrait le supprimer, d’autant que plusieurs restaurateurs affirment qu’il dissuade une partie de leur clientèle. »\n\nQuelle est la conclusion principale de ce raisonnement ?",
     "choices": [
-      "Le stationnement payant du soir coûte davantage en surveillance qu’il ne rapporte.",
-      "Les rues du centre-ville se vident après 19 h.",
-      "La ville devrait supprimer le stationnement payant du soir.",
-      "Les restaurateurs du centre-ville perdent des clients à cause du stationnement payant.",
-      "La ville devrait réduire le nombre d’agents chargés de surveiller le stationnement."
+      "Le stationnement payant du soir coûte plus en surveillance qu’il ne rapporte.",
+      "Les rues du centre-ville se vident après 19 h, réduisant les recettes.",
+      "La ville devrait supprimer le stationnement payant du soir en centre-ville.",
+      "Les restaurateurs du centre perdent des clients à cause du stationnement payant.",
+      "La ville devrait réduire le nombre d’agents surveillant le stationnement du soir."
     ],
     "correctIndex": 2,
     "hint": "Plusieurs « donc » peuvent se succéder : cherche l’énoncé qui ne sert à appuyer aucun autre.",
@@ -628,11 +628,11 @@
     "difficulty": 2,
     "prompt": "« Le livre d’or placé à la sortie de l’exposition déborde d’éloges : presque toutes les personnes qui y ont écrit disent avoir adoré la visite. L’exposition plaît donc à la quasi-totalité de ses visiteurs. »\n\nQuel raisonnement présente la même faille ?",
     "choices": [
-      "Presque tous les lecteurs qui ont terminé ce roman de huit cents pages le jugent captivant. Ce roman captive donc presque tous ceux qui l’ouvrent.",
-      "Depuis que le café du coin diffuse de la musique, il accueille davantage de clients. La musique attire donc la clientèle.",
-      "Un chef célèbre recommande cette marque de couteaux. Ces couteaux sont donc les meilleurs du marché.",
-      "Mon voisin a gagné au loto avec un ticket acheté dans ce bureau de tabac. Ce bureau de tabac porte donc chance.",
-      "Sur cinq cents habitants tirés au sort dans la commune, huit sur dix approuvent le nouveau marché. La majorité des habitants l’approuvent donc probablement."
+      "Presque tous les lecteurs qui achèvent ce roman de huit cents pages le jugent captivant. Il captive donc presque tous ses lecteurs.",
+      "Depuis que le café du quartier diffuse de la musique en soirée, il accueille davantage de clients. La musique attire donc la clientèle.",
+      "Un chef réputé vante publiquement cette marque de couteaux de cuisine dans un magazine. Ces couteaux sont donc les meilleurs du marché.",
+      "Mon voisin a gagné un gros lot avec un ticket acheté dans ce bureau de tabac. Ce bureau de tabac porte donc vraiment chance.",
+      "Sur cinq cents habitants tirés au sort, huit sur dix approuvent le nouveau marché. La majorité des habitants l’approuvent donc."
     ],
     "correctIndex": 0,
     "hint": "Demande-toi qui s’exprime dans le livre d’or, et qui n’y écrit jamais.",
@@ -656,11 +656,11 @@
     "difficulty": 1,
     "prompt": "« Notre club de tennis vient d’équiper ses quatre courts d’un éclairage, ce qui permet de jouer jusqu’à 22 h au lieu de 18 h. Nous pourrons donc accueillir les quarante personnes inscrites sur notre liste d’attente. »\n\nQuelle supposition ce raisonnement exige-t-il ?",
     "choices": [
-      "Les quarante personnes en attente jouent mieux que les adhérents actuels.",
-      "L’éclairage des courts consomme moins d’électricité que prévu.",
-      "Les personnes inscrites sur la liste d’attente sont disponibles pour jouer en soirée, après 18 h.",
-      "Les adhérents actuels profiteront eux aussi des nouveaux créneaux du soir.",
-      "Le club dispose désormais de quatre courts éclairés."
+      "Les quarante personnes en liste d’attente jouent mieux que les adhérents actuels.",
+      "Le système d’éclairage des quatre courts consomme moins de courant que prévu.",
+      "Les personnes sur la liste d’attente peuvent jouer en soirée après 18 h.",
+      "Les adhérents actuels du club profiteront eux aussi des nouveaux créneaux du soir.",
+      "Le club de tennis dispose désormais de quatre courts éclairés jusqu’à 22 h."
     ],
     "correctIndex": 2,
     "hint": "Les nouvelles heures de jeu se situent toutes le soir : à qui doivent-elles convenir ?",
@@ -677,10 +677,10 @@
     "prompt": "Chaque été, le refuge de la commune recueille deux fois plus de chiens abandonnés qu’au printemps. Pour inverser la tendance, la mairie rend gratuite la pension municipale pour animaux en juillet et en août. Elle prévoit une nette baisse des abandons estivaux.\n\nSur quelle hypothèse cette prévision repose-t-elle ?",
     "choices": [
       "Les chiens abandonnés l’été sont plus souvent de grande taille que ceux abandonnés au printemps.",
-      "Une partie des abandons estivaux est le fait de propriétaires qui partent en vacances sans trouver de garde abordable pour leur chien.",
-      "Plus aucun propriétaire n’abandonnera son chien une fois la pension rendue gratuite.",
-      "Le refuge recueille l’été deux fois plus de chiens qu’au printemps.",
-      "La pension municipale coûte cher à la commune pendant l’été."
+      "Une part des abandons estivaux vient de propriétaires privés d’une garde abordable en vacances.",
+      "Plus aucun propriétaire de la commune n’abandonnera son chien une fois la pension gratuite.",
+      "Chaque été, le refuge municipal recueille deux fois plus de chiens abandonnés qu’au printemps.",
+      "La gratuité de la pension municipale représente une charge lourde pour la commune durant l’été."
     ],
     "correctIndex": 1,
     "hint": "Pour qu’une garde gratuite réduise les abandons, quelle raison d’abandonner doit-elle faire disparaître ?",
@@ -704,10 +704,10 @@
     "difficulty": 1,
     "prompt": "« Certes, la réunion hebdomadaire de toute l’équipe coûte une heure à chacun. Mais c’est le seul moment où les commerciaux apprennent ce que prépare l’atelier de production ; la supprimer ferait revenir les promesses de délais intenables faites aux clients. Il faut donc la maintenir, quitte à la raccourcir. »\n\nQuel rôle joue l’énoncé « la supprimer ferait revenir les promesses de délais intenables faites aux clients » ?",
     "choices": [
-      "C’est la conclusion principale du raisonnement.",
-      "C’est un inconvénient que l’auteur reconnaît avant de le dépasser.",
-      "C’est une objection que l’auteur rapporte pour la réfuter.",
-      "C’est un fait déjà observé qui montre que la réunion est trop longue.",
+      "C’est la conclusion principale que défend l’ensemble de ce raisonnement.",
+      "C’est un inconvénient que l’auteur reconnaît d’abord avant de le dépasser.",
+      "C’est une objection que l’auteur rapporte afin de la réfuter ensuite.",
+      "C’est un constat passé montrant que la réunion dure trop longtemps.",
       "C’est une conséquence redoutée, avancée comme raison de maintenir la réunion."
     ],
     "correctIndex": 4,
@@ -733,10 +733,10 @@
     "prompt": "« Soit la commune construit une nouvelle piscine, soit ses écoliers n’apprendront plus à nager. Or le budget ne permet pas de construire une piscine. Les écoliers de la commune n’apprendront donc plus à nager. »\n\nQuel raisonnement présente la même faille ?",
     "choices": [
       "Si le magasin reçoit la livraison avant midi, il ouvre l’après-midi. Or il a ouvert l’après-midi. Il a donc reçu la livraison avant midi.",
-      "Ce restaurant est plein tous les soirs. Sa cuisine est donc excellente.",
-      "Le directeur de l’agence est souvent absent. Ses propositions de réorganisation ne méritent donc pas d’être étudiées.",
-      "Soit on achète une voiture neuve, soit on renonce à partir en vacances cet été. Or une voiture neuve est hors de prix. Il faut donc renoncer aux vacances.",
-      "Soit la réunion a lieu mardi, soit elle a lieu jeudi, le règlement interdisant toute autre date. Or elle n’aura pas lieu mardi. Elle aura donc lieu jeudi."
+      "Ce restaurant du centre affiche complet presque tous les soirs de la semaine. On en déduit donc que sa cuisine est forcément excellente.",
+      "Le directeur de l’agence manque souvent les réunions du lundi. Ses projets de réorganisation ne méritent donc pas du tout d’être étudiés.",
+      "Soit on achète une voiture neuve, soit on renonce aux vacances cet été. Or une voiture neuve est trop chère. Il faut donc y renoncer.",
+      "Soit la réunion a lieu mardi, soit jeudi, le règlement interdisant tout autre jour. Or mardi est écarté. Elle aura donc lieu jeudi."
     ],
     "correctIndex": 3,
     "hint": "Les deux branches du « soit… soit… » épuisent-elles vraiment toutes les possibilités ?",
@@ -761,9 +761,9 @@
     "prompt": "« Dans notre lycée, les élèves qui suivent le soutien facultatif du mercredi obtiennent au bac blanc trois points de plus en moyenne que les autres. Rendre ce soutien obligatoire pour tous les élèves fera donc monter la moyenne de l’établissement. »\n\nQuelle hypothèse ce raisonnement suppose-t-il nécessairement ?",
     "choices": [
       "Le soutien du mercredi est la seule raison pour laquelle ses participants réussissent mieux.",
-      "Imposé aux élèves qui ne s’y inscrivent pas aujourd’hui, le soutien améliorerait au moins en partie leurs résultats.",
-      "Les élèves qui suivent le soutien étaient, dès le départ, plus motivés que les autres.",
-      "Les professeurs du soutien sont plus expérimentés que ceux des cours ordinaires.",
+      "Imposé aux élèves non inscrits, ce soutien améliorerait au moins en partie leurs résultats.",
+      "Les élèves qui suivent le soutien facultatif étaient, dès le départ, plus motivés que les autres.",
+      "Les professeurs chargés du soutien du mercredi sont plus expérimentés que ceux des cours ordinaires.",
       "Les participants actuels gagneront encore trois points lorsque tout le lycée suivra le soutien."
     ],
     "correctIndex": 1,
@@ -794,11 +794,11 @@
     "difficulty": 3,
     "prompt": "« On aurait tort de croire que l’allongement des horaires du cabinet médical de la ville suffira à désengorger les urgences de nuit. La plupart des patients qui s’y présentent après 22 h souffrent de troubles apparus dans la soirée, et les horaires prévus, même élargis, s’arrêteront à 20 h. Quant à ceux qui viennent pour des troubles plus anciens, ils déclarent le plus souvent ne pas avoir de médecin traitant, problème que des horaires plus larges ne règlent pas. »\n\nQuelle phrase exprime le mieux la conclusion de ce raisonnement ?",
     "choices": [
-      "La plupart des patients qui arrivent aux urgences après 22 h souffrent de troubles apparus dans la soirée.",
-      "Le cabinet médical de la ville ne devrait pas allonger ses horaires.",
-      "Il faudrait ouvrir le cabinet médical jusqu’à minuit pour soulager les urgences.",
+      "La plupart des patients arrivés après 22 h souffrent de troubles apparus dans la soirée.",
+      "Le cabinet médical de la ville ne devrait pas allonger ses horaires en début de soirée.",
+      "Il faudrait ouvrir le cabinet médical jusqu’à minuit pour désengorger les urgences de nuit.",
       "L’absence de médecin traitant est la principale cause de l’engorgement des urgences de nuit.",
-      "Allonger les horaires du cabinet médical ne suffira pas, à lui seul, à désengorger les urgences de nuit."
+      "Élargir les horaires du cabinet médical ne suffira pas à désengorger les urgences de nuit."
     ],
     "correctIndex": 4,
     "hint": "La conclusion n’est pas toujours à la fin : cherche l’énoncé que les deux observations sur les patients viennent appuyer.",
@@ -828,11 +828,11 @@
     "difficulty": 2,
     "prompt": "« Le conseiller municipal propose d’interdire les affiches publicitaires pour les sodas aux abords des écoles. Mais il a travaillé quinze ans pour un fabricant de jus de fruits, concurrent direct des sodas. Sa proposition ne mérite donc pas d’être examinée. »\n\nQuel raisonnement commet la même erreur ?",
     "choices": [
-      "Cette critique déconseille le nouveau restaurant du quartier. Mais elle a elle-même échoué à ouvrir un restaurant il y a dix ans. Son avis sur ce restaurant n’a donc aucune valeur.",
-      "Ce chercheur affirme qu’un additif est sans danger. Or son étude a été financée par le fabricant et n’a jamais été reproduite par d’autres équipes. Il est donc prudent d’attendre d’autres études avant de s’y fier.",
-      "Le club a perdu ses trois derniers matchs à domicile. Il perdra donc le prochain.",
-      "Tous les ingénieurs consultés jugent ce pont solide. Le pont est donc certainement solide.",
-      "Le maire avait promis de baisser les impôts locaux, puis il les a augmentés. Il n’a donc pas tenu sa promesse."
+      "Cette critique déconseille le nouveau restaurant du quartier. Mais elle a échoué à ouvrir un restaurant jadis. Son avis n’a donc aucune valeur.",
+      "Ce chercheur juge un additif sûr, mais son étude est financée par le fabricant et non reproduite. Il est donc prudent d’attendre d’autres études.",
+      "Le club a perdu ses trois derniers matchs à domicile contre des équipes mieux classées. Il perdra donc nécessairement le prochain match au stade.",
+      "Tous les ingénieurs consultés sur le dossier jugent ce pont métallique parfaitement solide. Cet ouvrage d’art est donc certainement hors de tout danger.",
+      "Le maire avait promis en campagne de baisser les impôts locaux, puis il les a augmentés au budget. Il n’a donc pas tenu sa promesse."
     ],
     "correctIndex": 0,
     "hint": "Regarde sur quoi porte l’attaque : sur la proposition elle-même, ou sur la personne qui la formule ?",
@@ -856,11 +856,11 @@
     "difficulty": 1,
     "prompt": "« Cette application compare en temps réel les prix pratiqués par ses quinze sites marchands partenaires et affiche toujours l’offre la moins chère. En achetant par son intermédiaire, on est donc sûr de payer le prix le plus bas du marché. »\n\nQuelle hypothèse ce raisonnement suppose-t-il ?",
     "choices": [
-      "L’application est la plus téléchargée de sa catégorie.",
-      "Les quinze sites partenaires proposent tous exactement les mêmes produits.",
-      "L’application affiche toujours l’offre la moins chère parmi ses partenaires.",
-      "Aucun site marchand extérieur à ses partenaires ne vend le même produit moins cher.",
-      "Les prix pratiqués par les sites partenaires baissent régulièrement."
+      "Cette application est la plus téléchargée de sa catégorie par les acheteurs.",
+      "Les quinze sites partenaires vendent tous exactement les mêmes gammes de produits.",
+      "L’application affiche toujours l’offre la moins chère parmi ses quinze partenaires.",
+      "Aucun site extérieur aux partenaires ne vend ce même produit moins cher.",
+      "Les prix pratiqués par les quinze sites partenaires baissent régulièrement en ligne."
     ],
     "correctIndex": 3,
     "hint": "Le comparateur ne voit que quinze sites ; la conclusion parle de tout le marché.",
@@ -884,11 +884,11 @@
     "difficulty": 2,
     "prompt": "« Plusieurs études montrent qu’un suivi par un diététicien réduit les complications du diabète. En remboursant désormais intégralement les séances de diététicien, notre mutuelle fera donc baisser ses dépenses liées au diabète. »\n\nQuelle hypothèse ce raisonnement exige-t-il ?",
     "choices": [
-      "Un suivi par un diététicien réduit les complications du diabète.",
-      "Tous les adhérents diabétiques de la mutuelle suivront des séances de diététicien.",
-      "Grâce au remboursement intégral, des adhérents diabétiques suivront des séances qu’ils n’auraient pas suivies autrement.",
-      "Les diététiciens relèveront leurs tarifs une fois les séances intégralement remboursées.",
-      "Le diabète est le premier poste de dépenses de la mutuelle."
+      "Un suivi régulier par un diététicien réduit sensiblement les complications du diabète.",
+      "Tous les adhérents diabétiques de la mutuelle suivront désormais des séances de diététicien.",
+      "Ce remboursement incitera certains diabétiques à consulter alors qu’ils ne le faisaient pas.",
+      "Les diététiciens relèveront leurs tarifs dès que les séances seront intégralement remboursées.",
+      "Le suivi du diabète représente aujourd’hui le premier poste de dépenses de la mutuelle."
     ],
     "correctIndex": 2,
     "hint": "Si les adhérents se comportent exactement comme avant, que change le remboursement pour la mutuelle ?",
@@ -912,11 +912,11 @@
     "difficulty": 2,
     "prompt": "« Le comité d’organisation veut avancer le départ du semi-marathon de 10 h à 8 h. On objecte que les coureurs venus d’autres régions devraient alors partir de chez eux en pleine nuit. Mais ils ne représentent qu’un inscrit sur dix, et l’an dernier la chaleur de la fin de matinée a provoqué quatorze malaises. Le départ doit donc être avancé. »\n\nQuel rôle joue l’énoncé « ils ne représentent qu’un inscrit sur dix » ?",
     "choices": [
-      "Il appuie l’objection selon laquelle l’horaire matinal pénaliserait les coureurs venus de loin.",
-      "Il constitue la conclusion que le raisonnement cherche à établir.",
-      "Il prouve que la chaleur de la fin de matinée met les coureurs en danger.",
+      "Il appuie l’objection selon laquelle l’horaire pénalise les coureurs venus de loin.",
+      "Il constitue la conclusion principale que l’auteur cherche ici à établir.",
+      "Il prouve que la chaleur tardive expose directement les coureurs au danger.",
       "Il limite la portée d’une objection opposée à la décision que l’auteur défend.",
-      "Il établit que l’avis des coureurs venus d’autres régions ne compte pas."
+      "Il établit que l’avis des coureurs venus d’autres régions ne compte pas du tout."
     ],
     "correctIndex": 3,
     "hint": "Repère d’abord l’objection rapportée, puis ce que le « Mais » fait de cette objection.",
@@ -975,10 +975,10 @@
     "prompt": "« Nos auditeurs nous écoutent en moyenne 25 minutes par jour, contre 40 minutes il y a cinq ans. C’est la preuve que nos programmes ont perdu en qualité : il faut refondre la grille », affirme la directrice d’une radio locale.\n\nQuelle hypothèse ce raisonnement suppose-t-il nécessairement ?",
     "choices": [
       "Aucune autre radio n’a vu la durée d’écoute de ses auditeurs diminuer depuis cinq ans.",
-      "Une nouvelle grille ramènera la durée d’écoute à 40 minutes par jour.",
-      "La baisse de la durée d’écoute ne s’explique pas entièrement par une évolution des habitudes qui toucherait toutes les radios.",
-      "La durée d’écoute moyenne est passée de 40 à 25 minutes par jour en cinq ans.",
-      "Beaucoup d’auditeurs consacrent désormais aux podcasts une partie du temps qu’ils passaient à écouter la radio."
+      "La refonte de la grille ramènera vite la durée moyenne d’écoute à 40 minutes par jour.",
+      "La baisse d’écoute ne vient pas uniquement d’un changement d’habitudes touchant toutes les radios.",
+      "La durée d’écoute moyenne de cette radio est passée de 40 à 25 minutes en cinq ans.",
+      "Beaucoup d’auditeurs consacrent désormais aux podcasts une partie du temps dédié jadis à la radio."
     ],
     "correctIndex": 2,
     "hint": "Cherche une autre cause possible de la baisse, puis la supposition minimale qui l’écarte.",
@@ -1008,11 +1008,11 @@
     "difficulty": 3,
     "prompt": "Les fabricants de lave-linge vantent leurs programmes « éco », qui consomment 40 % d’eau en moins. Mais qui les lance, quand un cycle « éco » dure trois heures et demie ? Les relevés des appareils connectés montrent que les ménages choisissent un programme rapide dans huit lavages sur dix. Vanter la sobriété d’un programme que presque personne n’utilise, c’est promettre une économie qui n’existe que sur l’étiquette.\n\nQuelle phrase exprime le mieux la conclusion de ce raisonnement ?",
     "choices": [
-      "Les ménages choisissent un programme rapide dans huit lavages sur dix.",
-      "Les fabricants devraient raccourcir la durée de leurs programmes « éco ».",
-      "Les programmes « éco » ne consomment pas réellement 40 % d’eau en moins.",
-      "Les lave-linge connectés permettent de mesurer précisément les habitudes de lavage.",
-      "Comme les programmes « éco » sont rarement utilisés, l’économie d’eau qu’ils promettent profite peu dans les faits."
+      "Les ménages sélectionnent un programme rapide dans huit cycles de lavage sur dix.",
+      "Les fabricants de lave-linge devraient raccourcir la durée de leurs programmes « éco ».",
+      "Les programmes « éco » des lave-linge ne consomment pas vraiment 40 % d’eau en moins.",
+      "Les lave-linge connectés mesurent avec précision les habitudes de lavage des ménages.",
+      "Rarement lancés, les programmes « éco » procurent en pratique peu d’économies d’eau."
     ],
     "correctIndex": 4,
     "hint": "La dernière phrase porte la thèse : demande-toi ce que l’auteur conteste exactement, le chiffre de 40 % ou l’usage réel.",
@@ -1078,8 +1078,8 @@
     "choices": [
       "Les lampadaires à LED éclairent mieux les trottoirs que les modèles au sodium.",
       "Les anciens lampadaires consommaient deux fois plus que les nouveaux modèles à LED.",
-      "La commune n’augmentera pas sensiblement la durée d’allumage ni le nombre de ses lampadaires.",
-      "Le prix du kilowattheure baissera dès l’an prochain.",
+      "La commune n’augmentera guère ni la durée d’allumage ni le nombre de lampadaires.",
+      "Le prix moyen du kilowattheure facturé à la commune baissera dès l’an prochain.",
       "Aucun lampadaire à LED ne tombera en panne au cours des dix prochaines années."
     ],
     "correctIndex": 2,
@@ -1144,11 +1144,11 @@
     "difficulty": 1,
     "prompt": "« Proposer un dépistage gratuit du glaucome en pharmacie permettrait de repérer beaucoup plus tôt cette maladie oculaire, car de nombreux habitants de plus de cinquante ans n’ont pas consulté d’ophtalmologue depuis cinq ans alors qu’ils se rendent régulièrement en officine. »\n\nQuel fait renforcerait le plus cet argument ?",
     "choices": [
-      "Les pharmacies proposent déjà des campagnes de vaccination saisonnière depuis plusieurs années.",
-      "Le nombre d’ophtalmologues a légèrement augmenté dans les grandes métropoles.",
-      "Les habitants de moins de trente ans fréquentent rarement les pharmacies.",
-      "Les appareils de dépistage installables en officine repèrent de manière fiable les premiers signes du glaucome lors d’un examen rapide.",
-      "Le coût annuel des lunettes de vue a légèrement baissé l’an dernier."
+      "Les pharmacies organisent déjà avec succès des campagnes de vaccination saisonnière chaque année.",
+      "Le nombre d’ophtalmologues a légèrement augmenté depuis cinq ans dans les grandes métropoles.",
+      "Les habitants de moins de trente ans fréquentent bien plus rarement les pharmacies de quartier.",
+      "Les appareils utilisables en officine repèrent de façon fiable les premiers signes du glaucome.",
+      "Le prix moyen des lunettes de vue a légèrement baissé l’an dernier chez les opticiens."
     ],
     "correctIndex": 3,
     "hint": "Pour que la venue en pharmacie permette un repérage précoce, quelle condition technique doit être remplie sur place ?",
@@ -1172,11 +1172,11 @@
     "difficulty": 1,
     "prompt": "« Pour réduire le bruit dans le quartier de la gare, la mairie a posé un enrobé acoustique sur le boulevard principal. Un an plus tard, les plaintes des riverains pour nuisances sonores ont reculé de 35 %. La mairie en conclut que cet enrobé a nettement atténué le bruit du trafic. »\n\nQuel élément affaiblit le plus cette conclusion ?",
     "choices": [
-      "L’enrobé acoustique coûte plus cher à entretenir qu’un revêtement routier ordinaire.",
-      "Les riverains de deux autres quartiers demandent eux aussi la pose de cet enrobé.",
-      "Les automobilistes ne perçoivent aucune différence de confort de conduite sur ce boulevard.",
-      "La pose de l’enrobé a nécessité deux semaines de travaux nocturnes.",
-      "Au cours de la même année, la ligne de fret ferroviaire qui longe le boulevard a été déviée hors de la ville."
+      "L’enrobé acoustique coûte plus cher à entretenir sur la durée qu’un revêtement routier ordinaire.",
+      "Les riverains de deux autres quartiers réclament eux aussi la pose rapide de cet enrobé.",
+      "Les conducteurs ne perçoivent aucune différence de confort de conduite sur tout ce boulevard.",
+      "La pose de cet enrobé sur le boulevard a imposé deux semaines de travaux nocturnes.",
+      "La même année, la ligne de fret ferroviaire longeant le boulevard a été déviée hors ville."
     ],
     "correctIndex": 4,
     "hint": "Cherche une autre source de bruit dans ce quartier qui aurait disparu pendant la même année.",
@@ -1200,11 +1200,11 @@
     "difficulty": 1,
     "prompt": "« Aucun élève inscrit en option théâtre ne peut s’inscrire en chorale, car les deux ateliers ont lieu le jeudi à 16 h. Or Lucas est inscrit en option théâtre. Lucas ne peut donc pas s’inscrire en chorale. »\n\nQuel raisonnement suit exactement la même structure ?",
     "choices": [
-      "Aucun adhérent du club de natation ne paie l’entrée du bassin. Or Karim ne paie pas l’entrée du bassin. Il est donc adhérent du club de natation.",
-      "Aucun abonné de la formule basique n’a accès aux archives numériques. Or Nadia a souscrit la formule basique. Elle n’a donc pas accès aux archives numériques.",
-      "Aucun stagiaire de première année ne dirige d’équipe. Or Clara ne dirige pas d’équipe. Elle est donc stagiaire de première année.",
-      "Certains étudiants en droit suivent un cours d’économie. Or Mehdi est étudiant en droit. Il suit donc un cours d’économie.",
-      "Aucun train de nuit ne dessert cette petite gare. Or ce train ne dessert pas cette gare. C’est donc un train de nuit."
+      "Aucun adhérent du club de natation ne paie l’entrée du bassin. Or Karim ne paie pas l’entrée. Il est donc adhérent du club de natation.",
+      "Aucun abonné de la formule basique n’accède aux archives en ligne. Or Nadia a choisi cette formule. Elle n’accède donc pas aux archives.",
+      "Aucun stagiaire de première année ne dirige une équipe projet. Or Clara ne dirige pas d’équipe. Elle est donc stagiaire de première année.",
+      "Certains étudiants inscrits en droit suivent un cours d’économie politique. Or Mehdi est étudiant en droit. Il suit donc un cours d’économie.",
+      "Aucun train de nuit régional ne dessert cette petite gare rurale. Or ce train ne dessert pas cette gare. C’est donc un train de nuit."
     ],
     "correctIndex": 1,
     "hint": "Traduis la règle par « aucun A n’est B », puis repère si l’on part de « X est A » ou de « X n’est pas B ».",
@@ -1234,11 +1234,11 @@
     "difficulty": 1,
     "prompt": "« Une coopérative maraîchère affirme que ses casiers réfrigérés en libre-service, accessibles vingt-quatre heures sur vingt-quatre, lui permettent de toucher des clients qui n’achetaient jamais à la ferme. »\n\nQuelle observation renforcerait le plus cette affirmation ?",
     "choices": [
-      "Les casiers réfrigérés consomment moins d’électricité que le fournisseur ne l’avait annoncé.",
-      "La ferme propose exactement les mêmes variétés de légumes aux casiers et au magasin.",
-      "Une enquête auprès des acheteurs aux casiers montre que sept sur dix n’étaient jamais venus à la ferme, faute d’horaires compatibles avec leur travail.",
-      "Plusieurs exploitations voisines envisagent d’installer des casiers semblables l’an prochain.",
-      "Les prix pratiqués dans les supermarchés de la commune sont restés stables toute l’année."
+      "Les casiers réfrigérés consomment moins d’électricité que le fabricant ne l’avait annoncé au départ.",
+      "La ferme propose exactement les mêmes variétés de légumes de saison aux casiers et au magasin.",
+      "Sept acheteurs aux casiers sur dix n’étaient jamais venus à la ferme, faute d’horaires compatibles.",
+      "Plusieurs fermes voisines prévoient elles aussi d’installer des casiers de ce type dès l’an prochain.",
+      "Les prix des légumes pratiqués dans les supermarchés de la commune sont restés stables toute l’année."
     ],
     "correctIndex": 2,
     "hint": "Cherche une donnée directe sur le profil des personnes qui achètent aux casiers.",
@@ -1262,11 +1262,11 @@
     "difficulty": 1,
     "prompt": "« Une entreprise de messagerie constate que les livreurs équipés de son nouveau logiciel de tournée distribuent 15 % de colis en plus par jour que les autres. Elle en conclut que ce logiciel accélère fortement les livraisons. »\n\nQuelle information affaiblit le plus cette conclusion ?",
     "choices": [
-      "Le logiciel a d’abord été déployé dans les centres-villes denses, où les adresses sont très rapprochées, tandis que les autres livreurs desservent des zones rurales.",
-      "La prise en main du logiciel demande une demi-journée de formation aux livreurs.",
-      "Les livreurs équipés apprécient la lisibilité des cartes affichées à l’écran.",
-      "Le volume total de colis traités par l’entreprise augmente chaque année en décembre.",
-      "Une partie des destinataires choisissent de retirer leur colis en point relais."
+      "Le logiciel équipe des centres-villes denses, alors que les autres livreurs couvrent des zones rurales.",
+      "La prise en main du nouveau logiciel demande une demi-journée de formation préalable aux livreurs.",
+      "Les livreurs déjà équipés saluent la lisibilité des cartes d’itinéraire affichées sur leur écran.",
+      "Le volume total de colis traités par cette entreprise de messagerie grimpe chaque année en décembre.",
+      "Une part croissante des destinataires préfèrent désormais retirer leur colis dans un point relais."
     ],
     "correctIndex": 0,
     "hint": "Compare les deux groupes de livreurs : travaillent-ils vraiment dans des conditions identiques ?",
@@ -1290,11 +1290,11 @@
     "difficulty": 2,
     "prompt": "« Pour désengorger l’autoroute reliant deux grandes villes, la région décide d’augmenter de 30 % la fréquence des trains express sur cet axe. Elle estime que le trafic automobile va diminuer sensiblement. »\n\nSur quelle hypothèse implicite repose ce raisonnement ?",
     "choices": [
-      "Tous les automobilistes qui empruntent cette autoroute passeront au train dès l’augmentation de la fréquence.",
-      "Les trains express actuels circulent presque à vide aux heures de pointe.",
-      "La région va augmenter de 30 % la fréquence des trains express sur cet axe.",
-      "Le prix du péage autoroutier va augmenter au cours de la même année.",
-      "Une partie des automobilistes de cet axe renonceraient à leur voiture si les trains passaient plus souvent."
+      "Tous les automobilistes de cet axe passeront au train dès la hausse de la fréquence.",
+      "Les trains express actuels sur cet axe circulent presque à vide aux heures de pointe.",
+      "La région va augmenter de 30 % la fréquence des trains express entre les deux villes.",
+      "Le tarif du péage sur cette autoroute augmentera lui aussi au cours de la même année.",
+      "Des automobilistes de cet axe laisseraient leur voiture si les trains passaient plus souvent."
     ],
     "correctIndex": 4,
     "hint": "Demande-toi si le manque de fréquence est bien ce qui retient certains automobilistes de prendre le train.",
@@ -1324,11 +1324,11 @@
     "difficulty": 2,
     "prompt": "« Certes, la consigne des bouteilles en verre demande de nouveaux camions pour les collecter et les laver. Toutefois, une bouteille réemployée vingt fois évite la fabrication de dix-neuf bouteilles neuves, opération très gourmande en énergie. Au bilan, le réemploi réduit donc nettement les émissions de carbone de la filière. Les pouvoirs publics devraient ainsi généraliser la consigne pour les boissons courantes. »\n\nQuelle est la conclusion principale de ce raisonnement ?",
     "choices": [
-      "Le réemploi des bouteilles en verre réduit nettement les émissions de carbone de la filière.",
-      "Les pouvoirs publics devraient généraliser la consigne des bouteilles en verre pour les boissons courantes.",
-      "La fabrication d’une bouteille neuve consomme beaucoup d’énergie.",
-      "La collecte et le lavage des bouteilles consignées exigent de nouveaux camions.",
-      "Les consommateurs préfèrent acheter leurs boissons en bouteille de verre."
+      "Le réemploi des bouteilles en verre réduit nettement le bilan carbone de la filière.",
+      "Les pouvoirs publics devraient généraliser la consigne du verre pour les boissons courantes.",
+      "La fabrication d’une bouteille neuve en verre exige une dépense d’énergie très importante.",
+      "La collecte et le lavage des bouteilles consignées nécessitent de nouveaux camions dédiés.",
+      "Les consommateurs préfèrent acheter leurs boissons courantes dans des bouteilles en verre."
     ],
     "correctIndex": 1,
     "hint": "Repère les deux connecteurs conclusifs (« donc » puis « ainsi ») : lequel introduit l’étape finale qui ne sert plus à en prouver une autre ?",
@@ -1355,7 +1355,7 @@
       "Tous les hivers rigoureux font grimper la consommation de chauffage. Or cet hiver est rigoureux. La consommation va donc grimper.",
       "Chaque ingénieur de ce bureau d’études est brillant dans son domaine. L’équipe qu’ils forment réalisera donc un projet exemplaire.",
       "Ce journaliste critique la réforme fiscale, mais il paie lui-même très peu d’impôts. Son analyse n’a donc aucun intérêt.",
-      "Depuis que la mairie a repeint les bancs du square en vert, les incivilités y ont reculé. La couleur verte apaise donc les usagers du square.",
+      "Depuis que la mairie a repeint les bancs en vert, les incivilités reculent. La couleur verte apaise donc les usagers.",
       "La plupart des voyageurs interrogés à la gare se plaignent des files d’attente. Il faudrait donc ouvrir davantage de guichets."
     ],
     "correctIndex": 3,
@@ -1380,11 +1380,11 @@
     "difficulty": 2,
     "prompt": "« Une équipe médicale observe que les adultes qui dorment moins de six heures par nuit développent plus souvent une hypertension artérielle. Elle soutient que le manque de sommeil contribue directement à élever la tension. »\n\nQuel résultat renforcerait le plus cette thèse ?",
     "choices": [
-      "Chez des volontaires en bonne santé dont on réduit expérimentalement le sommeil à cinq heures pendant deux semaines, la tension monte nettement puis redescend dès le retour à huit heures.",
-      "Les adultes hypertendus déclarent aussi consommer davantage de sel que la moyenne.",
-      "La durée moyenne de sommeil des adultes a diminué de trente minutes en vingt ans.",
-      "Les personnes soumises à un fort stress professionnel dorment souvent moins bien et présentent une tension plus élevée.",
-      "Les tensiomètres vendus en pharmacie sont devenus plus précis et plus abordables."
+      "Réduire expérimentalement le sommeil de volontaires sains élève leur tension, qui retombe ensuite avec huit heures.",
+      "Les adultes souffrant d’hypertension déclarent aussi consommer plus de sel chaque jour que la moyenne.",
+      "La durée moyenne de sommeil des adultes a diminué de trente minutes au cours des vingt dernières années.",
+      "Les personnes soumises à un fort stress professionnel dorment souvent mal et ont une tension plus élevée.",
+      "Les tensiomètres vendus en pharmacie sont devenus beaucoup plus précis et bien plus abordables pour tous."
     ],
     "correctIndex": 0,
     "hint": "Comment passer d’une simple corrélation observée à la preuve d’un effet direct du sommeil ?",
@@ -1408,11 +1408,11 @@
     "difficulty": 2,
     "prompt": "« Une faculté a rendu facultative la présence en cours magistral dans deux filières et constaté que le taux de réussite aux examens y est resté inchangé. Le doyen en conclut que la présence en cours magistral n’a aucun effet sur la réussite des étudiants. »\n\nQuelle objection affaiblit le plus cette conclusion ?",
     "choices": [
-      "Les amphithéâtres de la faculté ont été rénovés deux ans avant cette décision.",
-      "Dans d’autres filières de la faculté, la présence en travaux dirigés reste obligatoire.",
-      "Dans ces deux filières, presque tous les étudiants ont continué à assister aux cours magistraux malgré la fin de l’obligation.",
-      "Les examens de ces deux filières comportent toujours une épreuve écrite de trois heures.",
-      "Plusieurs enseignants estiment que les cours magistraux facilitent la compréhension des notions difficiles."
+      "Les principaux amphithéâtres de la faculté ont été entièrement rénovés deux ans avant cette décision.",
+      "Dans les autres filières de la faculté, la présence aux travaux dirigés demeure strictement obligatoire.",
+      "Presque tous les étudiants de ces filières ont continué à venir en cours malgré cette mesure.",
+      "Les examens finaux de ces deux filières comportent toujours une épreuve écrite de trois heures.",
+      "Plusieurs enseignants pensent que les cours magistraux aident à saisir les notions difficiles."
     ],
     "correctIndex": 2,
     "hint": "Demande-toi si la suppression de l’obligation a réellement fait baisser la présence en amphithéâtre.",
@@ -1436,15 +1436,15 @@
     "difficulty": 2,
     "prompt": "« Dans un centre ancien, la municipalité subventionne la rénovation des façades et des devantures commerciales. Un urbaniste affirme que ce programme a réellement attiré de nouveaux habitants dans le quartier, et pas seulement embelli les rues. »\n\nQuelle donnée renforcerait le plus l’affirmation de l’urbaniste ?",
     "choices": [
-      "Les guides touristiques consacrent désormais deux pages supplémentaires à la promenade dans le centre ancien.",
-      "Le budget consacré aux subventions de façades a été intégralement utilisé dès le mois d’octobre.",
-      "Les commerçants du centre ancien jugent les nouvelles devantures nettement plus accueillantes.",
-      "Depuis le lancement du programme, le taux de logements vacants dans le centre ancien a chuté de moitié, alors qu’il a légèrement progressé dans les quartiers voisins comparables.",
-      "La population totale de la région a augmenté de 4 % au cours de la même période."
+      "Les guides touristiques consacrent désormais deux pages entières de plus à la promenade du centre ancien.",
+      "Le budget annuel alloué aux subventions de façades a été intégralement utilisé dès le mois d’octobre.",
+      "Les commerçants du centre ancien jugent que les nouvelles devantures sont nettement plus accueillantes.",
+      "Les logements vacants ont chuté de moitié dans le centre ancien, mais progressé dans les quartiers voisins.",
+      "La population totale de l’ensemble de la région a augmenté de 4 % au cours de la même période."
     ],
     "correctIndex": 3,
     "hint": "Cherche un indicateur d’installation d’habitants qui distingue le centre ancien du reste de la ville.",
-    "explanation": "Une forte baisse des logements vacants dans le centre ancien, contrastant avec une légère hausse dans des quartiers voisins comparables, montre à la fois une arrivée d’habitants et un effet propre au quartier rénové. Les guides touristiques et l’avis des commerçants confirment seulement l’embellissement, l’épuisement du budget mesure la dépense et non son résultat, et la croissance régionale offrirait une explication concurrente qui affaiblirait plutôt l’attribution au programme.",
+    "explanation": "Une chute de moitié des logements vacants dans le centre ancien, contrastant avec une hausse dans les quartiers voisins, montre à la fois une arrivée d’habitants et un effet propre au quartier rénové. Les guides touristiques et l’avis des commerçants confirment seulement l’embellissement, l’épuisement du budget mesure la dépense et non son résultat, et la croissance régionale offrirait une explication concurrente qui affaiblirait plutôt l’attribution au programme.",
     "shortMethod": "Pour renforcer l’effet d’une politique locale, privilégie un indicateur directement lié à l’objectif et comparé à des zones témoins.",
     "traps": [
       {
@@ -1464,11 +1464,11 @@
     "difficulty": 2,
     "prompt": "« Une chaîne de supermarchés a affiché un score nutritionnel en grand format sur ses biscuits et constaté que les ventes des références les moins bien notées ont reculé de 20 % en six mois. La direction en déduit que ses clients se détournent désormais des produits très sucrés. »\n\nQuel constat affaiblit le plus cette déduction ?",
     "choices": [
-      "Les biscuits les mieux notés sont vendus dans des emballages légèrement plus petits.",
-      "Sur la même période, les ventes de pâtes à tartiner et de confiseries tout aussi sucrées, dépourvues de cet affichage, ont fortement progressé dans les mêmes magasins.",
-      "Certains clients consultent également la liste des ingrédients au dos des paquets.",
-      "La chaîne prévoit d’étendre cet affichage aux céréales du petit déjeuner l’an prochain.",
-      "Le prix moyen des biscuits les moins bien notés n’a pas augmenté pendant ces six mois."
+      "Les biscuits les mieux notés sont vendus dans des emballages d’un format légèrement plus petit.",
+      "Dans ces magasins, les ventes de pâtes à tartiner et confiseries aussi sucrées, sans score, ont bondi.",
+      "Certains clients réguliers consultent également la liste complète des ingrédients au dos des paquets.",
+      "La chaîne prévoit d’étendre cet affichage nutritionnel aux céréales du petit déjeuner dès l’an prochain.",
+      "Le prix moyen des biscuits les moins bien notés n’a subi aucune hausse pendant ces six mois."
     ],
     "correctIndex": 1,
     "hint": "Compare la conclusion large (« les produits très sucrés ») et la catégorie observée (les biscuits étiquetés).",
@@ -1492,11 +1492,11 @@
     "difficulty": 2,
     "prompt": "« Pour réduire les erreurs de dosage, un hôpital décide que chaque ordonnance sensible sera désormais vérifiée par deux infirmiers au lieu d’un. La direction prévoit que le nombre d’erreurs diminuera fortement. »\n\nQuelle hypothèse ce raisonnement suppose-t-il nécessairement ?",
     "choices": [
-      "La présence d’un second vérificateur ne conduit pas chaque infirmier à relâcher sa vigilance au point d’annuler le gain de la double vérification.",
-      "La double vérification éliminera intégralement les erreurs de dosage dans l’hôpital.",
-      "Les infirmiers commettent davantage d’erreurs de dosage que les pharmaciens hospitaliers.",
-      "Chaque ordonnance sensible sera vérifiée par deux infirmiers au lieu d’un.",
-      "Les erreurs de dosage surviennent exclusivement lors des gardes de nuit."
+      "Le double contrôle ne réduit pas la vigilance de chacun au point d’annuler son effet.",
+      "La double vérification éliminera intégralement toutes les erreurs de dosage au sein de l’hôpital.",
+      "Les infirmiers commettent nettement plus d’erreurs de dosage que les pharmaciens de l’hôpital.",
+      "Chaque ordonnance sensible sera désormais vérifiée par deux infirmiers au lieu d’un seul.",
+      "Les erreurs de dosage surviennent presque exclusivement au cours des gardes de nuit."
     ],
     "correctIndex": 0,
     "hint": "Imagine ce qui pourrait faire échouer une double vérification : que se passe-t-il si chacun compte sur l’autre ?",
@@ -1521,10 +1521,10 @@
     "prompt": "« Plusieurs élus proposent de supprimer les subventions aux petits cinémas de quartier, au motif que les plateformes de vidéo en ligne suffisent à diffuser les films. Pourtant, ces salles assurent la moitié des séances scolaires de la ville et restent le seul lieu culturel accessible à pied dans trois quartiers périphériques. Leur fermeture priverait donc une partie des habitants d’un accès concret à la culture. »\n\nQuel rôle joue l’énoncé « les plateformes de vidéo en ligne suffisent à diffuser les films » ?",
     "choices": [
       "Il fournit une prémisse que l’auteur adopte pour appuyer sa propre conclusion.",
-      "Il exprime la conclusion principale du raisonnement.",
+      "Il exprime la conclusion principale que l’ensemble de ce raisonnement défend.",
       "Il démontre que les séances scolaires pourraient être organisées en ligne.",
-      "Il constitue un fait concédé par l’auteur afin de nuancer sa thèse.",
-      "Il rapporte un motif avancé en faveur d’une proposition que l’auteur conteste ensuite."
+      "Il constitue un constat concédé par l’auteur afin de nuancer sa propre thèse.",
+      "Il rapporte un motif avancé en faveur d’une proposition que l’auteur conteste."
     ],
     "correctIndex": 4,
     "hint": "Repère qui parle derrière « au motif que », puis observe le virage marqué par « Pourtant ».",
@@ -1548,11 +1548,11 @@
     "difficulty": 2,
     "prompt": "« Un fabricant d’électroménager affirme qu’allonger gratuitement la garantie de ses réfrigérateurs de deux à cinq ans augmentera ses bénéfices à moyen terme, malgré le coût des réparations supplémentaires. »\n\nQuel fait renforcerait le plus cette prévision ?",
     "choices": [
-      "Les concurrents proposent une garantie légale minimale de deux ans sur des appareils de même gamme.",
-      "Le prix des pièces détachées de réfrigérateur a augmenté de 12 % cette année.",
-      "Les réfrigérateurs de cette marque tombent très rarement en panne entre la deuxième et la cinquième année, tandis que les études de marché montrent qu’une garantie de cinq ans fait nettement progresser les ventes.",
-      "Les techniciens du service après-vente suivent une formation de mise à niveau chaque année.",
-      "Les ménages conservent en moyenne leur réfrigérateur plus de dix ans avant de le remplacer."
+      "Les concurrents offrent une garantie légale minimale de deux ans sur des appareils de même gamme.",
+      "Le prix moyen des pièces détachées de réfrigérateur a augmenté de 12 % au cours de cette année.",
+      "Ces réfrigérateurs tombent rarement en panne entre deux et cinq ans, et cette garantie dope les ventes.",
+      "Les techniciens du service après-vente suivent chaque année une formation complète de mise à niveau.",
+      "Les ménages conservent en moyenne leur réfrigérateur plus de dix ans avant d’en acheter un neuf."
     ],
     "correctIndex": 2,
     "hint": "Un bénéfice dépend de deux plateaux : les recettes gagnées et les coûts supplémentaires.",
@@ -1576,11 +1576,11 @@
     "difficulty": 2,
     "prompt": "« Dans une vallée viticole, les parcelles converties à l’agriculture biologique ont produit 18 % de raisin en moins par hectare que les parcelles conventionnelles l’an dernier. Un syndicat agricole en conclut que le passage au biologique entraîne durablement une forte perte de rendement. »\n\nQuelle information affaiblit le plus cette conclusion ?",
     "choices": [
-      "Le vin issu de parcelles biologiques se vend en moyenne plus cher à la bouteille.",
-      "La météo de l’an dernier a été particulièrement sèche sur l’ensemble de la vallée.",
-      "Certains viticulteurs conventionnels pratiquent déjà une taille similaire à celle du biologique.",
-      "Presque toutes les parcelles biologiques de cette vallée ont été converties il y a moins de deux ans, période de transition où les rendements baissent temporairement avant de remonter.",
-      "La surface cultivée en vigne biologique a doublé en dix ans dans le pays."
+      "Le vin issu de parcelles biologiques se vend en moyenne nettement plus cher à la bouteille.",
+      "La météo de l’an dernier a été particulièrement sèche sur l’ensemble de cette vallée viticole.",
+      "Certains viticulteurs conventionnels utilisent déjà des méthodes de taille proches de celles du biologique.",
+      "Presque toutes ces parcelles bio ont moins de deux ans, phase de recul temporaire des rendements.",
+      "La surface totale cultivée en vigne biologique a plus que doublé en dix ans dans le pays."
     ],
     "correctIndex": 3,
     "hint": "Regarde le mot « durablement » dans la conclusion : l’échantillon observé permet-il de juger le long terme ?",
@@ -1638,11 +1638,11 @@
     "difficulty": 3,
     "prompt": "« L’an dernier, notre entreprise a consacré 4 % de son chiffre d’affaires à la recherche, contre 6 % chez notre principal concurrent. Nous investissons donc moins d’argent que lui dans la recherche. »\n\nSur quelle hypothèse implicite ce raisonnement repose-t-il nécessairement ?",
     "choices": [
-      "Les deux entreprises réalisent exactement le même chiffre d’affaires.",
-      "Le chiffre d’affaires de l’entreprise n’est pas supérieur à celui de son concurrent au point de compenser l’écart entre 4 % et 6 %.",
-      "Le concurrent consacre une plus grande part de son chiffre d’affaires à la recherche.",
-      "Chaque euro consacré à la recherche produit le même nombre de brevets dans les deux entreprises.",
-      "Le chiffre d’affaires de l’entreprise a stagné au cours de l’année écoulée."
+      "Les deux entreprises réalisent exactement le même chiffre d’affaires au cours de l’année écoulée.",
+      "Le chiffre d’affaires de l’entreprise ne dépasse pas celui du concurrent au point de compenser cet écart.",
+      "Le principal concurrent consacre une plus grande part de son chiffre d’affaires à la recherche.",
+      "Chaque euro investi dans la recherche produit le même nombre de brevets chez les deux acteurs.",
+      "Le chiffre d’affaires global de cette entreprise a stagné au cours de toute l’année écoulée."
     ],
     "correctIndex": 1,
     "hint": "Compare des pourcentages à des montants en euros : que se passe-t-il si l’entreprise est deux fois plus grande que son concurrent ?",
@@ -1666,11 +1666,11 @@
     "difficulty": 3,
     "prompt": "« Les partisans de la piétonnisation intégrale du centre historique affirment qu’elle ferait immédiatement bondir le chiffre d’affaires des commerces. Pourtant, dans les trois villes comparables qui l’ont appliquée sans créer simultanément de parkings relais ni renforcer les bus, les ventes des boutiques ont stagné, voire reculé la première année. Tant que le réseau de desserte n’est pas étoffé au préalable, fermer brutalement le centre aux voitures risque donc de décevoir les attentes économiques. »\n\nQuelle phrase exprime le mieux la conclusion de ce raisonnement ?",
     "choices": [
-      "La ville devrait renoncer définitivement à toute piétonnisation du centre historique.",
+      "La ville devrait renoncer définitivement à tout projet de piétonnisation dans le centre historique.",
       "Dans trois villes comparables, les ventes des boutiques ont stagné ou reculé la première année.",
-      "Sans renforcement préalable de la desserte, la piétonnisation intégrale du centre risque de ne pas produire les retombées économiques annoncées.",
-      "Créer des parkings relais garantit une hausse immédiate du chiffre d’affaires des commerces.",
-      "Les partisans de la piétonnisation ignorent volontairement la situation financière des commerçants."
+      "Sans desserte étoffée au préalable, piétonniser le centre risque de décevoir les attentes économiques.",
+      "Créer des parkings relais garantit à coup sûr une hausse immédiate du chiffre d’affaires commercial.",
+      "Les partisans de la piétonnisation ignorent volontairement l’état financier des commerçants du centre."
     ],
     "correctIndex": 2,
     "hint": "Repère la condition posée en tête de la dernière phrase (« Tant que… ») et la prudence du verbe (« risque de »).",
@@ -1701,10 +1701,10 @@
     "prompt": "« Si le budget est voté avant vendredi, la salle de sport ouvrira en septembre ; or elle n’ouvrira en septembre que si les travaux électriques sont achevés en août. Le budget a été voté jeudi. Les travaux électriques seront donc achevés en août. »\n\nQuel raisonnement suit exactement la même démarche ?",
     "choices": [
       "Si la mairie accorde le permis, l’immeuble sera construit ; or il ne sera construit que si le terrain est dépollué. Le terrain est dépollué. La mairie accordera donc le permis.",
-      "Si le train a du retard, Nadia manque sa correspondance ; or elle ne manque sa correspondance que si le bus part à l’heure. Le bus n’est pas parti à l’heure. Le train n’a donc pas eu de retard.",
+      "Si le train a du retard, Nadia manque sa correspondance ; or elle ne la manque que si le bus part à l’heure. Le bus n’est pas parti à l’heure. Le train n’avait donc aucun retard.",
       "Si le contrat est signé lundi, la livraison partira mardi ; et si la livraison part mardi, le chantier commencera jeudi. Le contrat n’a pas été signé lundi. Le chantier ne commencera donc pas jeudi.",
       "Si le laboratoire obtient la subvention, il recrute deux ingénieurs ; or il ne recrute deux ingénieurs que si un bureau se libère. Aucun bureau ne s’est libéré. Il n’obtiendra donc pas la subvention.",
-      "Si l’association obtient l’agrément, elle accueillera des mineurs ; or elle n’accueillera des mineurs que si deux animateurs sont diplômés. L’association a obtenu l’agrément. Deux animateurs seront donc diplômés."
+      "Si l’association obtient l’agrément, elle accueillera des mineurs ; or elle n’en accueillera que si deux animateurs sont diplômés. Elle a obtenu cet agrément. Deux animateurs seront donc diplômés."
     ],
     "correctIndex": 4,
     "hint": "Traduis « B ne se produit que si C » par « si B, alors C », puis regarde dans quel sens la chaîne est parcourue.",
@@ -1734,15 +1734,15 @@
     "difficulty": 3,
     "prompt": "« Pour réduire les émissions de gaz à effet de serre des déplacements courts, un pays envisage d’interdire les vols intérieurs lorsqu’une liaison ferroviaire directe existe en moins de trois heures. Les partisans de la mesure affirment qu’elle permettra une baisse réelle des émissions sur ces axes. »\n\nQuelle donnée renforcerait le plus l’argument des partisans ?",
     "choices": [
-      "Les billets de train sur ces liaisons coûtent moins cher que l’avion lorsqu’ils sont réservés deux mois à l’avance.",
-      "Sur les liaisons visées, la grande majorité des anciens passagers aériens se reporteraient sur le train plutôt que sur la voiture individuelle, et les créneaux aériens libérés ne seraient pas réattribués à d’autres vols.",
-      "Les trains à grande vitesse roulent plus vite aujourd’hui qu’il y a trente ans.",
-      "Les vols long-courriers pèsent davantage dans les émissions aériennes mondiales que les vols intérieurs.",
-      "Les compagnies aériennes proposent déjà des billets combinés train et avion vers certains aéroports internationaux."
+      "Les billets de train sur ces liaisons coûtent nettement moins cher que l’avion lorsqu’ils sont réservés deux mois à l’avance.",
+      "Sur ces axes, presque tous les voyageurs se reporteraient sur le train et les créneaux aériens libérés ne seraient pas réattribués.",
+      "Sur ces liaisons ferroviaires directes, la capacité disponible aux heures de pointe suffit déjà à absorber les voyageurs occasionnels.",
+      "Les vols long-courriers pèsent aujourd’hui beaucoup plus lourd dans les émissions aériennes mondiales que les liaisons intérieures.",
+      "Les principales compagnies aériennes proposent déjà des billets combinés train et avion vers plusieurs grands aéroports internationaux."
     ],
     "correctIndex": 1,
     "hint": "Quels deux effets de contournement pourraient annuler les économies de carbone promises par l’interdiction ?",
-    "explanation": "L’interdiction pourrait échouer si les voyageurs basculaient vers la voiture ou si les compagnies remplaçaient les vols supprimés par d’autres liaisons sur les mêmes créneaux aéroportuaires : écarter ces deux risques renforce directement la baisse réelle des émissions. Le prix des billets réservés tôt ne garantit pas le report massif sur le train, la vitesse passée des trains et les billets combinés sont hors cible, et le poids des long-courriers tendrait plutôt à minimiser la portée de la mesure.",
+    "explanation": "L’interdiction pourrait échouer si les voyageurs basculaient vers la voiture ou si les compagnies remplaçaient les vols supprimés par d’autres liaisons sur les mêmes créneaux aéroportuaires : écarter ces deux risques renforce directement la baisse réelle des émissions. Le prix des billets réservés tôt ne garantit pas le report massif sur le train, absorber les seuls voyageurs occasionnels reste insuffisant, les billets combinés internationaux sont hors cible, et le poids des long-courriers tendrait plutôt à minimiser la portée de la mesure.",
     "shortMethod": "Pour renforcer une politique de régulation, cherche l’élément qui écarte les effets rebond et les reports indésirables.",
     "traps": [
       {
@@ -1762,15 +1762,15 @@
     "difficulty": 3,
     "prompt": "« Une entreprise a instauré la semaine de quatre jours sans baisse de salaire dans son siège social. Un an après, le chiffre d’affaires par salarié du siège a progressé de 10 %. La direction en conclut que la semaine de quatre jours a accru la productivité individuelle des équipes. »\n\nQuelle information affaiblit le plus cette conclusion ?",
     "choices": [
-      "Plusieurs salariés ont profité de leur cinquième jour libre pour suivre une formation personnelle.",
-      "Quelques clients se sont dits surpris de ne plus pouvoir joindre le siège le vendredi après-midi.",
-      "La durée moyenne de la pause déjeuner au siège est restée identique avant et après la réforme.",
-      "Au cours de la même année, l’entreprise a externalisé ses services d’accueil et de maintenance, réduisant ainsi l’effectif compté au siège sans modifier les ventes.",
-      "Les principaux concurrents de l’entreprise n’ont pas adopté la semaine de quatre jours durant cette année."
+      "Plusieurs salariés du siège ont mis à profit leur cinquième jour libre pour suivre une formation professionnelle individuelle.",
+      "Quelques clients réguliers ont déploré de ne plus pouvoir joindre directement leur interlocuteur du siège le vendredi après-midi.",
+      "La part des contrats pluriannuels renouvelés automatiquement par les clients historiques est restée stable au cours de l’exercice.",
+      "Durant la même année, l’entreprise a externalisé l’accueil et la maintenance, réduisant l’effectif du siège sans changer les ventes.",
+      "Les principaux concurrents du secteur n’ont pas instauré la semaine de quatre jours dans leur siège social durant cette année."
     ],
     "correctIndex": 3,
     "hint": "Le « chiffre d’affaires par salarié » est un quotient : que se passe-t-il si son dénominateur diminue ?",
-    "explanation": "Le chiffre d’affaires par salarié augmente mécaniquement si l’on retire du dénominateur des postes support (accueil et maintenance) sans produire davantage : l’externalisation explique la hausse de 10 % sans aucun gain de productivité individuelle. L’usage personnel du cinquième jour et la pause déjeuner n’expliquent pas le chiffre, la surprise de quelques clients ne contredit pas une hausse de productivité, et le choix des concurrents est sans effet sur l’évolution interne.",
+    "explanation": "Le chiffre d’affaires par salarié augmente mécaniquement si l’on retire du dénominateur des postes support (accueil et maintenance) sans produire davantage : l’externalisation explique la hausse de 10 % sans aucun gain de productivité individuelle. L’usage personnel du cinquième jour et la stabilité des contrats renouvelés n’expliquent pas le chiffre, la surprise de quelques clients ne contredit pas une hausse de productivité, et le choix des concurrents est sans effet sur l’évolution interne.",
     "shortMethod": "Devant un ratio (« par salarié », « par habitant »), vérifie si la variation vient du numérateur ou d’un changement de périmètre au dénominateur.",
     "traps": [
       {
@@ -1790,11 +1790,11 @@
     "difficulty": 1,
     "prompt": "« Personne n’a jamais démontré que les ondes émises par cette nouvelle antenne relais nuisent à la santé des riverains. Il est donc prouvé que cette antenne est totalement inoffensive. »\n\nQuel est le principal défaut de ce raisonnement ?",
     "choices": [
-      "Il s’appuie sur un témoignage isolé pour tirer une règle générale.",
-      "Il rejette une critique en attaquant la personne qui la formule.",
-      "Il conclut à l’absence totale de danger au seul motif que le danger n’a pas été prouvé.",
-      "Il confond l’opinion de la majorité des riverains avec un résultat scientifique.",
-      "Il suppose que toutes les antennes relais émettent exactement les mêmes ondes."
+      "Il s’appuie sur un témoignage isolé de riverain pour établir une règle générale.",
+      "Il écarte toute objection sanitaire en mettant en cause la personne qui la formule.",
+      "Il conclut à l’innocuité totale au seul motif que la nocivité n’a pas été démontrée.",
+      "Il confond l’opinion de la majorité des riverains avec une véritable preuve scientifique.",
+      "Il suppose sans preuve que toutes les antennes relais émettent exactement les mêmes ondes."
     ],
     "correctIndex": 2,
     "hint": "Demande-toi si ne pas avoir prouvé un danger revient à avoir prouvé son absence.",
@@ -1818,15 +1818,15 @@
     "difficulty": 1,
     "prompt": "« Dans cette maison d’édition, le tirage moyen des premiers romans publiés l’an dernier atteint 8 000 exemplaires. Un auteur qui y signe son premier roman peut donc s’attendre à vendre environ 8 000 exemplaires. »\n\nQuelle faille affaiblit le plus ce raisonnement ?",
     "choices": [
-      "Il traite une moyenne comme un résultat typique, alors qu’un seul immense succès peut la gonfler tandis que la plupart des titres se vendent peu.",
-      "Il oublie que les lecteurs achètent aussi des romans en format poche.",
-      "Il suppose que la maison d’édition ne publie que des premiers romans.",
-      "Il compare des ventes de l’an dernier à des prévisions établies cinq ans plus tôt.",
-      "Il confond le nombre d’auteurs publiés avec le nombre de librairies partenaires."
+      "Il assimile une moyenne à un résultat typique, alors qu’un seul grand succès peut fortement la gonfler.",
+      "Il généralise à l’ensemble du marché éditorial les résultats observés dans une seule maison d’édition.",
+      "Il suppose implicitement que cette maison d’édition publie exclusivement des premiers romans chaque année.",
+      "Il compare les tirages constatés l’an dernier à des prévisions commerciales établies cinq ans plus tôt.",
+      "Il déduit une relation causale d’une simple corrélation entre la notoriété de l’éditeur et les ventes."
     ],
     "correctIndex": 0,
     "hint": "Réfléchis à l’effet d’un unique best-seller sur la moyenne d’une dizaine de livres.",
-    "explanation": "Une moyenne est très sensible aux valeurs extrêmes : un seul roman vendu à 60 000 exemplaires suffit à hisser la moyenne à 8 000 alors que presque tous les autres plafonnent à 1 500 exemplaires. De plus, un tirage ne garantit pas autant de ventes. Les formats poche ou le catalogue global de l’éditeur ne touchent pas à ce défaut de calcul.",
+    "explanation": "Une moyenne est très sensible aux valeurs extrêmes : un seul roman vendu à 60 000 exemplaires suffit à hisser la moyenne à 8 000 alors que presque tous les autres plafonnent à 1 500 exemplaires. De plus, un tirage ne garantit pas autant de ventes. L’énoncé ne généralise pas au marché éditorial, ne prétend pas que l’éditeur ne publie que des premiers romans, ne compare pas des prévisions anciennes et n’invoque pas la notoriété de l’éditeur.",
     "shortMethod": "Une moyenne peut masquer de très forts écarts : elle ne représente pas forcément le cas habituel.",
     "traps": [
       {
@@ -1846,15 +1846,15 @@
     "difficulty": 2,
     "prompt": "« En trois ans, la commune de Verneuil a réduit ses déchets ménagers par habitant de 20 %, contre seulement 5 % pour la commune voisine de Lormont. Les habitants de Verneuil produisent donc aujourd’hui nettement moins de déchets par personne que ceux de Lormont. »\n\nQuel est le défaut de ce raisonnement ?",
     "choices": [
-      "Il ignore si les habitants de Verneuil trient mieux le verre que le papier.",
-      "Il généralise à toute une région des chiffres relevés dans deux communes seulement.",
-      "Il suppose que la baisse des déchets est forcément due à une décision municipale.",
-      "Il mélange le tonnage total des déchets et le poids par habitant.",
-      "Il conclut sur les niveaux actuels à partir de taux de baisse, sans connaître les niveaux de départ des deux communes."
+      "Il suppose sans preuve que la population des deux communes est restée identique en trois ans.",
+      "Il généralise à l’ensemble de la région des chiffres relevés dans deux communes voisines seulement.",
+      "Il attribue implicitement la baisse des déchets ménagers à l’efficacité d’une seule politique municipale.",
+      "Il confond le tonnage total des déchets collectés avec le poids moyen produit par chaque habitant.",
+      "Il conclut sur des niveaux actuels à partir de taux de baisse, sans connaître les bases de départ."
     ],
     "correctIndex": 4,
     "hint": "Essaie un exemple chiffré : que se passe-t-il si Verneuil partait de 500 kg par habitant et Lormont de 300 kg ?",
-    "explanation": "Comparer deux pourcentages de baisse ne dit rien sur les niveaux finaux si l’on ignore les valeurs initiales : avec 500 kg réduits de 20 %, Verneuil tombe à 400 kg, ce qui reste bien au-dessus de Lormont parti de 300 kg réduits de 5 % (285 kg). L’énoncé ne généralise pas à la région et parle déjà de déchets par habitant dans ses deux phrases.",
+    "explanation": "Comparer deux pourcentages de baisse ne dit rien sur les niveaux finaux si l’on ignore les valeurs initiales : avec 500 kg réduits de 20 %, Verneuil tombe à 400 kg, ce qui reste bien au-dessus de Lormont parti de 300 kg réduits de 5 % (285 kg). L’indicateur étant déjà rapporté par habitant dès la première phrase, l’évolution démographique ne fonde pas la faille ; l’énoncé ne généralise pas non plus à la région et n’attribue la baisse à aucune politique précise.",
     "shortMethod": "Un taux d’évolution seul ne permet jamais de classer deux niveaux finaux sans connaître leurs points de départ.",
     "traps": [
       {
@@ -1874,11 +1874,11 @@
     "difficulty": 2,
     "prompt": "« Ce manuscrit médiéval est indéniablement authentique, car tous les documents conservés dans la salle des chartes sont authentiques, comme en atteste précisément la présence de ce manuscrit dans la salle des chartes. »\n\nQuelle erreur logique ce raisonnement commet-il ?",
     "choices": [
-      "Il rejette une hypothèse parce qu’elle est trop ancienne pour être vérifiée.",
+      "Il écarte une hypothèse documentaire parce qu’elle serait trop ancienne pour être vérifiée.",
       "Il justifie la prémisse qui prouve sa conclusion en présupposant déjà cette même conclusion.",
-      "Il conclut qu’un document est faux au motif que tous les autres sont authentiques.",
-      "Il confond l’authenticité d’un manuscrit avec son intérêt historique.",
-      "Il s’appuie sur l’autorité d’un archiviste dont la compétence n’est pas établie."
+      "Il juge un document isolé inauthentique au motif que tous les autres sont authentiques.",
+      "Il confond la question de l’authenticité d’un manuscrit avec celle de son intérêt historique.",
+      "Il s’appuie sur l’autorité d’un archiviste dont la compétence scientifique n’est pas établie."
     ],
     "correctIndex": 1,
     "hint": "Observe comment la seconde moitié de la phrase prouve que la salle ne contient que des pièces authentiques.",
@@ -1902,11 +1902,11 @@
     "difficulty": 2,
     "prompt": "« L’entreprise de messagerie Nord-Express a réduit de 15 % la consommation totale de carburant de sa flotte cette année. Chacun de ses chauffeurs a donc adopté une conduite plus économe. »\n\nQuel est le principal défaut de ce raisonnement ?",
     "choices": [
-      "Il compare des résultats obtenus en hiver à des résultats obtenus en été.",
-      "Il suppose que les chauffeurs paient eux-mêmes le carburant de leur véhicule.",
-      "Il oublie que le prix du litre de carburant peut fluctuer au cours de l’année.",
-      "Il attribue à chaque individu une évolution mesurée sur l’ensemble de la flotte, sans envisager d’autres explications globales.",
-      "Il prétend que la consommation de carburant peut tomber à zéro."
+      "Il compare sans précaution des consommations relevées en hiver à des chiffres mesurés en été.",
+      "Il suppose sans le prouver que les chauffeurs paient eux-mêmes le carburant de leur véhicule.",
+      "Il oublie que le prix du litre de carburant fluctue sensiblement au cours d’une année.",
+      "Il attribue à chaque chauffeur une baisse mesurée sur toute la flotte, sans écarter d’autres causes.",
+      "Il généralise à tout le secteur de la messagerie un résultat observé dans une seule entreprise."
     ],
     "correctIndex": 3,
     "hint": "Une baisse globale de 15 % implique-t-elle que chaque conducteur ait changé sa façon de conduire ?",
@@ -1930,15 +1930,15 @@
     "difficulty": 3,
     "prompt": "« Selon les statistiques des assureurs, 75 % des incendies domestiques graves surviennent dans des logements équipés d’un détecteur de fumée. Installer un détecteur augmente donc le risque d’incendie grave. »\n\nQuelle faille explique le mieux l’erreur de cette conclusion ?",
     "choices": [
-      "Elle confond la proportion de logements équipés parmi les logements sinistrés avec le risque d’incendie d’un logement équipé, en ignorant la part très élevée de logements équipés.",
-      "Elle ne précise pas la marque des détecteurs de fumée utilisés par les ménages.",
-      "Elle s’appuie sur des données d’assureurs qui ne couvrent pas les incendies mineurs.",
-      "Elle suppose que les détecteurs de fumée empêchent toujours les incendies de se déclencher.",
-      "Elle mélange les logements anciens et les logements construits récemment."
+      "Elle confond la part des logements équipés parmi les sinistrés et leur risque, ignorant leur poids global.",
+      "Elle s’appuie sur un chiffre d’ensemble sans distinguer l’ancienneté ni le type des logements assurés.",
+      "Elle repose sur des statistiques d’assureurs qui excluent par définition tous les incendies domestiques mineurs.",
+      "Elle suppose à tort que la présence d’un détecteur de fumée empêche tout départ d’incendie domestique.",
+      "Elle généralise à l’ensemble du parc immobilier des statistiques qui ne concernent que les logements assurés."
     ],
     "correctIndex": 0,
     "hint": "Imagine que 95 % des logements du pays soient équipés d’un détecteur : que signifierait alors le chiffre de 75 % ?",
-    "explanation": "Si 95 % des logements ont un détecteur, voir 75 % des incendies graves dans ces logements signifie au contraire qu’ils sont moins touchés que les 5 % non équipés (qui concentrent 25 % des incendies graves). L’argument inverse la proportion conditionnelle en oubliant la part de logements équipés dans la population totale. La marque des détecteurs ou les incendies mineurs sont sans effet sur cette erreur de logique.",
+    "explanation": "Si 95 % des logements ont un détecteur, voir 75 % des incendies graves dans ces logements signifie au contraire qu’ils sont moins touchés que les 5 % non équipés (qui concentrent 25 % des incendies graves). L’argument inverse la proportion conditionnelle en oubliant la part de logements équipés dans la population totale. L’ancienneté des logements, l’exclusion des incendies mineurs ou le champ des logements assurés n’expliquent pas cette inversion statistique fondamentale.",
     "shortMethod": "Distingue toujours « parmi les sinistres, combien avaient X ? » de « parmi ceux qui ont X, combien subissent un sinistre ? ».",
     "traps": [
       {
@@ -1958,11 +1958,11 @@
     "difficulty": 1,
     "prompt": "« Seuls les titulaires d’une accréditation presse peuvent assister à la projection matinale du festival. Or Karim ne possède pas d’accréditation presse. »\n\nQue peut-on déduire avec certitude ?",
     "choices": [
-      "Karim n’assistera à aucune projection du festival.",
-      "Tous les titulaires d’une accréditation presse assistent à la projection matinale.",
-      "Karim est un spectateur qui a oublié sa demande d’accréditation.",
+      "Karim ne pourra assister à aucune projection durant tout le festival.",
+      "Tous les titulaires d’une accréditation assistent à la projection matinale.",
+      "Karim est un spectateur ayant omis de demander son accréditation presse.",
       "Karim ne peut pas assister à la projection matinale du festival.",
-      "Aucune projection n’est ouverte au public l’après-midi."
+      "Aucune autre projection du festival n’est ouverte au public l’après-midi."
     ],
     "correctIndex": 3,
     "hint": "Traduis « Seuls les A peuvent B » : si l’on n’est pas A, que peut-on dire de B ?",
@@ -1992,10 +1992,10 @@
     "difficulty": 1,
     "prompt": "« Toutes les orchidées de la serre tropicale exigent un taux d’humidité supérieur à 70 %. Aucune plante tolérant la sécheresse n’exige un taux d’humidité supérieur à 70 %. »\n\nQuelle proposition découle avec certitude de ces deux énoncés ?",
     "choices": [
-      "Toutes les plantes qui exigent plus de 70 % d’humidité sont des orchidées de la serre tropicale.",
-      "Aucune orchidée de la serre tropicale ne tolère la sécheresse.",
-      "Certaines plantes de la serre tropicale tolèrent la sécheresse.",
-      "Aucune plante ne peut survivre avec un taux d’humidité inférieur à 70 %.",
+      "Seules les orchidées de la serre tropicale exigent plus de 70 % d’humidité.",
+      "Aucune orchidée présente dans la serre tropicale ne tolère la sécheresse.",
+      "Certaines autres plantes de la serre tropicale tolèrent bien la sécheresse.",
+      "Aucune plante ne survit durablement avec un taux d’humidité inférieur à 70 %.",
       "Les orchidées cultivées hors de la serre tropicale tolèrent la sécheresse."
     ],
     "correctIndex": 1,
@@ -2076,11 +2076,11 @@
     "difficulty": 3,
     "prompt": "« Tout projet qui associe deux laboratoires obtient un avis favorable du comité scientifique. Tout projet qui obtient un avis favorable du comité scientifique et respecte le plafond budgétaire reçoit la bourse. Or le projet Alpha associe deux laboratoires, mais n’a pas reçu la bourse. »\n\nQue peut-on conclure avec certitude ?",
     "choices": [
-      "Le projet Alpha ne respecte pas le plafond budgétaire.",
-      "Le projet Alpha n’a pas obtenu d’avis favorable du comité scientifique.",
+      "Le projet Alpha ne respecte pas la condition de plafond budgétaire.",
+      "Le projet Alpha n’a pas obtenu l’avis favorable du comité scientifique.",
       "Aucun projet associant deux laboratoires n’a reçu la bourse cette année.",
       "Tous les projets qui respectent le plafond budgétaire reçoivent la bourse.",
-      "Le projet Alpha a dépassé le plafond budgétaire parce qu’il associe deux laboratoires."
+      "Le projet Alpha dépasse le plafond parce qu’il associe deux laboratoires."
     ],
     "correctIndex": 0,
     "hint": "Déduis d’abord ce que la première règle garantit pour Alpha, puis applique la contraposée de la seconde règle.",
@@ -2110,11 +2110,11 @@
     "difficulty": 3,
     "prompt": "Quatre chercheurs (Amina, Boris, Claire et David) rédigent chacun un chapitre différent d’un rapport : Introduction, Méthode, Résultats et Discussion.\n• Boris rédige l’Introduction.\n• David ne rédige ni les Résultats ni la Discussion.\n• Si Amina rédige les Résultats, alors Boris rédige la Discussion.\n\nQuel chapitre Claire rédige-t-elle avec certitude ?",
     "choices": [
-      "L’Introduction",
-      "Les Résultats",
-      "La Méthode",
-      "La Discussion",
-      "Impossible à déterminer"
+      "Claire rédige avec certitude le chapitre Introduction.",
+      "Claire rédige avec certitude le chapitre Résultats.",
+      "Claire rédige avec certitude le chapitre Méthode.",
+      "Claire rédige avec certitude le chapitre Discussion.",
+      "Ces indices ne permettent pas de le déterminer."
     ],
     "correctIndex": 1,
     "hint": "Trouve d’abord le chapitre imposé à David, puis utilise la contraposée de la troisième règle pour Amina.",
@@ -2138,15 +2138,15 @@
     "difficulty": 1,
     "prompt": "Depuis qu’un cinéma de quartier a baissé le prix de ses billets de 20 %, le nombre d’entrées n’a progressé que de 5 %. Pourtant, sur la même période, le chiffre d’affaires total du cinéma a augmenté de 15 %.\n\nQuel élément explique le mieux ce résultat apparemment contradictoire ?",
     "choices": [
-      "Les films projetés ce semestre étaient en moyenne plus courts que l’an dernier.",
-      "Le cinéma a réduit le nombre de séances diffusées le lundi matin.",
-      "Attirés par des places moins chères, les spectateurs dépensent nettement plus au comptoir de boissons et de confiseries.",
-      "Le cinéma a renouvelé les fauteuils de sa grande salle avant de baisser ses tarifs.",
-      "La concurrence d’un multiplexe voisin a empêché les entrées d’augmenter davantage."
+      "Les films projetés ce semestre étant plus courts, le cinéma a réduit ses dépenses d’électricité.",
+      "Le cinéma a supprimé les séances déficitaires du lundi matin afin d’alléger ses charges d’exploitation.",
+      "Attirés par des billets moins chers, les spectateurs dépensent beaucoup plus en boissons et confiseries.",
+      "Le cinéma a entièrement renouvelé les fauteuils de sa grande salle juste avant la baisse des tarifs.",
+      "L’ouverture récente d’un multiplexe concurrent à proximité a empêché les entrées de progresser davantage."
     ],
     "correctIndex": 2,
     "hint": "Les recettes de billetterie ont baissé : d’où peut venir la hausse du chiffre d’affaires total ?",
-    "explanation": "Avec un prix en baisse de 20 % et des entrées en hausse de 5 %, les recettes de billetterie reculent (0,80 × 1,05 = 0,84, soit −16 %). Pour que le chiffre d’affaires total augmente quand même de 15 %, une autre source de recettes — comme le comptoir de boissons et confiseries — doit avoir fortement progressé. La durée des films ou la concurrence n’expliquent pas d’où vient l’argent supplémentaire.",
+    "explanation": "Avec un prix en baisse de 20 % et des entrées en hausse de 5 %, les recettes de billetterie reculent (0,80 × 1,05 = 0,84, soit −16 %). Pour que le chiffre d’affaires total augmente quand même de 15 %, une autre source de recettes — comme le comptoir de boissons et confiseries — doit avoir fortement progressé. Réduire l’électricité ou les séances déficitaires joue sur les charges et le bénéfice, pas sur le chiffre d’affaires, et ni les fauteuils ni la concurrence n’expliquent d’où viennent les recettes supplémentaires.",
     "shortMethod": "Pour résoudre un paradoxe chiffré, cherche la composante non mentionnée qui varie en sens inverse.",
     "traps": [
       {
@@ -2166,11 +2166,11 @@
     "difficulty": 1,
     "prompt": "Pour protéger la flore fragile d’une réserve naturelle, les gestionnaires ont posé des passerelles en bois sur les sentiers principaux. Un an plus tard, la fréquentation du site a bondi de 35 %, mais la surface de végétation piétinée a diminué de moitié.\n\nQuelle explication résout le mieux ce paradoxe ?",
     "choices": [
-      "La pose des passerelles a coûté moins cher que prévu grâce à une subvention régionale.",
-      "Certaines espèces végétales de la réserve fleurissent uniquement au printemps.",
-      "Les visiteurs viennent surtout le week-end plutôt qu’en semaine.",
-      "Les guides de la réserve organisent davantage de visites commentées qu’avant.",
-      "Les passerelles canalisent efficacement les promeneurs sur un tracé surélevé et les empêchent de s’écarter sur les bas-côtés."
+      "La construction des passerelles a coûté moins cher que prévu grâce à une subvention de la région.",
+      "Plusieurs espèces protégées de la réserve ne fleurissent que durant quelques semaines au printemps.",
+      "La hausse de fréquentation s’est concentrée sur les week-ends d’été plutôt que sur les jours de semaine.",
+      "Les guides de la réserve organisent désormais deux fois plus de visites commentées qu’auparavant.",
+      "Les passerelles canalisent les promeneurs sur un tracé surélevé et empêchent les sorties de sentier."
     ],
     "correctIndex": 4,
     "hint": "Comment accueillir plus de monde tout en réduisant le contact des pieds avec la végétation ?",
@@ -2194,11 +2194,11 @@
     "difficulty": 2,
     "prompt": "Cette année, un opérateur ferroviaire régional a remplacé un tiers de ses vieilles rames par des trains neufs, beaucoup moins sujets aux pannes matérielles. Pourtant, la proportion de trains arrivant en retard sur le réseau a augmenté par rapport à l’an dernier.\n\nQuel fait explique le mieux cette situation ?",
     "choices": [
-      "D’importants chantiers de rénovation des voies menés toute l’année ont imposé des ralentissements et des circulations sur voie unique sur les axes les plus fréquentés.",
-      "Les nouveaux trains offrent davantage de places assises et des prises électriques à chaque siège.",
-      "Les voyageurs achètent désormais plus souvent leurs billets sur une application mobile.",
+      "Des chantiers de rénovation des voies menés toute l’année ont imposé des ralentissements sur les axes majeurs.",
+      "Les nouvelles rames offrent davantage de places assises, un meilleur chauffage et des prises à chaque siège.",
+      "Une part croissante de voyageurs réserve désormais ses billets de dernière minute sur une application mobile.",
       "Les pannes matérielles des rames neuves ont été deux fois moins nombreuses que celles des anciennes rames.",
-      "Le prix de l’abonnement mensuel n’a pas augmenté cette année."
+      "Le tarif de l’abonnement mensuel régional est resté bloqué cette année pour fidéliser les usagers réguliers."
     ],
     "correctIndex": 0,
     "hint": "Les pannes de trains ne sont qu’une cause de retard parmi d’autres : qu’est-ce qui a pu ralentir toute la circulation ?",
@@ -2222,11 +2222,11 @@
     "difficulty": 2,
     "prompt": "Une boutique de vêtements en ligne a ajouté un guide des tailles très précis et des photos détaillées sur chaque fiche produit, ce qui a réduit de moitié les retours pour erreur de taille. Pourtant, sur la même période, le taux global de colis retournés a augmenté.\n\nQuelle information résout le mieux ce paradoxe ?",
     "choices": [
-      "Les délais de livraison ont été raccourcis de vingt-quatre heures grâce à un nouveau transporteur.",
-      "Les clients consultent le guide des tailles plus souvent sur ordinateur que sur téléphone.",
-      "Les retours pour erreur de taille représentaient auparavant un quart des retours.",
-      "La boutique a parallèlement rendu les retours gratuits, incitant de nombreux clients à commander plusieurs modèles pour les essayer chez eux et renvoyer ceux qu’ils ne gardent pas.",
-      "Le nombre de vêtements proposés au catalogue est resté stable tout au long de l’année."
+      "Les délais moyens de livraison ont été réduits de vingt-quatre heures grâce à un nouveau prestataire logistique.",
+      "Les acheteurs consultent le nouveau guide des tailles nettement plus souvent sur ordinateur que sur téléphone mobile.",
+      "Les retours liés aux erreurs de taille ne représentaient auparavant qu’un quart de l’ensemble des colis renvoyés.",
+      "La boutique a rendu les retours gratuits, poussant les clients à commander plusieurs modèles pour essayer chez eux.",
+      "Le nombre de références disponibles au catalogue de la boutique est resté pratiquement identique toute l’année."
     ],
     "correctIndex": 3,
     "hint": "Les retours pour erreur de taille ont chuté : quel autre motif de retour a pu exploser au même moment ?",
@@ -2250,11 +2250,11 @@
     "difficulty": 2,
     "prompt": "Dans une station de ski, la part des skieurs portant un casque est passée de 45 % à 85 % en dix ans. Pourtant, à fréquentation identique, le nombre annuel d’interventions des secouristes pour blessures graves sur les pistes a augmenté sur la même période.\n\nQuel élément explique le mieux ce résultat ?",
     "choices": [
-      "Les casques vendus aujourd’hui sont plus légers et plus confortables qu’il y a dix ans.",
-      "Se sentant mieux protégés, de nombreux skieurs skient plus vite et prennent davantage de risques, ce qui multiplie les collisions et les traumatismes graves sur d’autres parties du corps.",
-      "La station a installé deux nouveaux télésièges pour réduire l’attente en bas des pistes.",
-      "Le port du casque réduit effectivement la gravité de nombreux chocs à la tête.",
-      "Les skieurs débutants portent le casque plus systématiquement que les skieurs confirmés."
+      "Les casques commercialisés aujourd’hui sont nettement plus légers, mieux ventilés et plus confortables qu’il y a dix ans.",
+      "Se sentant mieux protégés, de nombreux skieurs skient plus vite, multipliant les collisions et les traumatismes graves.",
+      "La station a ouvert deux nouveaux télésièges rapides afin de réduire le temps d’attente au départ des pistes.",
+      "Les études médicales confirment que le port du casque réduit efficacement la gravité des chocs à la tête.",
+      "Les skieurs débutants portent désormais le casque bien plus systématiquement que les skieurs les plus expérimentés."
     ],
     "correctIndex": 1,
     "hint": "Demande-toi comment un équipement de protection peut modifier le comportement de ceux qui le portent.",
@@ -2278,11 +2278,11 @@
     "difficulty": 3,
     "prompt": "Au cours de l’année écoulée, un cabinet de conseil a augmenté le salaire de chaque catégorie de personnel (juniors, confirmés et directeurs). Pourtant, le salaire moyen de l’ensemble du cabinet est plus bas en fin d’année qu’en début d’année.\n\nQuelle explication rend ces deux constats compatibles ?",
     "choices": [
-      "Les augmentations accordées aux directeurs ont été proportionnellement plus faibles que celles des confirmés.",
-      "Le cabinet a versé des primes exceptionnelles uniquement en milieu d’année.",
-      "Le cabinet a recruté un grand nombre de consultants juniors au cours de l’année, ce qui a fortement accru la part des salaires les plus bas dans l’effectif.",
-      "L’inflation de l’année a dépassé le pourcentage moyen des augmentations accordées.",
-      "Plusieurs clients ont renégocié leurs tarifs à la baisse au second semestre."
+      "Les augmentations versées aux directeurs ont été en pourcentage nettement plus faibles que celles des confirmés.",
+      "Le cabinet a versé l’ensemble de ses augmentations annuelles à la même date au milieu de l’exercice.",
+      "Le cabinet a massivement recruté des juniors durant l’année, gonflant la part des plus bas salaires dans l’effectif.",
+      "Le taux d’inflation annuel a sensiblement dépassé le pourcentage moyen des augmentations accordées aux salariés.",
+      "Plusieurs grands clients du cabinet ont renégocié leurs honoraires journaliers à la baisse au second semestre."
     ],
     "correctIndex": 2,
     "hint": "Comment une moyenne globale peut-elle baisser quand chaque groupe voit sa propre moyenne monter ?",
@@ -2312,11 +2312,11 @@
     "difficulty": 1,
     "prompt": "Une librairie indépendante organise ce soir à 19 h une rencontre avec une autrice très attendue : 90 personnes sont inscrites pour 70 places assises. À midi, l’autrice prévient qu’un incident ferroviaire lui fera prendre trente minutes de retard. La libraire souhaite préserver la qualité de l’accueil sans annuler la rencontre.\n\nQuelle décision est la mieux fondée ?",
     "choices": [
-      "Ne rien annoncer aux inscrits afin d’éviter des désistements de dernière minute.",
-      "Annuler l’événement par précaution et reporter la rencontre à l’an prochain.",
-      "Fermer la porte dès la 70e arrivée sans prévenir les vingt autres inscrits.",
-      "Demander à l’autrice de supprimer la séance de questions-réponses pour finir plus tôt.",
-      "Prévenir sans délai les inscrits du décalage à 19 h 30, dégager un espace debout sûr pour le surplus de public et organiser l’accueil dès l’ouverture."
+      "Ne rien communiquer avant l’ouverture afin d’éviter des désistements massifs de dernière minute.",
+      "Annuler la rencontre par précaution et proposer aux inscrits une nouvelle date le trimestre suivant.",
+      "Fermer les portes dès la 70e arrivée sans prévenir à l’avance les vingt derniers inscrits.",
+      "Maintenir l’horaire de fin initial en supprimant entièrement la séance de questions avec le public.",
+      "Prévenir sans délai les inscrits du report d’une demi-heure et aménager un espace debout sécurisé."
     ],
     "correctIndex": 4,
     "hint": "Cherche la réponse qui traite à la fois le retard et le surplus d’inscrits tout en respectant l’objectif de la libraire.",
@@ -2340,15 +2340,15 @@
     "difficulty": 2,
     "prompt": "Une plateforme de billetterie en ligne subit de graves ralentissements chaque samedi à 10 h lors de l’ouverture des ventes de concerts. L’équipe technique dispose d’un budget limité pour le trimestre et doit régler le problème avant une grande tournée dans six semaines.\n\nQuelle démarche est la plus rationnelle en premier lieu ?",
     "choices": [
-      "Mesurer précisément quel composant sature lors du pic de 10 h (serveur, base de données ou paiement) par un test de charge avant d’engager le budget sur le goulot réel.",
-      "Remplacer immédiatement l’ensemble des serveurs par les modèles les plus coûteux du marché.",
-      "Refaire entièrement le graphisme du site pour rendre l’attente plus agréable aux acheteurs.",
-      "Décaler toutes les ouvertures de ventes à 3 h du matin sans consulter les organisateurs.",
-      "Attendre l’ouverture de la grande tournée dans six semaines pour observer si le problème persiste."
+      "Identifier par un test de charge le composant qui sature à 10 h avant d’engager le budget disponible.",
+      "Remplacer aussitôt l’ensemble des serveurs existants par les modèles les plus puissants du marché.",
+      "Refondre en priorité l’interface visuelle de la file d’attente afin de rendre la patience plus tolérable.",
+      "Décaler l’ouverture des ventes aux heures creuses de la nuit sans consulter les organisateurs concernés.",
+      "Attendre l’ouverture de la grande tournée dans six semaines pour observer l’ampleur réelle du blocage."
     ],
     "correctIndex": 0,
     "hint": "Avec un budget limité et un délai serré, que faut-il faire avant de dépenser ?",
-    "explanation": "Un diagnostic par test de charge identifie le véritable goulot d’étranglement et évite de gaspiller un budget limité sur un composant qui n’est pas en cause. Tout remplacer dépasse la contrainte budgétaire, refaire le graphisme ne corrige pas la saturation, et attendre six semaines ferait échouer la grande tournée.",
+    "explanation": "Un diagnostic par test de charge identifie le véritable goulot d’étranglement et évite de gaspiller un budget limité sur un composant qui n’est pas en cause. Tout remplacer dépasse la contrainte budgétaire, refondre l’interface visuelle de la file d’attente ne corrige pas la saturation, décaler unilatéralement les ventes nuit aux organisateurs, et attendre six semaines ferait échouer la grande tournée.",
     "shortMethod": "Avant d’engager un budget limité sur une panne complexe, commence par diagnostiquer la cause exacte.",
     "traps": [
       {
@@ -2368,11 +2368,11 @@
     "difficulty": 2,
     "prompt": "Une mairie envisage de piétonniser une rue commerçante. Les riverains saluent la perspective d’un quartier plus calme, mais les commerçants redoutent une chute de leur clientèle motorisée. Le conseil municipal veut prendre une décision fondée sur des faits sans braquer l’un des deux camps.\n\nQuelle option répond le mieux à cet objectif ?",
     "choices": [
-      "Engager dès maintenant des travaux définitifs de piétonnisation afin de trancher rapidement le débat.",
-      "Abandonner définitivement le projet dès les premières inquiétudes des commerçants.",
-      "Interdire la circulation uniquement les jours fériés, quand la plupart des boutiques sont fermées.",
-      "Lancer une expérimentation réversible sur quelques mois, avec suivi objectif de la fréquentation et du chiffre d’affaires, puis ajuster avec les riverains et les commerçants.",
-      "Organiser un sondage réservé aux seuls automobilistes qui stationnent dans la rue."
+      "Engager sans attendre des travaux définitifs de piétonnisation afin de trancher durablement le débat local.",
+      "Abandonner définitivement le projet dès les premières réserves formulées par l’association des commerçants.",
+      "Tester la fermeture à la circulation uniquement les jours fériés, quand la plupart des boutiques ferment.",
+      "Lancer un essai réversible sur quelques mois, suivi d’un bilan chiffré partagé avec riverains et commerçants.",
+      "Organiser une consultation réservée aux seuls automobilistes qui stationnent habituellement dans la rue."
     ],
     "correctIndex": 3,
     "hint": "Quelle mesure produit des faits mesurables tout en restant réversible et concertée ?",
@@ -2396,15 +2396,15 @@
     "difficulty": 2,
     "prompt": "Une association multisports voit sa subvention municipale réduite de 15 % cette saison. Le bureau doit équilibrer le budget sans fermer aucune section ni écarter les familles aux revenus modestes.\n\nQuelle mesure est la mieux adaptée à ces deux contraintes ?",
     "choices": [
-      "Augmenter uniformément toutes les cotisations de 30 % pour compenser la baisse.",
-      "Reporter d’abord les dépenses non essentielles et instaurer une cotisation modulée selon le quotient familial plutôt qu’une hausse uniforme.",
-      "Fermer les deux sections qui comptent le moins d’adhérents afin de réduire les frais fixes.",
-      "Maintenir exactement les mêmes dépenses et cotisations en espérant une rallonge en fin d’année.",
-      "Supprimer l’assurance des locaux pour économiser rapidement sur les charges."
+      "Relever uniformément toutes les cotisations annuelles de 30 % afin de compenser aussitôt la baisse.",
+      "Reporter les dépenses non prioritaires et instaurer une cotisation modulée selon le quotient familial.",
+      "Fermer les deux sections les moins fréquentées afin de réduire durablement les charges fixes.",
+      "Reconduire exactement les mêmes dépenses et tarifs en espérant une rallonge budgétaire tardive.",
+      "Financer durablement le déficit courant par un emprunt bancaire sans revoir les postes de dépense."
     ],
     "correctIndex": 1,
     "hint": "Élimine toute proposition qui viole l’une des deux contraintes ou crée un risque majeur.",
-    "explanation": "Couper les dépenses non prioritaires limite l’effort demandé aux adhérents, et une cotisation modulée selon les revenus préserve l’accès des familles modestes sans fermer aucune section. Une hausse uniforme de 30 % risque d’écarter les ménages modestes, fermer des sections contredit la consigne, et supprimer l’assurance expose l’association à un risque inacceptable.",
+    "explanation": "Couper les dépenses non prioritaires limite l’effort demandé aux adhérents, et une cotisation modulée selon les revenus préserve l’accès des familles modestes sans fermer aucune section. Une hausse uniforme de 30 % risque d’écarter les ménages modestes, fermer des sections contredit la consigne, espérer une rallonge ne résout rien, et couvrir un déficit récurrent par l’emprunt déséquilibre durablement les comptes.",
     "shortMethod": "Vérifie chaque option contre toutes les contraintes de l’énoncé : une seule solution les respecte sans créer de risque grave.",
     "traps": [
       {
@@ -2424,15 +2424,15 @@
     "difficulty": 3,
     "prompt": "Une PME agroalimentaire doit remplacer une chaîne d’emballage amortie sur huit ans. La machine A coûte 120 000 € mais n’accepte que des barquettes en plastique, dont l’interdiction réglementaire est sérieusement envisagée d’ici trois ans. La machine B coûte 150 000 € et accepte à la fois le plastique et le carton recyclable, avec des performances équivalentes.\n\nQuel choix paraît le mieux fondé ?",
     "choices": [
-      "Choisir la machine A uniquement parce qu’elle coûte 30 000 € de moins à l’achat.",
-      "Ne remplacer aucune machine et continuer avec la chaîne défaillante jusqu’à la décision réglementaire.",
-      "Acheter les deux machines en même temps pour être prêt dans tous les cas.",
-      "Choisir la machine A en pariant que la réglementation n’entrera jamais en vigueur.",
-      "Choisir la machine B, car le surcoût de 30 000 € protège un investissement de huit ans contre le risque d’obsolescence brutale dès la troisième année."
+      "Retenir la machine A uniquement parce qu’elle réduit la dépense d’investissement immédiate de 30 000 €.",
+      "Maintenir la chaîne défaillante sans aucun remplacement jusqu’à la publication définitive de la réglementation.",
+      "Acheter la machine A maintenant puis la remplacer de nouveau dans trois ans si le plastique est interdit.",
+      "Retenir la machine A en pariant que l’interdiction du plastique n’entrera jamais réellement en vigueur.",
+      "Retenir la machine B : le surcoût protège cet investissement de huit ans contre une obsolescence réglementaire."
     ],
     "correctIndex": 4,
     "hint": "Compare le surcoût immédiat de 30 000 € à la perte encourue si la machine A devient inutilisable au bout de trois ans.",
-    "explanation": "Si le plastique est interdit dans trois ans, la machine A devra être remplacée alors qu’il lui restera cinq ans d’amortissement (soit une perte très supérieure à 30 000 €). La machine B fonctionne dès aujourd’hui avec le plastique et sécurise la transition vers le carton pour un surcoût limité. Acheter les deux machines gaspille 120 000 € inutilement.",
+    "explanation": "Si le plastique est interdit dans trois ans, la machine A devra être remplacée alors qu’il lui restera cinq ans d’amortissement (soit une perte très supérieure à 30 000 €). La machine B fonctionne dès aujourd’hui avec le plastique et sécurise la transition vers le carton pour un surcoût limité. Acheter A puis réinvestir dans trois ans ferait payer deux machines au lieu d’une, et conserver une chaîne défaillante menace la production.",
     "shortMethod": "Face à un risque réglementaire crédible, compare le coût d’une option flexible au coût d’un remplacement prématuré.",
     "traps": [
       {
@@ -2452,11 +2452,11 @@
     "difficulty": 3,
     "prompt": "Un cabinet d’audit recrute un chef de projet pour une mission urgente débutant dans un mois, avec une équipe de six juniors déjà très sollicités. Deux finalistes restent en lice : Nadia maîtrise parfaitement le secteur et les outils, mais deux références anciennes signalent des conflits répétés avec ses équipes ; Théo a deux ans d’expérience sectorielle en moins, mais d’excellentes références en encadrement et une forte capacité d’apprentissage.\n\nQuelle décision est la mieux défendable ?",
     "choices": [
-      "Recruter Nadia en supposant que la pression de la mission réglera d’elle-même ses difficultés relationnelles.",
-      "Relancer intégralement le recrutement pendant trois mois, quitte à laisser l’équipe sans chef de projet au lancement.",
-      "Recruter Théo en prévoyant un appui technique ciblé au démarrage, car un risque managérial avéré sur six juniors sous pression est plus difficile à compenser à court terme qu’un écart sectoriel.",
-      "Recruter Nadia uniquement parce qu’elle connaît déjà tous les outils du cabinet.",
-      "Confier la mission aux six juniors sans chef de projet pour éviter de trancher."
+      "Recruter Nadia en misant sur le fait que l’urgence de la mission effacera ses difficultés relationnelles.",
+      "Relancer intégralement le recrutement sur trois mois, quitte à démarrer la mission sans chef de projet.",
+      "Recruter Théo avec un appui technique ciblé, un risque managérial avéré étant plus dur à corriger en un mois.",
+      "Recruter Nadia au seul motif qu’elle maîtrise déjà l’ensemble des outils internes et du secteur visé.",
+      "Laisser les six juniors s’organiser seuls le premier mois pour éviter de trancher entre les deux profils."
     ],
     "correctIndex": 2,
     "hint": "Compare quel défaut est le plus facile à compenser en un mois et quel risque menace le plus une équipe de six juniors sous pression.",
@@ -2480,11 +2480,11 @@
     "difficulty": 1,
     "prompt": "« Pour alléger les cartables, le collège a remplacé quatre manuels papier par une tablette numérique de 450 grammes. Les élèves porteront donc moins de poids sur le dos chaque matin. »\n\nSur quelle hypothèse implicite repose ce raisonnement ?",
     "choices": [
-      "La tablette numérique distribuée par le collège pèse 450 grammes.",
-      "Les élèves ne transportent ni cahiers ni trousse dans leur cartable.",
-      "Les quatre manuels papier remplacés pesaient ensemble plus que la tablette et ses accessoires éventuels.",
+      "La tablette numérique distribuée par le collège aux élèves pèse exactement 450 grammes.",
+      "Les élèves ne transportent désormais ni cahiers ni trousse personnelle dans leur cartable.",
+      "Les quatre manuels remplacés pesaient ensemble plus que la tablette et ses accessoires.",
       "Les tablettes numériques coûtent moins cher à l’établissement que l’achat de manuels papier.",
-      "Tous les enseignants utilisent la tablette numérique à chaque heure de cours."
+      "Tous les enseignants du collège utilisent la tablette numérique à chaque heure de cours."
     ],
     "correctIndex": 2,
     "hint": "Compare ce que l’on retire du cartable et ce que l’on y ajoute : quelle condition rend le bilan plus léger ?",
@@ -2515,10 +2515,10 @@
     "prompt": "« Lorsqu’ils composent leur repas sans plateau, les convives ne prennent que les plats qu’ils peuvent porter à la main, ce qui limite les portions superflues. De plus, les deux sites pilotes qui ont retiré leurs plateaux ont vu leurs déchets alimentaires chuter de 22 % en deux mois. Il convient donc de généraliser le service sans plateau à l’ensemble des restaurants du groupe. »\n\nQuelle est la conclusion principale de ce raisonnement ?",
     "choices": [
       "Il faut étendre le service sans plateau à tous les restaurants du groupe.",
-      "Les deux sites pilotes ont réduit leurs déchets alimentaires de 22 % en deux mois.",
+      "Les deux sites pilotes ont réduit leurs déchets de 22 % en deux mois.",
       "Le service sans plateau limite les portions superflues prises par les convives.",
-      "Les convives préfèrent manger dans un restaurant sans plateau.",
-      "Le groupe réduira son budget alimentaire global de 22 % dès l’an prochain."
+      "La majorité des convives préfèrent désormais manger dans un restaurant sans plateau.",
+      "Le groupe réduira son budget alimentaire global de 22 % dès l’année prochaine."
     ],
     "correctIndex": 0,
     "hint": "Repère l’énoncé introduit par « donc » que les deux constats précédents servent à appuyer.",
@@ -2548,10 +2548,10 @@
     "difficulty": 1,
     "prompt": "« Tout stagiaire qui utilise le four à haute température doit avoir validé le module de sécurité. Or aucun inscrit du cours débutant n’a validé le module de sécurité. »\n\nLaquelle des propositions suivantes peut-on déduire avec certitude ?",
     "choices": [
-      "Tout stagiaire ayant validé le module de sécurité utilise le four à haute température.",
+      "Chaque stagiaire ayant validé le module utilise le four à haute température.",
       "Tous les inscrits du cours avancé utilisent le four à haute température.",
       "Seuls les inscrits du cours avancé peuvent valider le module de sécurité.",
-      "Le cours débutant n’aborde aucune consigne de sécurité.",
+      "Le programme du cours débutant n’aborde aucune consigne de sécurité en atelier.",
       "Aucun inscrit du cours débutant n’utilise le four à haute température."
     ],
     "correctIndex": 4,
@@ -2582,11 +2582,11 @@
     "difficulty": 1,
     "prompt": "« Si la municipalité ne construit pas un nouveau parking souterrain place des Halles, les commerces du centre-ville fermeront les uns après les autres. Puisque personne ne souhaite la mort des commerces locaux, il n’existe aucune autre option que de creuser ce parking. »\n\nQuelle faille caractérise le mieux ce raisonnement ?",
     "choices": [
-      "Il attaque la bonne foi des opposants au lieu d’examiner leurs arguments.",
+      "Il met en cause la bonne foi des opposants au lieu d’examiner leurs arguments.",
       "Il enferme le débat dans deux issues extrêmes en écartant toute autre solution possible.",
-      "Il se contredit en affirmant à la fois que les commerces vont fermer et qu’ils vont survivre.",
-      "Il généralise la situation de toute la ville à partir d’un seul commerce.",
-      "Il confond un pourcentage de fréquentation avec un nombre absolu de clients."
+      "Il se contredit en annonçant simultanément la fermeture et la survie des commerces locaux.",
+      "Il généralise la situation de tout le centre-ville à partir d’un seul commerce local.",
+      "Il confond un taux de fréquentation en pourcentage avec un nombre absolu de clients."
     ],
     "correctIndex": 1,
     "hint": "Vérifie s’il n’existe vraiment que deux scénarios : creuser ce parking ou voir tous les commerces fermer.",
@@ -2610,11 +2610,11 @@
     "difficulty": 1,
     "prompt": "À deux heures d’une présentation commerciale décisive devant un prospect majeur, un responsable produit découvre qu’une fonctionnalité secondaire de l’application plante occasionnellement. Le développeur estime qu’un correctif complet demande quatre heures, mais qu’il peut désactiver proprement cette option secondaire en dix minutes sans affecter le cœur de la démonstration.\n\nQuelle décision est la mieux fondée dans cette situation ?",
     "choices": [
-      "Lancer immédiatement le correctif de quatre heures et retarder la démonstration d’autant.",
-      "Annuler la présentation à la dernière minute afin de ne présenter qu’une version parfaite.",
-      "Laisser l’option secondaire active en espérant qu’elle ne plantera pas devant le prospect.",
-      "Désactiver proprement l’option secondaire pour sécuriser la démonstration du cœur du produit, puis déployer le correctif complet après la présentation.",
-      "Renoncer à toute démonstration en direct et ne montrer que des diapositives statiques."
+      "Lancer aussitôt le correctif complet de quatre heures et retarder d’autant la démonstration.",
+      "Annuler la présentation à la dernière minute afin de ne montrer qu’une version sans défaut.",
+      "Laisser l’option secondaire active en pariant qu’elle ne plantera pas devant le prospect.",
+      "Désactiver proprement l’option secondaire pour sécuriser la démo, puis corriger après la séance.",
+      "Renoncer à toute démonstration en direct pour ne projeter que de simples diapositives statiques."
     ],
     "correctIndex": 3,
     "hint": "Compare le risque de chaque option au regard du délai disponible (deux heures) et de l’enjeu principal.",
@@ -2638,15 +2638,15 @@
     "difficulty": 2,
     "prompt": "« Un réseau de cafétérias universitaires a affiché l’empreinte carbone à côté du prix de chaque plat pendant un trimestre. Sur la période, la part des repas végétariens commandés est passée de 24 % à 35 %. La direction conclut que cet affichage a incité les étudiants à modifier leurs choix alimentaires. »\n\nQuelle information renforcerait le plus cette conclusion ?",
     "choices": [
-      "Dans un sondage national, la majorité des étudiants se déclarent sensibles aux questions climatiques.",
-      "Au début du même trimestre, le prix des plats à base de viande a augmenté de 15 % dans ces cafétérias.",
-      "Durant deux semaines où l’affichage a été temporairement retiré pour refonte graphique, la part des repas végétariens est redescendue à 25 % malgré une carte et des tarifs inchangés.",
-      "Les étiquettes affichant l’empreinte carbone ont été imprimées sur du papier certifié recyclé.",
-      "Le nombre total de repas servis par le réseau a progressé de 5 % par rapport à l’année précédente."
+      "Dans un sondage national récent, la grande majorité des étudiants se déclarent sensibles aux enjeux climatiques.",
+      "Au début du même trimestre, le tarif des plats carnés a augmenté de 15 % dans toutes ces cafétérias.",
+      "Lors d’un retrait temporaire de l’affichage à carte et prix constants, la part végétarienne est retombée à 25 %.",
+      "Les étudiants interrogés en caisse ont jugé l’affichage carbone clair et agréable à lire sur les menus.",
+      "Le volume total des repas servis dans ces cafétérias a progressé de 5 % par rapport au trimestre précédent."
     ],
     "correctIndex": 2,
     "hint": "Cherche un fait qui prouve que la hausse suit bien la présence de l’affichage et non une autre évolution du trimestre.",
-    "explanation": "Si le retrait temporaire de l’affichage fait aussitôt retomber la part végétarienne à 25 % à carte et prix constants, le lien causal entre l’affichage et le comportement des étudiants est fortement confirmé. Un sondage national ne prouve rien sur l’effet concret des étiquettes, la hausse du prix de la viande affaiblirait au contraire la thèse en offrant une autre cause, et le papier recyclé ou le volume global de repas n’ont aucun effet sur la part végétarienne.",
+    "explanation": "Si le retrait temporaire de l’affichage fait aussitôt retomber la part végétarienne à 25 % à carte et prix constants, le lien causal entre l’affichage et le comportement des étudiants est fortement confirmé. Un sondage national ne prouve rien sur l’effet concret des étiquettes, la hausse du prix des plats carnés affaiblirait au contraire la thèse en offrant une autre cause, et la lisibilité appréciée en caisse ou le volume global de repas ne démontrent aucun effet sur la part végétarienne.",
     "shortMethod": "Montrer qu’un effet disparaît quand on retire la cause présumée est l’une des preuves les plus solides d’un lien causal.",
     "traps": [
       {
@@ -2672,11 +2672,11 @@
     "difficulty": 2,
     "prompt": "« Depuis que notre cabinet d’ingénierie filtre les candidatures par un test technique en ligne avant tout entretien, la part de jeunes recrues qui valident leur période d’essai est passée de 72 % à 89 %. Ce test sélectionne donc mieux les profils adaptés à nos postes. »\n\nQuelle objection affaiblit le plus ce raisonnement ?",
     "choices": [
-      "À la même date, le cabinet a instauré un parrainage intensif des nouveaux arrivants et assoupli les critères de validation de la période d’essai.",
-      "Plusieurs candidats choisissent de passer le test technique en ligne durant le week-end.",
-      "Le test technique en ligne dure quarante-cinq minutes et comprend des exercices pratiques.",
-      "Le cabinet a réduit ses dépenses d’annonces de recrutement sur la même période.",
-      "D’autres cabinets d’ingénierie utilisent également des tests techniques avant entretien."
+      "Simultanément, le cabinet a renforcé le parrainage des recrues et assoupli les critères de fin d’essai.",
+      "Une partie des candidats préfèrent passer le test technique en ligne le week-end depuis leur domicile.",
+      "Le test technique en ligne dure quarante-cinq minutes et comporte surtout des exercices très pratiques.",
+      "Le cabinet a sensiblement réduit son budget d’annonces de recrutement sur la même période d’embauche.",
+      "La plupart des cabinets concurrents emploient déjà des tests techniques analogues avant tout entretien."
     ],
     "correctIndex": 0,
     "hint": "Cherche un changement simultané qui peut expliquer à lui seul la hausse du taux de validation de la période d’essai.",
@@ -2700,11 +2700,11 @@
     "difficulty": 2,
     "prompt": "« Les patients qui consultent le plus souvent un cardiologue présentent un risque d’infarctus plus élevé que la moyenne. Pour réduire le risque d’infarctus, il faudrait donc consulter moins souvent un cardiologue. »\n\nQuel raisonnement présente la même erreur de logique ?",
     "choices": [
-      "Depuis que la commune a repeint ses passages piétons, les ventes de parapluies ont augmenté ; la peinture favorise donc la pluie.",
+      "Depuis que la mairie a repeint ses passages piétons, les ventes de parapluies ont bondi ; cette peinture attire donc la pluie.",
       "Tous les membres du conseil d’administration reçoivent le rapport financier ; or Nadia siège au conseil, elle le reçoit donc.",
-      "Ce rapport sur la pollution sonore ne vaut rien, car son auteur habite lui-même une rue très bruyante.",
-      "Les navires qui embarquent le plus de gilets de sauvetage transportent le plus grand nombre de passagers ; pour limiter l’affluence à bord, il suffirait donc de réduire le stock de gilets de sauvetage.",
-      "Neuf clients sur dix qui ont répondu à notre enquête sur internet sont satisfaits ; l’ensemble de notre clientèle est donc satisfaite."
+      "Ce rapport sur les nuisances sonores est sans valeur, car son auteur habite lui-même depuis longtemps une rue très bruyante.",
+      "Les navires embarquant le plus de gilets transportent le plus de passagers ; réduire le stock de gilets limiterait donc l’affluence.",
+      "Neuf clients sur dix ayant répondu à notre enquête en ligne sont satisfaits ; l’ensemble de notre clientèle est donc satisfaite."
     ],
     "correctIndex": 3,
     "hint": "Repère dans quel sens joue la vraie cause : est-ce la consultation qui crée le risque, ou le risque qui amène à consulter ?",
@@ -2728,11 +2728,11 @@
     "difficulty": 2,
     "prompt": "Cinq dossiers (Alpha, Bêta, Gamma, Delta et Epsilon) doivent être audités du lundi au vendredi, à raison d’un dossier par jour.\n• Gamma est audité exactement deux jours après Alpha.\n• Delta est audité immédiatement avant Epsilon.\n• Alpha n’est pas audité le lundi.\n\nQuel dossier est audité le jeudi ?",
     "choices": [
-      "Alpha",
-      "Bêta",
-      "Gamma",
-      "Delta",
-      "Epsilon"
+      "Le dossier Alpha",
+      "Le dossier Bêta",
+      "Le dossier Gamma",
+      "Le dossier Delta",
+      "Le dossier Epsilon"
     ],
     "correctIndex": 1,
     "hint": "Commence par placer le couple (Alpha, Gamma) selon les jours encore possibles, puis cherche où loger le bloc consécutif (Delta, Epsilon).",
@@ -2762,11 +2762,11 @@
     "difficulty": 2,
     "prompt": "En un an, une compagnie maritime assurant des traversées insulaires a transporté 15 % de passagers supplémentaires. Pourtant, le taux moyen de remplissage de ses navires a chuté de 78 % à 64 % sur la même période.\n\nQuel fait explique le mieux ce résultat apparemment contradictoire ?",
     "choices": [
-      "La compagnie a retiré deux anciens navires du service sans les remplacer.",
-      "Le prix moyen d’une traversée est resté strictement identique sur toute l’année.",
-      "La ponctualité des départs s’est nettement améliorée grâce à une nouvelle organisation portuaire.",
-      "La fréquentation des traversées reste plus élevée en été qu’en hiver, comme les années précédentes.",
-      "La compagnie a mis en service des navires plus grands et multiplié les traversées quotidiennes, accroissant sa capacité totale bien plus vite que le trafic."
+      "La compagnie a retiré deux anciens navires de sa flotte au cours de l’année sans les remplacer par d’autres.",
+      "Le tarif moyen d’une traversée insulaire est resté strictement identique d’un bout à l’autre de la saison.",
+      "La ponctualité des départs s’est nettement améliorée cette année grâce à une nouvelle organisation portuaire.",
+      "La fréquentation des traversées demeure bien plus élevée en été qu’en hiver, comme lors des années passées.",
+      "La compagnie a ajouté des navires plus grands et des rotations, accroissant sa capacité plus vite que le trafic."
     ],
     "correctIndex": 4,
     "hint": "Rappelle-toi qu’un taux de remplissage est un rapport : passagers transportés divisés par le nombre total de places offertes.",
@@ -2790,11 +2790,11 @@
     "difficulty": 2,
     "prompt": "« Installer des ruches d’abeilles domestiques sur les toits des immeubles de bureaux permet d’accroître la biodiversité des pollinisateurs en ville, car chaque ruche introduit des dizaines de milliers d’insectes pollinisateurs supplémentaires dans le quartier. »\n\nQuelle objection affaiblit le plus cet argument ?",
     "choices": [
-      "L’entretien d’une ruche sur un toit nécessite le passage régulier d’un apiculteur qualifié.",
-      "Le goût du miel récolté en ville varie fortement selon les essences plantées dans le quartier.",
-      "La forte densité d’abeilles domestiques entre en compétition pour le nectar et le pollen avec les espèces d’abeilles sauvages locales, ce qui réduit la diversité des espèces présentes.",
-      "Certains salariés travaillant dans ces immeubles redoutent les piqûres lorsqu’ils déjeunent en terrasse.",
-      "Les ruches produisent généralement davantage de miel lorsqu’elles sont proches d’un grand parc."
+      "L’entretien régulier d’une ruche sur un toit d’immeuble exige l’intervention fréquente d’un apiculteur qualifié.",
+      "Le profil gustatif du miel récolté en ville varie sensiblement selon les essences plantées dans le quartier.",
+      "L’afflux d’abeilles domestiques concurrence les abeilles sauvages pour le nectar et réduit la diversité des espèces.",
+      "De nombreux salariés de ces immeubles redoutent les piqûres lorsqu’ils prennent leur déjeuner en terrasse.",
+      "Les ruches urbaines produisent en moyenne davantage de miel lorsqu’elles sont situées près d’un grand parc."
     ],
     "correctIndex": 2,
     "hint": "Distingue le nombre total d’insectes d’une même espèce et la biodiversité (variété des espèces).",
@@ -2818,10 +2818,10 @@
     "difficulty": 2,
     "prompt": "« Notre compagnie d’assurance accorde désormais une remise de 10 % sur la prime annuelle aux assurés qui installent une serrure connectée certifiée, car ce dispositif réduit le nombre de cambriolages. Cette offre commerciale améliorera donc la rentabilité de notre portefeuille habitation. »\n\nSur quelle hypothèse implicite repose nécessairement ce raisonnement ?",
     "choices": [
-      "Les économies d’indemnisation obtenues grâce à la baisse des cambriolages dépasseront le manque à gagner lié à la remise de 10 %.",
-      "Les serrures connectées certifiées empêchent la totalité des cambriolages dans les logements équipés.",
-      "La remise de 10 % est réservée aux seuls assurés qui installent une serrure certifiée.",
-      "Les assurés achètent leur serrure connectée auprès d’un fournisseur partenaire de la compagnie.",
+      "La baisse des indemnisations liées aux cambriolages dépassera le manque à gagner de la remise de 10 %.",
+      "Les serrures connectées certifiées empêchent la totalité des cambriolages dans l’ensemble des logements équipés.",
+      "La remise annuelle de 10 % est strictement réservée aux assurés qui installent une serrure certifiée.",
+      "Les assurés achètent leur serrure connectée exclusivement auprès d’un fournisseur partenaire de la compagnie.",
       "L’ensemble des assurés habitation de la compagnie s’équiperont d’une serrure connectée dès la première année."
     ],
     "correctIndex": 0,
@@ -2852,11 +2852,11 @@
     "difficulty": 2,
     "prompt": "« On affirme souvent qu’une petite ligne ferroviaire rurale ne peut jamais être rentable parce que ses recettes de billetterie ne couvrent pas ses frais d’exploitation. Certes, le bilan comptable direct de la ligne est déficitaire. Toutefois, en évitant l’élargissement d’une route nationale saturée et en réduisant les coûts liés aux accidents et aux embouteillages, la ligne génère pour la collectivité un gain nettement supérieur à son déficit d’exploitation. Il serait donc erroné de juger son utilité économique à ses seules recettes de billetterie. »\n\nQuel rôle joue la phrase « Certes, le bilan comptable direct de la ligne est déficitaire » dans ce raisonnement ?",
     "choices": [
-      "Elle constitue l’argument principal en faveur du maintien de la ligne ferroviaire.",
-      "Elle énonce la conclusion finale que l’auteur cherche à démontrer.",
-      "Elle contredit l’idée que la ligne procure un gain global à la collectivité.",
-      "Elle concède un fait avancé par les détracteurs afin de montrer qu’il ne suffit pas à fonder leur jugement.",
-      "Elle prouve que le prix des billets de cette ligne a été fixé trop bas."
+      "Elle fournit l’argument principal avancé par l’auteur en faveur du maintien de la ligne.",
+      "Elle formule la conclusion finale que l’auteur du texte cherche à démontrer.",
+      "Elle contredit l’idée que la ligne procure un gain économique global à la collectivité.",
+      "Elle concède un fait avancé par les détracteurs tout en montrant qu’il ne suffit pas.",
+      "Elle démontre que le tarif moyen des billets de cette ligne est fixé trop bas."
     ],
     "correctIndex": 3,
     "hint": "Observe le couple de connecteurs « Certes, … Toutefois, … » pour repérer la fonction de cette phrase.",
@@ -2880,11 +2880,11 @@
     "difficulty": 2,
     "prompt": "« Lors de fouilles dans une cité portuaire antique, des archéologues ont découvert de nombreuses amphores d’huile originaires d’une île éloignée, datées du IIe siècle. Ils en concluent que cette cité importait directement son huile par voie maritime depuis cette île. »\n\nQuelle découverte renforcerait le plus cette conclusion ?",
     "choices": [
-      "Des amphores identiques ont également été retrouvées dans plusieurs villes intérieures situées le long d’une route terrestre voisine.",
-      "Des registres douaniers du IIe siècle retrouvés dans le port mentionnent des navires immatriculés sur cette île déchargeant régulièrement des cargaisons d’huile.",
-      "Les amphores de cette région étaient fréquemment réutilisées vides par des marchands locaux pour stocker des céréales.",
-      "L’île en question produisait également du vin et de la vaisselle fine dès le Ier siècle.",
-      "Les quais de la cité portuaire pouvaient accueillir des navires de fort tonnage."
+      "Des amphores identiques ont été mises au jour dans plusieurs cités intérieures situées sur une route terrestre.",
+      "Des registres douaniers du IIe siècle citent des navires de cette île déchargeant régulièrement de l’huile au port.",
+      "Les amphores de cette région étaient souvent réutilisées vides par les marchands locaux pour stocker des grains.",
+      "L’île en question exportait également du vin et de la vaisselle fine dans toute la région dès le Ier siècle.",
+      "Les bassins et les quais de cette cité portuaire antique pouvaient accueillir des navires de très fort tonnage."
     ],
     "correctIndex": 1,
     "hint": "Cherche un indice qui établit à la fois le transport maritime direct depuis l’île et le contenu d’huile, sans intermédiaire.",
@@ -2908,11 +2908,11 @@
     "difficulty": 2,
     "prompt": "Un atelier d’usinage dispose d’un budget exceptionnel de 45 000 € pour l’année. Il fait face à deux problèmes : la machine M1 subit de petites pannes fréquentes qui coûtent 18 000 € par an, et sa remise à neuf coûte 25 000 € ; la machine M2 fonctionne normalement aujourd’hui mais son variateur approche de sa fin de vie, et sa rupture entraînerait trois semaines d’arrêt complet pour un coût estimé à 140 000 €, alors qu’un remplacement préventif coûte 35 000 €.\n\nQuelle affectation du budget est la mieux fondée ?",
     "choices": [
-      "Remettre à neuf M1 dès cette année et reporter M2 à l’an prochain, car M2 ne présente encore aucune panne.",
-      "Partager le budget en deux parts égales de 22 500 € entre M1 et M2 afin de traiter les deux machines à parité.",
-      "Conserver les 45 000 € en réserve pour couvrir les pertes si M2 venait à tomber en panne.",
-      "Réduire de moitié la cadence de production de l’atelier toute l’année pour limiter l’usure des deux machines.",
-      "Remplacer en priorité le variateur de M2 pour 35 000 € afin d’écarter le risque d’arrêt majeur, et consacrer les 10 000 € restants à des réparations ciblées sur M1 en attendant le budget suivant."
+      "Remettre à neuf M1 pour 25 000 € dès cette année et reporter M2, qui ne présente pas encore de panne.",
+      "Répartir les 45 000 € en deux enveloppes égales de 22 500 € pour traiter les deux machines à parité.",
+      "Conserver les 45 000 € en trésorerie de réserve afin d’amortir les pertes si M2 venait à tomber en panne.",
+      "Réduire de moitié la cadence de production de l’atelier durant l’année afin de limiter l’usure des deux machines.",
+      "Remplacer d’abord le variateur de M2 pour 35 000 €, puis affecter les 10 000 € restants à des réparations sur M1."
     ],
     "correctIndex": 4,
     "hint": "Compare la gravité des deux risques (18 000 € contre 140 000 €) et vérifie ce que les 45 000 € permettent réellement de financer.",
@@ -2942,11 +2942,11 @@
     "difficulty": 3,
     "prompt": "« Un dossier de bourse est automatiquement prioritaire si le candidat réside en zone rurale ou s’il justifie d’une mention Très Bien. Or le dossier de Lucas ne mentionne pas de résidence en zone rurale. Il ne sera donc pas automatiquement prioritaire. »\n\nQuel raisonnement présente la même faille logique ?",
     "choices": [
-      "L’alarme du laboratoire se déclenche dès qu’une fenêtre s’ouvre ou que la température dépasse 30 °C. Comme toutes les fenêtres sont fermées, l’alarme ne se déclenchera pas.",
-      "Pour entrer en salle blanche, il faut porter une combinaison et un masque. Or Nadia ne porte pas de combinaison ; elle ne peut donc pas entrer.",
-      "Un billet est remboursé si le train est annulé ou retardé de plus de deux heures. Ce billet n’a pas été remboursé ; le train n’a donc été ni annulé ni retardé de plus de deux heures.",
-      "Si la chaussée est verglacée, le bus roule au pas. Or le bus roule au pas ; la chaussée est donc verglacée.",
-      "L’abonnement annuel donne accès à la piscine ou à la patinoire. Comme Paul va à la piscine, il n’a pas accès à la patinoire."
+      "L’alarme du laboratoire s’active si une fenêtre s’ouvre ou s’il fait plus de 30 °C. Les fenêtres sont fermées ; elle ne s’activera donc pas.",
+      "Pour entrer en salle blanche, il faut porter une combinaison et un masque filtrant. Or Nadia ne porte pas de combinaison ; elle ne peut donc pas entrer.",
+      "Un billet est remboursé si le train est annulé ou très retardé. Ce billet n’a pas été remboursé ; le train n’a donc été ni annulé ni très retardé.",
+      "Si la chaussée du col est verglacée en hiver, le bus roule au pas sur la côte. Or le bus roule au pas ; la chaussée est donc verglacée.",
+      "L’abonnement municipal annuel donne accès à la piscine ou à la patinoire de la ville. Comme Paul va à la piscine, il n’a pas accès à la patinoire."
     ],
     "correctIndex": 0,
     "hint": "Repère la structure exacte : « si A ou B, alors C ; or non A ; donc non C ». Quel choix oublie lui aussi la seconde condition suffisante ?",
@@ -2976,11 +2976,11 @@
     "difficulty": 3,
     "prompt": "« Depuis l’introduction d’un test sanguin capable de détecter une maladie chronique trois ans avant l’apparition des premiers symptômes, la durée moyenne de vie des patients après le diagnostic est passée de 6 ans à 9 ans. Ce dépistage précoce prolonge donc de trois ans la vie des malades. »\n\nQuelle information affaiblit le plus cette conclusion ?",
     "choices": [
-      "Le nouveau test sanguin coûte nettement plus cher que l’examen clinique pratiqué auparavant.",
-      "Une partie des patients éligibles refuse de passer le test par crainte de recevoir un diagnostic anxiogène.",
-      "L’âge moyen au décès des personnes atteintes de cette maladie n’a pas varié : le test se borne à avancer la date du diagnostic de trois ans sans retarder l’issue.",
-      "Cette maladie chronique touche principalement des personnes âgées de plus de soixante ans.",
-      "Le laboratoire qui commercialise le test a financé des conférences d’information auprès des médecins."
+      "Le nouveau test sanguin coûte nettement plus cher que l’examen clinique couramment pratiqué auparavant.",
+      "Une partie des patients éligibles refuse ce test par crainte de recevoir un diagnostic trop anxiogène.",
+      "L’âge moyen au décès des malades reste inchangé : le test avance simplement le diagnostic de trois ans.",
+      "Cette maladie chronique affecte principalement des personnes âgées de plus de soixante ans à son début.",
+      "Le laboratoire qui commercialise ce test a financé plusieurs conférences d’information auprès des médecins."
     ],
     "correctIndex": 2,
     "hint": "Demande-toi ce qui arrive à la durée mesurée « après le diagnostic » si l’on déclenche le chronomètre trois ans plus tôt sans changer la date de fin.",
@@ -3010,11 +3010,11 @@
     "difficulty": 3,
     "prompt": "« Notre groupe a déjà investi 14 millions d’euros en trois ans dans le développement de ce logiciel interne. Or une solution du marché, immédiatement disponible, coûte 2 millions d’euros et offre de meilleures performances, alors qu’il faudrait encore 5 millions d’euros pour achever notre logiciel. Abandonner notre projet maintenant nous ferait perdre les 14 millions déjà dépensés ; il faut donc investir les 5 millions supplémentaires pour le terminer. »\n\nQuelle faille logique majeure entache ce raisonnement ?",
     "choices": [
-      "Il contredit sa propre prémisse en prétendant que la solution du marché est moins performante.",
-      "Il confond une variation en pourcentage avec une variation en valeur absolue.",
-      "Il rejette la solution du marché uniquement à cause de la réputation de son éditeur.",
-      "Il omet de préciser si les 14 millions déjà dépensés avaient été validés par le conseil d’administration.",
-      "Il traite les 14 millions déjà dépensés comme une perte évitable, alors que cette somme est irrécupérable quelle que soit la décision et que seules les dépenses futures doivent être comparées."
+      "Il contredit sa propre prémisse en affirmant que la solution du marché offre de moindres performances.",
+      "Il confond une variation exprimée en pourcentage avec un écart financier mesuré en valeur absolue.",
+      "Il rejette la solution du marché uniquement en mettant en doute la réputation commerciale de son éditeur.",
+      "Il omet de préciser si les 14 millions déjà engagés avaient été validés par le conseil d’administration.",
+      "Il présente les 14 millions déjà dépensés comme une perte évitable, alors que seuls les coûts futurs comptent."
     ],
     "correctIndex": 4,
     "hint": "Une fois dépensés, les 14 millions reviennent-ils dans la caisse si le groupe dépense encore 5 millions ?",
@@ -3038,11 +3038,11 @@
     "difficulty": 3,
     "prompt": "Quatre candidats (Lina, Mehdi, Noé et Olga) attendent le résultat d’une unique bourse d’excellence, attribuée à un seul d’entre eux. Chacun formule une affirmation :\n• Lina : « C’est Mehdi qui obtiendra la bourse. »\n• Mehdi : « C’est Olga qui obtiendra la bourse. »\n• Noé : « Ce n’est pas moi qui obtiendrai la bourse. »\n• Olga : « Mehdi se trompe. »\nUne seule de ces quatre affirmations est vraie ; les trois autres sont fausses.\n\nQui obtient nécessairement la bourse ?",
     "choices": [
-      "Mehdi",
-      "Noé",
-      "Olga",
-      "Lina",
-      "On ne peut pas le déterminer avec ces seules informations."
+      "Le lauréat de la bourse est nécessairement Mehdi.",
+      "Le lauréat de la bourse est nécessairement Noé.",
+      "Le lauréat de la bourse est nécessairement Olga.",
+      "Le lauréat de la bourse est nécessairement Lina.",
+      "Ces seules informations ne permettent pas de trancher."
     ],
     "correctIndex": 1,
     "hint": "Repère d’abord deux affirmations qui se contredisent directement : l’une des deux est forcément la seule affirmation vraie.",
@@ -3072,11 +3072,11 @@
     "difficulty": 3,
     "prompt": "Une mutuelle santé a réduit de 15 % les cotisations de ses contrats pour attirer davantage de jeunes actifs réputés peu coûteux en soins. Un an plus tard, le nombre total d’adhérents a effectivement bondi de 30 %, mais la dépense moyenne de remboursement par adhérent a nettement augmenté.\n\nQuel fait résout le mieux ce paradoxe apparent ?",
     "choices": [
-      "La mutuelle a simplifié son formulaire d’adhésion en ligne au début de l’année.",
-      "Les tarifs des consultations médicales n’ont pas été revalorisés durant cette période.",
-      "La mutuelle a maintenu exactement le même taux de remboursement sur toutes ses garanties.",
-      "La baisse de tarif a surtout attiré des assurés ayant d’importants frais de santé prévisibles qui comparaient activement les offres, tandis que les jeunes actifs peu consommateurs de soins ont rarement changé de mutuelle.",
-      "Les anciens adhérents ont eux aussi bénéficié de la réduction de 15 % sur leur cotisation annuelle."
+      "La mutuelle a fortement simplifié son parcours d’adhésion en ligne dès le début de cette même année.",
+      "Les tarifs réglementés des consultations médicales n’ont subi aucune revalorisation au cours de cette période.",
+      "La mutuelle a maintenu strictement inchangés ses taux de remboursement sur l’ensemble de ses garanties.",
+      "La remise a surtout attiré des assurés prévoyant d’importants frais médicaux, plutôt que des jeunes actifs.",
+      "Les anciens adhérents ont eux aussi profité de la réduction de 15 % sur leur cotisation annuelle."
     ],
     "correctIndex": 3,
     "hint": "Demande-toi qui a réellement réagi à la baisse de tarif : la cible espérée ou un public aux dépenses médicales plus élevées ?",
@@ -3088,6 +3088,52 @@
         "tag": "raisonnement-confusion-premisse-conclusion",
         "label": "Confusion entre baisse des recettes et hausse des remboursements",
         "explanation": "Réduire les cotisations des anciens adhérents diminue les recettes de la mutuelle, mais n’explique pas pourquoi la dépense moyenne de remboursement par adhérent a augmenté."
+      }
+    ]
+  },
+  {
+    "id": "TR-RAIS-121",
+    "pool": "training",
+    "subtest": "raisonnement",
+    "skillId": "rais-evaluer-argument",
+    "family": "rais-renforcer",
+    "difficulty": 3,
+    "prompt": "Une municipalité constate que les quartiers où le stationnement résidentiel a été rendu payant il y a trois ans affichent aujourd’hui une fréquentation commerciale supérieure de 18 % à celle des quartiers où le stationnement est resté gratuit. Le conseil municipal en conclut que la tarification du stationnement favorise la rotation des véhicules et stimule ainsi directement l’activité des commerces de proximité.\n\nLaquelle des affirmations suivantes, si elle était avérée, renforcerait le plus la conclusion du conseil municipal ?",
+    "choices": [
+      "La municipalité a prioritairement instauré le stationnement payant dans les quartiers enregistrant déjà la plus forte affluence commerciale locale.",
+      "Les habitants des quartiers à stationnement payant disposent en moyenne d’un revenu annuel supérieur à celui des autres arrondissements.",
+      "La tarification du stationnement a permis aux recettes municipales issues de la voirie de progresser nettement sur la même période.",
+      "La majorité des clients fréquentant les commerces de proximité effectuent leurs achats à pied sans utiliser de véhicule automobile personnel.",
+      "Avant la réforme tarifaire, les deux groupes de quartiers affichaient une fréquentation commerciale identique et des aménagements urbains comparables."
+    ],
+    "correctIndex": 4,
+    "hint": "Pour renforcer une conclusion causale tirée d’une comparaison, cherche l’énoncé qui écarte un biais de sélection initial ou une autre cause concurrente.",
+    "explanation": "La principale faiblesse du raisonnement consiste à confondre une différence observée aujourd’hui avec l’effet de la réforme : les quartiers payants pouvaient déjà être plus fréquentés ou avoir bénéficié d’autres aménagements. Montrer qu’ils présentaient une fréquentation identique avant la réforme et des aménagements comparables (E) écarte à la fois la causalité inversée et les facteurs confondants.",
+    "shortMethod": "Pour renforcer un lien causal issu d’une comparaison entre deux groupes, privilégie la preuve que les groupes étaient comparables avant la mesure.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "raisonnement-inversion-implication",
+        "label": "Causalité inversée (affaiblit la thèse)",
+        "explanation": "Si la municipalité a ciblé des quartiers déjà plus fréquentés, l’écart actuel peut simplement refléter la situation antérieure : cela affaiblit la conclusion."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Variable confondante (corrélation vs causalité)",
+        "explanation": "Un revenu moyen plus élevé fournit une autre explication plausible à la fréquentation commerciale, ce qui affaiblit l’effet attribué au stationnement."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "raisonnement-extrapolation",
+        "label": "Glissement de périmètre",
+        "explanation": "La hausse des recettes municipales de voirie ne dit rien de l’activité des commerces de proximité, qui est l’objet de la conclusion."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "raisonnement-confusion-premisse-conclusion",
+        "label": "Fait réaliste qui affaiblit le mécanisme",
+        "explanation": "Si la majorité des clients viennent à pied, la rotation des véhicules automobiles explique difficilement l’écart de 18 % : cela affaiblit la thèse."
       }
     ]
   }

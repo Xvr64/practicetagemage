@@ -2496,5 +2496,51 @@
         "explanation": "Tu as multiplié 0,4 L par 3² = 9 (3,6 L), qui est le coefficient pour une aire et non pour un volume."
       }
     ]
+  },
+  {
+    "id": "TR-CALC-121",
+    "pool": "training",
+    "subtest": "calcul",
+    "skillId": "calc-base-pourcentage",
+    "family": "calc-proportion-base",
+    "difficulty": 3,
+    "prompt": "Une entreprise commercialise deux gammes de produits, Alpha et Bêta. En 2024, la gamme Alpha représentait 40 % du chiffre d’affaires total et la gamme Bêta 60 %. En 2025, le chiffre d’affaires de la gamme Alpha a augmenté de 20 %, tandis que celui de la gamme Bêta a diminué de 20 %. Quel est le taux d’augmentation de la part de la gamme Alpha dans le chiffre d’affaires total entre 2024 et 2025 ?",
+    "choices": [
+      "10 %",
+      "20 %",
+      "25 %",
+      "40 %",
+      "50 %"
+    ],
+    "correctIndex": 2,
+    "hint": "Fixe un chiffre d’affaires total de 100 en 2024, calcule le nouveau total en 2025, puis compare la nouvelle part d’Alpha à sa part initiale de 40 %.",
+    "explanation": "En posant un chiffre d’affaires total de 100 en 2024, Alpha vaut 40 et Bêta vaut 60. En 2025, Alpha passe à 40 × 1,2 = 48 et Bêta à 60 × 0,8 = 48, soit un nouveau total de 48 + 48 = 96. La part d’Alpha en 2025 atteint 48 / 96 = 50 %. Le taux d’augmentation de cette part est donc (50 − 40) / 40 = 10 / 40 = 25 %.",
+    "shortMethod": "Prends une base 100, recalcule le nouveau total avant de calculer la nouvelle part, puis divise l’écart de parts par la part de départ.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Confusion entre points de pourcentage et taux d’augmentation",
+        "explanation": "La part passe de 40 % à 50 %, soit +10 points de pourcentage ; rapportée à la part initiale de 40 %, cette hausse vaut 10 / 40 = 25 %, pas 10 %."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "pourcentage-mauvaise-base",
+        "label": "Oubli de la contraction du total ou division par la part finale",
+        "explanation": "Tu as soit gardé un total fixe de 100 (48 / 100 au lieu de 48 / 96), soit divisé l’écart de 10 points par la part finale de 50 % au lieu de la part initiale de 40 %."
+      },
+      {
+        "choiceIndex": 3,
+        "tag": "pourcentage-addition-variations",
+        "label": "Cumul des variations opposées",
+        "explanation": "L’écart de 40 % (+20 % − (−20 %)) additionne les deux évolutions de chiffre d’affaires au lieu de calculer l’évolution de la part d’Alpha."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "ratio-confusion-part-total",
+        "label": "Nouvelle part confondue avec son taux d’augmentation",
+        "explanation": "50 % est la nouvelle part de la gamme Alpha en 2025, pas le taux d’augmentation de cette part entre 2024 et 2025."
+      }
+    ]
   }
 ]

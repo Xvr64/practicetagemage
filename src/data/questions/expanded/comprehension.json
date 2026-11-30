@@ -10,10 +10,10 @@
     "prompt": "Qu’est-ce que le récit invite surtout à faire avant une réparation ?",
     "choices": [
       "Examiner les usages qu’une irrégularité a rendus possibles.",
-      "Confier les travaux d’un atelier à ses voisins.",
-      "Préserver les bâtiments dans leur état d’origine.",
-      "Attendre la fin des intempéries pour entreprendre des travaux.",
-      "Documenter les habitudes du précédent propriétaire."
+      "Confier les travaux d’un atelier aux voisins du quartier.",
+      "Préserver tous les bâtiments dans leur état d’origine.",
+      "Attendre la fin des intempéries avant chaque réparation.",
+      "Recenser toutes les habitudes du propriétaire précédent."
     ],
     "correctIndex": 0,
     "hint": "Demande-toi pourquoi le narrateur range son niveau alors que la marche penche toujours.",
@@ -46,11 +46,11 @@
     "passageId": "PASS-LIB-11",
     "prompt": "Que vient montrer l’histoire du seau ?",
     "choices": [
-      "Le massif de menthe menace les fondations.",
-      "La voisine a déformé la marche en y travaillant.",
-      "Le drainage fonctionne uniquement par temps sec.",
-      "L’entrée a été conçue pour arroser le jardin.",
-      "La pente sert à évacuer l’eau dans une direction utile."
+      "Le massif de menthe menace les fondations de l’atelier.",
+      "La voisine a déformé la marche en y posant son seau.",
+      "Le drainage de la cour agit uniquement par temps sec.",
+      "L’entrée de l’atelier fut conçue pour arroser le jardin.",
+      "La pente évacue l’eau vers un endroit plutôt utile."
     ],
     "correctIndex": 4,
     "hint": "Regarde où va l’eau du seau et où elle n’entre pas.",
@@ -69,7 +69,7 @@
         "choiceIndex": 1,
         "tag": "comprehension-hors-texte",
         "label": "Cause de la pente",
-        "explanation": "Le texte ne dit nulle part que la voisine a déformé la marche ; elle s’en sert, c’est tout."
+        "explanation": "Le texte ne dit nulle part que la voisine a déformé la marche ; elle y posait simplement son seau."
       }
     ]
   },
@@ -83,11 +83,11 @@
     "passageId": "PASS-LIB-11",
     "prompt": "Au terme de la rencontre, quelle attitude adopte la personne qui raconte ?",
     "choices": [
-      "Elle charge la voisine de redresser la marche.",
+      "Elle charge sa voisine de faire redresser la marche.",
       "Elle promet de renoncer à toute remise en état.",
-      "Elle suspend sa décision pour observer ce qui se passe.",
-      "Elle rejette l’explication que donne la voisine.",
-      "Elle décide de reproduire la pente sur les autres marches."
+      "Elle suspend sa décision afin d’observer l’écoulement.",
+      "Elle rejette aussitôt l’explication donnée par la voisine.",
+      "Elle décide d’étendre cette pente aux autres marches."
     ],
     "correctIndex": 2,
     "hint": "Relis les deux gestes de la fin : ce qu’il range et ce qu’il attend.",
@@ -157,11 +157,11 @@
     "passageId": "PASS-LIB-15",
     "prompt": "Qu’a-t-on modifié le lendemain ?",
     "choices": [
-      "L’emplacement des tables autour du kiosque.",
-      "La distance entre les stands et l’entrée.",
-      "La couleur attribuée aux parasols.",
-      "L’indication écrite associée au symbole des tables.",
-      "L’orientation du kiosque sur le papier."
+      "L’emplacement des tables autour du kiosque central.",
+      "La distance entre les stands et l’entrée publique.",
+      "La couleur bleue attribuée aux parasols du plan.",
+      "L’indication écrite placée sous le symbole dessiné.",
+      "L’orientation générale du kiosque sur la feuille."
     ],
     "correctIndex": 3,
     "hint": "Le texte dit ce qu’on a conservé et ce qu’on a ajouté : sépare les deux.",
@@ -194,11 +194,11 @@
     "passageId": "PASS-LIB-15",
     "prompt": "Pourquoi l’exactitude des distances n’a-t-elle pas suffi ?",
     "choices": [
-      "Les demandes portaient sur la longueur des files.",
-      "Les visiteurs avaient reçu un plan à une autre échelle.",
-      "Les visiteurs ne pouvaient pas relier un symbole à ce qu’ils voyaient.",
-      "Les stands s’étaient rapprochés à cause du vent.",
-      "Les tables étaient absentes du plan imprimé."
+      "Les visiteurs cherchaient surtout la longueur des files d’attente.",
+      "Les visiteurs disposaient d’un plan tracé à une autre échelle.",
+      "Les visiteurs ne pouvaient relier le symbole à la réalité.",
+      "Les stands s’étaient déplacés autour du kiosque à cause du vent.",
+      "Les tables de déjeuner manquaient entièrement sur le plan imprimé."
     ],
     "correctIndex": 2,
     "hint": "Compare ce que montrait le papier et ce que voyaient les visiteurs sur place.",
@@ -231,11 +231,11 @@
     "passageId": "PASS-LIB-15",
     "prompt": "Que désigne « ce que le vent avait fait de sa certitude » ?",
     "choices": [
-      "Une circonstance concrète a ébranlé sa confiance dans le dessin seul.",
-      "La légende du plan a été emportée par une bourrasque.",
-      "Le vent lui a appris à évaluer les distances depuis le kiosque.",
-      "Les visiteurs ont refusé de tenir un plan par mauvais temps.",
-      "L’ancienne feuille a perdu toute valeur documentaire."
+      "Un fait concret a ébranlé sa foi dans le dessin seul.",
+      "La légende écrite du plan fut emportée par une rafale.",
+      "Le vent lui a appris à mesurer depuis le kiosque.",
+      "Les visiteurs ont refusé de consulter un plan dehors.",
+      "L’ancienne feuille a perdu toute valeur à ses yeux."
     ],
     "correctIndex": 0,
     "hint": "Relie « sa certitude » à la phrase qui la formule juste avant.",
@@ -268,11 +268,11 @@
     "passageId": "PASS-LIB-15",
     "prompt": "Pourquoi le dessinateur conserve-t-il l’ancienne feuille ?",
     "choices": [
-      "Pour la distribuer les jours sans vent.",
-      "Pour démontrer à la mairie que les visiteurs lisaient mal.",
-      "Pour récupérer les deux mots ajoutés au symbole.",
-      "Pour garder une trace de l’erreur qui a changé sa pratique.",
-      "Pour mesurer le nombre de stands repris l’année suivante."
+      "Pour la distribuer de nouveau lors des journées sans vent.",
+      "Pour prouver à la mairie que les visiteurs lisaient mal.",
+      "Pour recopier plus tard les deux mots ajoutés au symbole.",
+      "Pour garder une trace de l’erreur ayant changé sa pratique.",
+      "Pour compter le nombre de stands repris l’année suivante."
     ],
     "correctIndex": 3,
     "hint": "La dernière phrase donne elle-même le but : lis la fin de la phrase.",
@@ -305,11 +305,11 @@
     "passageId": "PASS-LIB-19",
     "prompt": "Quelle est la principale objection de cette lettre ?",
     "choices": [
-      "Les comptages ont eu lieu à une heure trop tardive.",
+      "Les comptages municipaux ont eu lieu à une heure trop tardive.",
       "La fréquentation observée dépend aussi de l’état des bancs.",
-      "Les deux bancs doivent offrir le même nombre de places.",
-      "La priorité doit revenir au quai le plus ombragé.",
-      "Les personnes munies de cannes ne figurent jamais dans les enquêtes."
+      "Les deux bancs du quai doivent offrir autant de places assises.",
+      "La priorité municipale doit revenir au banc le plus ombragé.",
+      "Les passants munis de cannes échappent toujours aux enquêtes."
     ],
     "correctIndex": 1,
     "hint": "Demande-toi ce que les compteurs n’ont pas pu voir sur le banc du saule.",
@@ -342,11 +342,11 @@
     "passageId": "PASS-LIB-19",
     "prompt": "À quoi sert la mention de la latte cassée ?",
     "choices": [
-      "À décrire un obstacle qui réduit le nombre d’usagers observés.",
-      "À dater la dernière réparation du quai.",
-      "À prouver que le banc du saule est plus ancien.",
-      "À expliquer pourquoi la promeneuse utilise une canne.",
-      "À proposer un matériau qui conviendrait au nouveau banc."
+      "À signaler un défaut qui réduit la fréquentation observée.",
+      "À préciser la date de la dernière réparation sur le quai.",
+      "À montrer que le banc du saule est nettement plus ancien.",
+      "À expliquer pourquoi la promeneuse marche avec une canne.",
+      "À suggérer un matériau plus solide pour le nouveau banc."
     ],
     "correctIndex": 0,
     "hint": "Demande-toi ce que la latte cassée fait aux personnes qui voudraient s’asseoir.",
@@ -379,11 +379,11 @@
     "passageId": "PASS-LIB-19",
     "prompt": "Quel complément à l’enquête répondrait le mieux à la dernière demande ?",
     "choices": [
-      "Compter plus souvent les personnes déjà assises au pont.",
-      "Classer les bancs par coût de remplacement.",
-      "Peser chacun des manteaux accrochés.",
-      "Interroger aussi les passants sur les places qu’ils auraient occupées.",
-      "Réserver le banc du saule aux personnes avec une canne."
+      "Compter plus souvent les personnes déjà assises près du pont.",
+      "Classer les bancs du quai selon leur coût de remplacement.",
+      "Recenser l’ensemble des défauts matériels relevés sur les bancs.",
+      "Noter aussi les places que les passants auraient voulu occuper.",
+      "Réserver le banc du saule aux personnes marchant avec une canne."
     ],
     "correctIndex": 3,
     "hint": "Relis la dernière demande : que faudrait-il compter en plus des personnes assises ?",
@@ -416,11 +416,11 @@
     "passageId": "PASS-LIB-22",
     "prompt": "Que vise la nouvelle colonne du catalogue ?",
     "choices": [
-      "Établir la distribution complète de chaque morceau.",
-      "Signaler des contributions audibles que le seul nom du chef efface.",
-      "Attribuer à chaque chanteur sa note de départ.",
-      "Remplacer le classement par chef par un classement par âge.",
-      "Rectifier les erreurs de date sur les cassettes."
+      "Établir la liste complète des présents sur chaque morceau.",
+      "Signaler des voix audibles que le nom du chef efface.",
+      "Indiquer pour chaque chanteur sa note exacte de départ.",
+      "Remplacer l’index par chef par un classement selon l’âge.",
+      "Corriger les erreurs de date inscrites sur les cassettes."
     ],
     "correctIndex": 1,
     "hint": "Le texte dit ce que la colonne n’est pas : sers-t’en pour écarter un choix.",
@@ -453,17 +453,17 @@
     "passageId": "PASS-LIB-22",
     "prompt": "Pourquoi évoquer les enfants qui battent la mesure ?",
     "choices": [
-      "Il démontre que la chorale était réservée aux enfants.",
-      "Il explique pourquoi les chanteurs n’entendaient pas la note.",
-      "Il signale une erreur que le chef a fait effacer.",
-      "Il donne un exemple des sons que le micro n’a pas captés.",
-      "Ce geste laisse sur l’enregistrement une trace de participation discrète."
+      "Cet exemple montre que la chorale accueillait surtout des enfants.",
+      "Cet exemple explique pourquoi les voix n’entendaient pas la note.",
+      "Cet exemple signale une maladresse que le chef voulait effacer.",
+      "Cet exemple illustre les bruits que le micro n’a pas enregistrés.",
+      "Cet exemple montre une trace discrète de participation sur bande."
     ],
     "correctIndex": 4,
     "hint": "Le geste des enfants a-t-il été entendu ou non sur la bande ?",
     "shortMethod": "Avant d’attribuer un rôle à un exemple, vérifie ce que le texte en dit réellement, ici qu’il a été entendu.",
     "passageEvidence": "« Sur un autre, deux enfants battaient doucement la mesure sur une chaise. »",
-    "explanation": "Les enfants « battaient doucement la mesure » et le narrateur l’a entendu sur l’enregistrement : leur geste laisse une trace de participation discrète. C’est ce type de trace que la colonne « On entend aussi » veut recueillir. Le choix D inverse le texte : ce son a bien été capté, puisqu’on l’entend.",
+    "explanation": "Les enfants « battaient doucement la mesure » et le narrateur l’a entendu sur l’enregistrement : cet exemple montre une trace discrète de participation sur bande (E), précisément ce que la colonne « On entend aussi » recueille. Le choix D inverse le texte : ce son a bien été capté, puisqu’on l’entend.",
     "family": "comp-role-exemple",
     "traps": [
       {
@@ -490,11 +490,11 @@
     "passageId": "PASS-LIB-22",
     "prompt": "Quelle déduction à partir de la colonne serait injustifiée ?",
     "choices": [
-      "Un morceau peut comporter d’autres contributions que celle du chef.",
-      "Les indices sonores ont guidé la rédaction de la colonne.",
-      "Le catalogue continue de mentionner le chef.",
-      "Une personne dont le nom manque était absente du concert.",
-      "L’enregistrement peut conserver des sons précédant le chant."
+      "Un morceau comporte parfois d’autres apports que celui du chef.",
+      "Des indices sonores ont guidé la rédaction de cette colonne.",
+      "Le nouveau catalogue continue de mentionner le nom du chef.",
+      "Une personne absente de la colonne était absente du concert.",
+      "La bande conserve parfois des sons qui précèdent le chant."
     ],
     "correctIndex": 3,
     "hint": "Le narrateur admet que certains chanteurs ont échappé au micro : qu’en déduis-tu sur les absents de la liste ?",
@@ -521,11 +521,11 @@
     "passageId": "PASS-LIB-22",
     "prompt": "Qu’est devenue l’attribution au chef après le travail d’écoute ?",
     "choices": [
-      "Elle a été effacée des morceaux comportant des voix d’enfants.",
+      "Elle a été retirée des morceaux incluant des voix d’enfants.",
       "Elle a été conservée à côté des nouvelles indications.",
-      "Elle a été remplacée par le nom de l’alto.",
-      "Elle a été déplacée sur la boîte sans figurer au catalogue.",
-      "Elle a été réservée aux enregistrements sans paroles."
+      "Elle a été remplacée au dos par le nom de l’alto.",
+      "Elle a été déplacée sur la boîte hors du catalogue.",
+      "Elle a été réservée aux enregistrements sans aucune parole."
     ],
     "correctIndex": 1,
     "hint": "Une phrase courte du second paragraphe répond directement.",
@@ -558,11 +558,11 @@
     "passageId": "PASS-LIB-26",
     "prompt": "Que signifie ici « commencé les deux histoires au même endroit » ?",
     "choices": [
-      "Se rendre au même guichet pour comparer les délais.",
-      "Inscrire les deux tickets dans la même colonne le jeudi.",
-      "Écouter le témoignage de la sœur au même moment.",
-      "Faire le trajet en autobus avec l’agente du bureau.",
-      "Choisir le même point de départ pour mesurer l’effort de la démarche."
+      "Se présenter au même guichet pour comparer les temps d’attente.",
+      "Inscrire les deux tickets dans la même colonne dès le jeudi.",
+      "Recueillir le témoignage de la sœur durant la même matinée.",
+      "Effectuer le trajet en autobus avec l’agente du guichet local.",
+      "Retenir le même point de départ pour évaluer toute la démarche."
     ],
     "correctIndex": 4,
     "hint": "Regarde où commence la mesure du bureau et où commence le récit de la dame.",
@@ -595,11 +595,11 @@
     "passageId": "PASS-LIB-26",
     "prompt": "Quelle critique le texte adresse-t-il à l’indicateur ?",
     "choices": [
-      "Les agents ont raccourci le temps indiqué sur le second ticket.",
-      "L’usagère a volontairement amplifié le temps au guichet.",
+      "Les agents auraient falsifié la durée du second ticket.",
+      "L’usagère aurait volontairement allongé la durée au guichet.",
       "Son périmètre omet certaines contraintes vécues par l’usagère.",
-      "Quatre minutes constituent un délai trop long pour un tampon.",
-      "Aucune durée administrative ne peut être mesurée."
+      "Quatre minutes demeurent excessives pour apposer un simple tampon.",
+      "Aucune durée administrative ne saurait être mesurée avec justesse."
     ],
     "correctIndex": 2,
     "hint": "Le narrateur écarte une explication par une phrase négative : laquelle ?",
@@ -632,11 +632,11 @@
     "passageId": "PASS-LIB-26",
     "prompt": "Quel rôle joue l’imprimante de la sœur ?",
     "choices": [
-      "Elle montre pourquoi le bureau a pu supprimer ses tickets.",
+      "Elle atteste que la démarche s’est achevée à domicile.",
       "Elle matérialise une étape imposée hors du bureau.",
-      "Elle explique une panne au moment du dernier tampon.",
-      "Elle date le jour du premier déplacement.",
-      "Elle établit qui a demandé la matinée de congé."
+      "Elle explique une panne survenue au guichet du bureau.",
+      "Elle permet de dater exactement le premier déplacement.",
+      "Elle indique qui a accordé la matinée de congé."
     ],
     "correctIndex": 1,
     "hint": "Pourquoi la dame a-t-elle dû aller chez sa sœur ?",
@@ -669,10 +669,10 @@
     "passageId": "PASS-LIB-29",
     "prompt": "À quel instant le comédien prenait-il son repère ?",
     "choices": [
-      "Au bruit net suivant le choc.",
-      "À l’ouverture du rideau.",
-      "À la première réplique du deuxième acte.",
-      "À la fin des applaudissements.",
+      "Au bruit net du claquement de porte.",
+      "Au silence qui succède au claquement.",
+      "À la première réplique du second acte.",
+      "Au signe visuel venant des coulisses.",
       "Au grincement qui précédait le choc."
     ],
     "correctIndex": 4,
@@ -706,11 +706,11 @@
     "passageId": "PASS-LIB-29",
     "prompt": "Quelle fonction du décor l’anecdote révèle-t-elle ?",
     "choices": [
-      "La réussite d’une tournée dépend de la fidélité visuelle des copies.",
-      "Un décor léger produit des sons mieux perçus par les spectateurs.",
-      "Un élément de scène peut aussi servir de repère de jeu.",
-      "Les accessoires les plus bruyants facilitent la mémorisation.",
-      "Les interprètes doivent s’adapter à toute copie sans répétition."
+      "La réussite d’une tournée tient à l’exactitude visuelle des copies.",
+      "Un décor léger produit des sons plus agréables en salle.",
+      "Un élément scénique peut aussi servir de repère aux acteurs.",
+      "Les accessoires les plus bruyants aident à retenir son texte.",
+      "Les acteurs doivent s’adapter à chaque copie dès la répétition."
     ],
     "correctIndex": 2,
     "hint": "Lis la dernière phrase : à qui s’adresse une partie du travail du décor ?",
@@ -743,11 +743,11 @@
     "passageId": "PASS-LIB-29",
     "prompt": "Pourquoi le silence du public sur le grincement restauré importe-t-il ?",
     "choices": [
-      "Il montre qu’un changement utile au jeu peut passer inaperçu en salle.",
+      "Il montre qu’un réglage utile au jeu reste inaperçu en salle.",
       "Il prouve que les spectateurs n’entendaient aucun bruit de porte.",
-      "Il permet de dater exactement le retard du comédien.",
-      "Il prouve que l’ancienne porte était toujours sur scène.",
-      "Il explique que la tournée a été annulée."
+      "Il explique pourquoi le comédien avait manqué sa première réplique.",
+      "Il prouve que l’ancienne porte demeurait encore utilisée sur scène.",
+      "Il montre que le public jugeait le nouveau décor peu naturel."
     ],
     "correctIndex": 0,
     "hint": "Oppose ce qui se passe dans la salle et ce qui se passe dans les coulisses.",
@@ -780,11 +780,11 @@
     "passageId": "PASS-LIB-29",
     "prompt": "Que suggère le qualificatif « délicieux » appliqué au bruit ?",
     "choices": [
-      "La troupe tourne en ridicule le fabricant de la porte.",
-      "Le comédien préfère désormais le nouveau claquement.",
-      "La nouvelle porte est faite d’une matière comestible.",
-      "Le bruit de la charnière agace depuis longtemps le public.",
-      "Le nouveau son a une qualité séduisante malgré la perte du signal."
+      "La troupe tourne en ridicule le fabricant de cette porte.",
+      "Le comédien préfère désormais le claquement de la nouvelle porte.",
+      "Les spectateurs ont aussitôt admiré la netteté du nouveau son.",
+      "Le bruit de la charnière agace depuis longtemps les spectateurs.",
+      "Le nouveau son séduit par sa qualité malgré le signal perdu."
     ],
     "correctIndex": 4,
     "hint": "Lis la phrase suivante, introduite par « Pourtant ».",
@@ -817,11 +817,11 @@
     "passageId": "PASS-LIB-33",
     "prompt": "Quel renseignement Mila conserve-t-elle sur l’étiquette ?",
     "choices": [
-      "Le volet a appartenu à sept familles.",
+      "Le volet a appartenu à sept familles successives.",
       "Le menuisier a repeint ce volet trois fois.",
-      "Le volet a été repeint plusieurs fois.",
-      "Toutes les couches ont la même ancienneté.",
-      "La dernière couche a été appliquée dans une cuisine."
+      "Le volet a été repeint à plusieurs reprises.",
+      "Toutes les couches présentent la même ancienneté.",
+      "Le volet provient de la cuisine du menuisier."
     ],
     "correctIndex": 2,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -840,11 +840,11 @@
     "passageId": "PASS-LIB-33",
     "prompt": "Que démontre le cas du volet de cuisine ?",
     "choices": [
-      "Plusieurs couches peuvent correspondre à un même propriétaire.",
-      "Le volet du musée et celui du menuisier étaient assortis.",
-      "Le menuisier connaît les sept anciens propriétaires.",
-      "Les couches les plus récentes ne comptent pas.",
-      "Trois couches suffisent à protéger un volet."
+      "Plusieurs couches peuvent renvoyer à un même propriétaire.",
+      "Le volet exposé n’a finalement eu qu’un seul propriétaire.",
+      "Le menuisier a autrefois repeint ce volet du musée.",
+      "Les couches de peinture récentes ne se comptent jamais.",
+      "Un même habitant repeint toujours son volet trois fois."
     ],
     "correctIndex": 0,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -863,11 +863,11 @@
     "passageId": "PASS-LIB-33",
     "prompt": "Comment Mila envisage-t-elle son renoncement ?",
     "choices": [
-      "Elle décide que toute généalogie familiale serait trompeuse.",
-      "Elle estime que le musée devrait s’en tenir aux dates.",
-      "Elle reproche au menuisier de lui avoir caché une partie du récit.",
-      "Elle perd une histoire séduisante mais préserve la possibilité d’enquêter.",
-      "Elle remplace son hypothèse par celle, certaine, d’un seul propriétaire."
+      "Elle juge que toute généalogie familiale reste forcément trompeuse.",
+      "Elle estime que le musée devrait seulement indiquer des dates.",
+      "Elle reproche au menuisier d’avoir interrompu ses propres recherches.",
+      "Elle regrette un récit séduisant mais laisse l’enquête ouverte.",
+      "Elle remplace son hypothèse par celle d’un seul propriétaire."
     ],
     "correctIndex": 3,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -886,11 +886,11 @@
     "passageId": "PASS-LIB-33",
     "prompt": "Quelle découverte aiderait à tester l’hypothèse initiale ?",
     "choices": [
-      "Une photographie récente du volet fermé.",
-      "Le prix actuel d’un pot de bleu.",
-      "Des actes de vente datés associés à des travaux de peinture documentés.",
-      "Le nom de l’outil employé pour le décapage.",
-      "La largeur de la fenêtre du musée."
+      "Une photographie récente montrant la teinte extérieure du volet.",
+      "La composition chimique précise de la dernière couche bleue.",
+      "Des actes de vente datés associés aux travaux de peinture.",
+      "Le témoignage du menuisier sur l’entretien de sa propre cuisine.",
+      "L’inventaire complet des autres volets conservés par ce musée."
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -932,11 +932,11 @@
     "passageId": "PASS-LIB-37",
     "prompt": "Quel effet aurait la précision « vingt ans plus tard » selon la logique de Lise ?",
     "choices": [
-      "Elle rendrait le retour chronologiquement impossible.",
-      "Elle gagnerait plus de place que le blanc.",
-      "Elle suggérerait que le car est revenu le jour même.",
-      "Elle fixerait d’emblée une durée que le lecteur doit d’abord ressentir.",
-      "Elle déplacerait le départ à la fin du poème."
+      "Elle rendrait le retour du voyageur incohérent avec le début.",
+      "Elle ferait gagner davantage de place que la ligne blanche.",
+      "Elle laisserait entendre que le car revient le matin même.",
+      "Elle imposerait une mesure avant que chacun éprouve la durée.",
+      "Elle imposerait une pause inutile lors de la lecture haute."
     ],
     "correctIndex": 3,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -955,11 +955,11 @@
     "passageId": "PASS-LIB-37",
     "prompt": "Pourquoi le texte fait-il entendre le poème après suppression du blanc ?",
     "choices": [
-      "Pour démontrer que toute mise en page empêche une bonne diction.",
-      "Pour rendre perceptible l’effet d’un choix qui semblait simplement matériel.",
-      "Pour indiquer l’âge du voyageur à son retour.",
-      "Pour faire préférer le récit du maquettiste à celui de Lise.",
-      "Pour montrer que le maquettiste confond les personnages."
+      "Pour démontrer que toute mise en page altère la diction.",
+      "Pour révéler l’effet de sens d’un choix jugé purement matériel.",
+      "Pour préciser la durée exacte séparant le départ du retour.",
+      "Pour valoriser le gain de rythme obtenu par le maquettiste.",
+      "Pour montrer que le maquettiste confond les personnages du poème."
     ],
     "correctIndex": 1,
     "hint": "Compare la situation de départ et celle de la fin.",
@@ -978,11 +978,11 @@
     "passageId": "PASS-LIB-37",
     "prompt": "Quel motif guidait initialement le maquettiste ?",
     "choices": [
-      "Économiser de la place.",
-      "Raccourcir le trajet du car.",
-      "Satisfaire une demande des lecteurs.",
-      "Mettre en évidence les vingt années.",
-      "Rendre le voyageur moins âgé."
+      "Réduire l’espace occupé sur la page.",
+      "Accélérer le rythme de la lecture.",
+      "Répondre à une demande des lecteurs.",
+      "Suggérer les vingt années écoulées.",
+      "Corriger un oubli involontaire de Lise."
     ],
     "correctIndex": 0,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -1002,10 +1002,10 @@
     "prompt": "Quel sens le cahier donne-t-il à « calme » ?",
     "choices": [
       "La température est restée identique à chaque minute.",
-      "Personne n’a parlé durant la garde.",
-      "Les meules n’ont pas été retournées.",
-      "Aucun dépassement des seuils de température n’a été enregistré.",
-      "L’effectif de garde a été réduit."
+      "Les tourneurs ont travaillé en silence durant la garde.",
+      "Aucune meule n’a été retournée pendant la garde.",
+      "La température n’a franchi aucun des seuils d’alerte.",
+      "L’équipe de garde a opéré en effectif très réduit."
     ],
     "correctIndex": 3,
     "hint": "Relis la phrase au sens figuré dans son contexte.",
@@ -1070,11 +1070,11 @@
     "passageId": "PASS-LIB-41",
     "prompt": "Quelle conclusion dépasserait ce qu’autorise le cahier d’un lundi « calme » ?",
     "choices": [
-      "Les seuils d’alerte n’ont pas été franchis.",
-      "Des personnes ont pu parler pendant la garde.",
-      "La mention porte sur une condition de fabrication.",
-      "La température ne s’est jamais écartée, même légèrement, de sa valeur initiale.",
-      "Le terme possède ici un sens spécialisé."
+      "Les seuils d’alerte thermique n’ont pas été franchis.",
+      "Des tourneurs ont pu bavarder pendant cette garde.",
+      "La mention renvoie bien à une condition de fabrication.",
+      "La température n’a subi aucune variation, même minime.",
+      "Le terme reçoit dans ce cahier un sens spécialisé."
     ],
     "correctIndex": 3,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1093,11 +1093,11 @@
     "passageId": "PASS-LIB-45",
     "prompt": "Que veut faire comprendre la directrice avec le titre découpé ?",
     "choices": [
-      "Toute heure scolaire doit être fixée par la gare.",
-      "Constater une différence ne permet pas à lui seul d’en identifier la source.",
-      "Un journaliste devrait toujours tenir compte des trains en retard.",
-      "Les horloges mécaniques affichent la même dérive.",
-      "Le village a volontairement choisi deux horaires."
+      "L’horaire d’une école doit toujours se régler sur la gare.",
+      "Constater un écart ne suffit pas à en désigner l’origine.",
+      "Un journaliste doit consulter l’école avant de rédiger son titre.",
+      "Les horloges de village finissent toutes par accuser un retard.",
+      "Le village a volontairement gardé deux horaires distincts à midi."
     ],
     "correctIndex": 1,
     "hint": "Rassemble l’ouverture et la chute du passage.",
@@ -1117,10 +1117,10 @@
     "prompt": "Quelle intervention a fait disparaître l’écart ?",
     "choices": [
       "Le remplacement de la cloche de l’école.",
-      "Le changement des horaires des cours.",
-      "La correction du titre du journal.",
-      "La synchronisation des montres des élèves.",
-      "La remise à l’heure de l’horloge de la gare."
+      "Le décalage de cinq minutes à l’école.",
+      "La correction du titre dans le journal.",
+      "L’alignement de la cloche sur la gare.",
+      "Le réglage de l’horloge de la gare."
     ],
     "correctIndex": 4,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -1139,11 +1139,11 @@
     "passageId": "PASS-LIB-45",
     "prompt": "Que vise la question « derrière qui le village court » ?",
     "choices": [
-      "La lenteur des trains desservant le village.",
-      "L’absence d’horloge dans la salle de classe.",
-      "Le choix tacite de la gare comme étalon de l’heure juste.",
-      "La concurrence entre deux journaux locaux.",
-      "Le refus du journaliste de mentionner l’école."
+      "L’imprécision chronique de la cloche de l’école.",
+      "Le refus de la gare d’afficher l’heure juste.",
+      "Le choix implicite de la gare comme référence.",
+      "La rivalité ancienne entre l’école et la gare.",
+      "Le refus du journaliste de consulter la directrice."
     ],
     "correctIndex": 2,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -1162,11 +1162,11 @@
     "passageId": "PASS-LIB-45",
     "prompt": "Que manquait-il à la première comparaison ?",
     "choices": [
-      "L’avis majoritaire des voyageurs.",
-      "Une référence indépendante permettant d’identifier l’horloge déréglée.",
-      "Un troisième titre proposé par les élèves.",
-      "La vitesse du prochain train.",
-      "L’âge exact des deux bâtiments."
+      "L’avis majoritaire des habitants présents à midi.",
+      "Un étalon externe pour identifier l’horloge déréglée.",
+      "Une seconde observation conduite plus tard en journée.",
+      "Un accord préalable entre l’école et la gare.",
+      "La durée précise séparant deux sonneries de cloche."
     ],
     "correctIndex": 1,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1186,9 +1186,9 @@
     "prompt": "À quoi renvoie « ils les ont bues » ?",
     "choices": [
       "Les clients ont acheté les fruits lisses en fin de journée.",
-      "Les clients ont goûté le jus avant de choisir des fruits.",
-      "Les pommes étaient trop mûres pour être pressées.",
-      "Les clients ont choisi personnellement les pommes à presser.",
+      "Les clients ont goûté le jus avant de choisir leurs fruits.",
+      "Les pommes tachées étaient trop mûres pour être pressées en jus.",
+      "Les clients ont choisi eux-mêmes les pommes à presser en jus.",
       "Les clients ont consommé les pommes tachées sous forme de jus."
     ],
     "correctIndex": 4,
@@ -1208,11 +1208,11 @@
     "passageId": "PASS-LIB-49",
     "prompt": "Pourquoi le succès du jus ne prouve-t-il pas que les clients aiment l’aspect des taches ?",
     "choices": [
-      "Seule une cliente a payé le jus.",
-      "Les fruits lisses avaient été pressés en premier.",
-      "Ils n’ont pas eu à choisir le fruit entier pour acheter le jus.",
-      "Les clients connaissaient tous l’origine du jus.",
-      "Le prix du jus était plus élevé que celui des pommes."
+      "Une seule cliente a finalement acheté tout le jus.",
+      "Les fruits lisses avaient aussi été pressés pour le jus.",
+      "Ils ont acheté le jus sans voir les fruits entiers.",
+      "Les clients connaissaient tous l’origine exacte de ce jus.",
+      "Le prix du jus dépassait celui des pommes entières."
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1231,11 +1231,11 @@
     "passageId": "PASS-LIB-49",
     "prompt": "Que corrige le maraîcher en rayant sa première phrase ?",
     "choices": [
-      "Il retire une généralisation sur les clients que ses ventes ne suffisent pas à établir.",
-      "Il corrige une erreur de pesée qui faussait son stock.",
-      "Il découvre qu’aucun client n’a pris de pommes lisses.",
-      "Il décide de supprimer le jus au prochain marché.",
-      "Il remplace une préférence individuelle par une préférence universelle pour les taches."
+      "Il écarte une généralisation que ses ventes ne prouvent pas.",
+      "Il rectifie une erreur de compte qui faussait son bilan.",
+      "Il constate qu’aucun client n’a acheté de pommes lisses.",
+      "Il renonce à proposer du jus lors du marché suivant.",
+      "Il prête à tous les acheteurs un goût pour les taches."
     ],
     "correctIndex": 0,
     "hint": "Compare la situation de départ et celle de la fin.",
@@ -1254,10 +1254,10 @@
     "passageId": "PASS-LIB-52",
     "prompt": "Pourquoi l’enfant cherche-t-elle un morceau dans l’atelier ?",
     "choices": [
-      "Elle a vu le professeur déplacer le mur.",
-      "Elle veut vérifier si les lits peuvent passer la porte.",
-      "Elle sait que la maquette a été cassée avant le cours.",
-      "Elle cherche de quoi construire un second immeuble.",
+      "Elle croit que le professeur a déplacé le mur ailleurs.",
+      "Elle veut vérifier par où la pluie entrerait dans l’immeuble.",
+      "Elle suppose que la maquette s’est cassée avant la séance.",
+      "Elle souhaite réunir des pièces pour bâtir un autre immeuble.",
       "Elle prend au pied de la lettre l’explication de l’étudiant."
     ],
     "correctIndex": 4,
@@ -1277,11 +1277,11 @@
     "passageId": "PASS-LIB-52",
     "prompt": "Dans quel sens le mur a-t-il été « ôté » ?",
     "choices": [
-      "Lors du transport de la maquette vers l’atelier.",
-      "Pour remplacer un mur qui ne tenait pas debout.",
-      "Par comparaison avec l’immeuble complet que la coupe représente.",
-      "À la demande de l’enfant au début du cours.",
-      "Uniquement sur le dessin de l’escalier."
+      "Lors du transport de la maquette jusqu’à l’atelier.",
+      "Afin de remplacer une paroi qui ne tenait pas.",
+      "Au sens figuré, par rapport à l’immeuble entier.",
+      "À la demande de l’enfant pendant la présentation.",
+      "Seulement sur la partie qui figure le grand escalier."
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1300,10 +1300,10 @@
     "passageId": "PASS-LIB-52",
     "prompt": "Quel rôle tient le malentendu dans la remarque finale du professeur ?",
     "choices": [
-      "Il révèle une convention que les habitués de la maquette ne pensent plus à expliquer.",
-      "Il confirme qu’il est impossible d’enseigner l’architecture aux enfants.",
-      "Il permet de choisir un matériau plus solide.",
-      "Il montre que les lits constituent le point essentiel du modèle.",
+      "Il révèle la convention tacite qui fonde cette représentation.",
+      "Il prouve qu’un enfant ne peut comprendre une maquette.",
+      "Il incite l’étudiant à refermer sa maquette pour le jury.",
+      "Il signale une erreur technique dans la construction du modèle.",
       "Il prouve que les maquettes ouvertes sont toujours mal comprises."
     ],
     "correctIndex": 0,
@@ -1323,11 +1323,11 @@
     "passageId": "PASS-LIB-52",
     "prompt": "Quelle réaction du professeur se dégage du récit ?",
     "choices": [
-      "Il juge que l’étudiant aurait dû construire un immeuble fermé.",
-      "Il reproche à l’enfant d’interrompre le cours.",
-      "Il décide de chercher le mur avec elle.",
-      "Il trouve dans la méprise une occasion de réfléchir à la représentation.",
-      "Il estime que l’intérieur de l’immeuble ne devrait pas être visible."
+      "Il juge que l’étudiant aurait dû bâtir un immeuble fermé.",
+      "Il reproche à la jeune enfant d’avoir interrompu la séance.",
+      "Il confirme à l’enfant qu’un pan de mur a disparu.",
+      "Il tire de la méprise une leçon sur la représentation.",
+      "Il estime que l’intérieur du bâtiment devrait demeurer caché."
     ],
     "correctIndex": 3,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -1346,11 +1346,11 @@
     "passageId": "PASS-LIB-56",
     "prompt": "Pourquoi proposer une double dénomination dans le guide ?",
     "choices": [
-      "La rivière se divise en deux bras à la butte.",
-      "L’identité du cours d’eau demeure douteuse.",
-      "Chaque nom donne accès à une source de connaissance différente.",
-      "Les géomètres exigent une deuxième légende.",
-      "Les archives mentionnent deux gués."
+      "Le cours d’eau se divise en deux bras distincts.",
+      "L’identité exacte du cours d’eau reste encore incertaine.",
+      "Chaque nom renvoie à une source de savoir différente.",
+      "Les géomètres exigent une double légende sur les guides.",
+      "Les archives locales recensent deux gués sur ce parcours."
     ],
     "correctIndex": 2,
     "hint": "Rassemble l’ouverture et la chute du passage.",
@@ -1369,11 +1369,11 @@
     "passageId": "PASS-LIB-56",
     "prompt": "Qui souhaitait d’abord retenir un seul nom ?",
     "choices": [
-      "L’éditeur du guide.",
-      "Le grand-père.",
-      "La dame de la poste.",
-      "Le géomètre du hameau.",
-      "La personne qui raconte la marche."
+      "L’éditeur de ce guide.",
+      "Le grand-père du narrateur.",
+      "L’employée de la poste.",
+      "Le géomètre du cadastre.",
+      "Le marcheur qui raconte."
     ],
     "correctIndex": 0,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -1392,11 +1392,11 @@
     "passageId": "PASS-LIB-56",
     "prompt": "Comment comprendre que le second nom « mène » à la dame de la poste ?",
     "choices": [
-      "Le ruisseau traverse nécessairement le bureau de poste.",
-      "La dame a donné son propre nom à la rivière.",
-      "Le gué est indiqué sur le vieux plan cadastral.",
-      "C’est une entrée vers un savoir transmis oralement dans le hameau.",
-      "Le mot Forges donne une adresse postale précise."
+      "Le cours d’eau longe directement le bureau de poste.",
+      "Cette habitante a jadis baptisé le ruisseau du hameau.",
+      "L’ancien gué figure déjà sur le vieux plan cadastral.",
+      "Ce nom ouvre l’accès au savoir oral des habitants.",
+      "Le mot Forges fournit une adresse postale au hameau."
     ],
     "correctIndex": 3,
     "hint": "Relis la phrase au sens figuré dans son contexte.",
@@ -1415,10 +1415,10 @@
     "passageId": "PASS-LIB-59",
     "prompt": "Qu’est-ce qui change sur la carte après l’intervention de l’institutrice ?",
     "choices": [
-      "Une rue silencieuse est remplacée par un enregistrement de marché.",
-      "Une interprétation sur la rue devient une indication sur la collecte.",
-      "La radio exclut les sons envoyés par des particuliers.",
-      "Tous les pictogrammes sont supprimés.",
+      "Le silence supposé cède place à un bruit de marché.",
+      "Un jugement sur la rue devient un constat de collecte.",
+      "La radio écarte les sons fournis par des particuliers.",
+      "Tous les pictogrammes sonores sont retirés de la carte.",
       "Un bruit de classe est ajouté pour représenter la rue."
     ],
     "correctIndex": 1,
@@ -1438,11 +1438,11 @@
     "passageId": "PASS-LIB-59",
     "prompt": "Quelle découverte serait compatible avec les deux paragraphes ?",
     "choices": [
-      "La rue des Tilleuls était bruyante l’année où aucun son n’a été envoyé.",
+      "La rue des Tilleuls était très bruyante cette année-là.",
       "Des fanfares de cette rue figuraient déjà sur la carte.",
-      "Les habitants ont rejeté l’appel après l’avoir lu.",
-      "L’institutrice connaissait le niveau sonore de toutes les rues.",
-      "La radio a fabriqué un enregistrement pour combler le manque."
+      "Les riverains ont refusé de répondre après avoir lu l’appel.",
+      "L’institutrice avait envoyé un premier son dès cet appel.",
+      "La radio a inventé un enregistrement pour combler ce vide."
     ],
     "correctIndex": 0,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1461,11 +1461,11 @@
     "passageId": "PASS-LIB-59",
     "prompt": "Quel jugement l’équipe porte-t-elle sur son premier classement ?",
     "choices": [
-      "Elle le maintient en attendant que la rue devienne bruyante.",
-      "Elle estime que l’institutrice a déformé le message initial.",
-      "Elle reproche aux habitants de refuser la carte.",
+      "Elle le conserve jusqu’à recevoir des bruits de rue.",
+      "Elle estime que l’institutrice a déformé l’appel initial.",
+      "Elle reproche aux habitants d’avoir boudé cette collecte.",
       "Elle reconnaît avoir interprété trop rapidement une lacune.",
-      "Elle considère tout relevé sonore impossible."
+      "Elle conclut que tout relevé sonore demeure impossible."
     ],
     "correctIndex": 3,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -1484,11 +1484,11 @@
     "passageId": "PASS-LIB-59",
     "prompt": "À quoi sert l’énumération des marchés, sirènes et fanfares ?",
     "choices": [
-      "À classer les rues de la plus calme à la plus bruyante.",
-      "À donner des exemples des sons reçus par la radio.",
-      "À prouver que seuls les professionnels pouvaient enregistrer.",
-      "À énumérer les bruits inventés pour compléter la carte.",
-      "À situer l’institutrice pendant l’enregistrement."
+      "À classer les rues selon leur niveau sonore réel.",
+      "À illustrer concrètement les sons reçus par la radio.",
+      "À prouver que seuls des experts faisaient ces relevés.",
+      "À lister les bruits inventés pour compléter la carte.",
+      "À décrire les bruits habituels de la rue muette."
     ],
     "correctIndex": 1,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -1508,9 +1508,9 @@
     "prompt": "Que désigne finalement le « chant » pour l’apprentie ?",
     "choices": [
       "La hauteur exacte d’une note produite par le bois.",
-      "Le frottement des pages avant la pose de la colle.",
-      "Le rythme d’une chanson apprise à l’atelier.",
-      "Un défaut du levier quand on serre trop fort.",
+      "Le frottement des feuillets lors de la reliure.",
+      "Le craquement audible du bois sous forte pression.",
+      "Un défaut mécanique du levier trop fortement serré.",
       "Un changement de résistance perceptible par la main."
     ],
     "correctIndex": 4,
@@ -1530,11 +1530,11 @@
     "passageId": "PASS-LIB-63",
     "prompt": "Quelle idée l’expérience transmet-elle sur le langage du métier ?",
     "choices": [
-      "Les mots techniques ont tous un sens strictement sonore.",
-      "La démonstration rend toute consigne verbale inutile.",
-      "Le bon serrage repose sur la force plutôt que sur l’attention.",
-      "Une formule devient utile une fois reliée à un geste éprouvé.",
-      "Une métaphore professionnelle s’apprend surtout par répétition."
+      "Les mots d’atelier gardent tous un sens strictement sonore.",
+      "La démonstration rend désormais toute parole de métier inutile.",
+      "Le juste serrage repose sur la force plutôt que l’attention.",
+      "Une formule s’éclaire une fois reliée au geste éprouvé.",
+      "Une image de métier se comprend surtout par simple répétition."
     ],
     "correctIndex": 3,
     "hint": "Rassemble l’ouverture et la chute du passage.",
@@ -1553,11 +1553,11 @@
     "passageId": "PASS-LIB-63",
     "prompt": "Pourquoi la narratrice conserve-t-elle l’expression qui l’avait égarée ?",
     "choices": [
-      "Elle estime désormais que le bois chantait réellement dès le premier jour.",
+      "Elle croit désormais que le bois émettait vraiment une note.",
       "Après la démonstration, la même image lui sert d’aide-mémoire.",
       "Elle souhaite reproduire à l’identique les erreurs des débutants.",
-      "Elle ne peut toucher le levier qu’en prononçant la formule.",
-      "Elle a renoncé à montrer le geste aux apprentis."
+      "Elle juge que l’image suffit désormais sans aucune démonstration.",
+      "Elle renonce désormais à montrer le geste aux futurs apprentis."
     ],
     "correctIndex": 1,
     "hint": "Compare la situation de départ et celle de la fin.",
@@ -1576,11 +1576,11 @@
     "passageId": "PASS-LIB-66",
     "prompt": "Que fait apparaître la transformation en oiseau ?",
     "choices": [
-      "Le spectacle de la compagnie n’avait pas de juge.",
-      "Le garçon a lu le dos de l’étiquette avant de choisir.",
-      "Les grandes manches empêchent de jouer un juge.",
-      "La malle contenait des ailes dissimulées.",
-      "Un détail matériel peut inspirer un autre rôle que celui prévu."
+      "Le spectacle de la compagnie ne comportait aucun juge.",
+      "Le garçon a lu le verso de l’étiquette au départ.",
+      "Les vastes manches empêchent désormais de jouer un juge.",
+      "La malle contenait déjà une étiquette réservée à l’oiseau.",
+      "Un détail du costume peut inspirer un rôle inattendu."
     ],
     "correctIndex": 4,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -1599,10 +1599,10 @@
     "passageId": "PASS-LIB-66",
     "prompt": "Que lit-on désormais au dos du carton portant le nom « juge » ?",
     "choices": [
-      "Le nom de l’enfant qui a joué l’oiseau.",
+      "Le seul nom du personnage d’oiseau.",
       "Le texte de la prochaine pièce.",
-      "Une description des manches.",
-      "La liste des rôles interdits.",
+      "La description des grandes manches.",
+      "La liste des autres rôles possibles.",
       "La date de restitution du costume."
     ],
     "correctIndex": 2,
@@ -1645,11 +1645,11 @@
     "passageId": "PASS-LIB-66",
     "prompt": "Quelle étiquette suivrait le même principe pour une cape de messager ?",
     "choices": [
-      "Au recto « oiseau », au verso « juge ».",
-      "Au recto « messager », au verso le nom de l’école uniquement.",
-      "Au recto « usage unique », au verso « interdit de transformer ».",
-      "Au recto le prix du costume, au verso sa date d’achat.",
-      "Au recto « messager », au verso « longue étoffe rouge à capuche »."
+      "Au recto « messager pressé », au verso « courrier du roi ».",
+      "Au recto « messager », au verso le nom de l’école seule.",
+      "Au recto « usage strict », au verso « ne pas transformer ».",
+      "Au recto son numéro d’inventaire, au verso la date limite.",
+      "Au recto « messager », au verso « longue étoffe à capuche »."
     ],
     "correctIndex": 4,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1669,10 +1669,10 @@
     "prompt": "Pourquoi « l’arbre n’y est plus en retard » ?",
     "choices": [
       "Le poirier a rattrapé la floraison des autres arbres.",
-      "La fille a changé la date de son agenda pour la veille.",
+      "La fille a décalé la date inscrite dans l’agenda.",
       "Le cahier cesse d’imposer une échéance à la floraison.",
-      "L’arbre est sorti du jardin pour être replanté.",
-      "Le cahier prévoit maintenant les floraisons à l’heure près."
+      "Le poirier a finalement fleuri dès le dimanche prévu.",
+      "Le cahier prévoit désormais les floraisons au jour près."
     ],
     "correctIndex": 2,
     "hint": "Relis la phrase au sens figuré dans son contexte.",
@@ -1691,11 +1691,11 @@
     "passageId": "PASS-LIB-70",
     "prompt": "Quelle information a disparu lors de la première copie ?",
     "choices": [
-      "L’année de l’observation.",
-      "Le nom de l’arbre.",
-      "Le jour de la semaine.",
-      "La présence de boutons.",
-      "Le lieu du jardin."
+      "L’année de cette observation.",
+      "L’espèce exacte de l’arbre.",
+      "La mention précise du jour.",
+      "La présence des boutons.",
+      "L’emplacement exact du verger."
     ],
     "correctIndex": 0,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -1714,11 +1714,11 @@
     "passageId": "PASS-LIB-70",
     "prompt": "Quel problème le système des deux colonnes résout-il ?",
     "choices": [
-      "Il classe les arbres par ordre de taille.",
-      "Il permet de déterminer pourquoi un poirier ne fleurit jamais.",
-      "Il sépare les notes de l’adulte de celles de l’enfant.",
-      "Il transforme toutes les observations en prévisions précises.",
-      "Il distingue une observation passée d’un phénomène encore attendu."
+      "Il classe les arbres selon leur ordre de floraison.",
+      "Il explique pourquoi le poirier tarde parfois à fleurir.",
+      "Il sépare les relevés du parent et ceux de l’enfant.",
+      "Il convertit chaque fait observé en une prévision datée.",
+      "Il distingue un fait observé d’un phénomène encore attendu."
     ],
     "correctIndex": 4,
     "hint": "Rassemble l’ouverture et la chute du passage.",
@@ -1737,11 +1737,11 @@
     "passageId": "PASS-LIB-70",
     "prompt": "Quelle fonction du premier agenda a été préservée ?",
     "choices": [
-      "Fixer à l’avance le dimanche exact de floraison.",
-      "Transformer les boutons en fleurs plus rapidement.",
+      "Fixer d’avance le dimanche exact de floraison.",
+      "Recopier fidèlement la date relevée l’an dernier.",
       "Inciter les observateurs à aller regarder l’arbre.",
-      "Permettre à la fille de se passer d’observation directe.",
-      "Éviter de noter les années."
+      "Mesurer le retard pris par la floraison de l’arbre.",
+      "Comparer les dates de floraison d’une année sur l’autre."
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1761,10 +1761,10 @@
     "prompt": "Quel trait commun les quatre répliques entourées présentent-elles ?",
     "choices": [
       "Les acteurs les prononcent le dos tourné.",
-      "Elles sont dites par la même personne.",
-      "Elles correspondent aux quatre dernières phrases.",
-      "Le public doit parler en même temps.",
-      "Elles sont toutes chuchotées."
+      "Elles sont toutes dites par le même acteur.",
+      "Elles ferment chacune des quatre grandes scènes.",
+      "Elles restent inaudibles même dans une salle vide.",
+      "Elles sont prononcées d’une voix trop retenue."
     ],
     "correctIndex": 0,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -1783,11 +1783,11 @@
     "passageId": "PASS-LIB-74",
     "prompt": "À quoi sert la feuille prise au dernier rang ?",
     "choices": [
-      "À relever le nombre de manteaux portés dans la salle.",
-      "À comparer les billets des spectateurs.",
-      "À mesurer la puissance sonore de chaque voix.",
-      "À localiser précisément les pertes d’intelligibilité.",
-      "À récrire les quatre dernières scènes."
+      "À recenser les fauteuils occupés par les spectateurs.",
+      "À noter l’emplacement de chaque comédien sur la scène.",
+      "À évaluer la puissance vocale de chacun des acteurs.",
+      "À repérer exactement les répliques devenues inaudibles.",
+      "À récrire les passages les moins compris du public."
     ],
     "correctIndex": 3,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -1806,11 +1806,11 @@
     "passageId": "PASS-LIB-74",
     "prompt": "Quelle affirmation reste en dehors du diagnostic établi ?",
     "choices": [
-      "Les mots perdus se concentrent sur quelques répliques.",
-      "L’orientation est commune aux répliques mal perçues.",
-      "Tout public nombreux empêche nécessairement d’entendre les acteurs.",
-      "Un réglage local de la mise en scène a été choisi.",
-      "La salle vide n’avait pas révélé cette difficulté."
+      "Les mots perdus se concentrent sur quatre répliques.",
+      "La même orientation caractérise les répliques mal perçues.",
+      "Une salle comble rend toujours les acteurs inaudibles.",
+      "Un ajustement ponctuel du placement a été privilégié.",
+      "La répétition en salle vide masquait cette difficulté."
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1830,10 +1830,10 @@
     "prompt": "Quel principe guide l’intervention de la metteuse en scène ?",
     "choices": [
       "Observer les cas précis avant d’imposer un effort général.",
-      "Éviter les répétitions en présence d’un public.",
-      "Juger la voix d’après les premières places.",
-      "Changer quatre phrases au hasard pour éprouver les acteurs.",
-      "Supprimer les répliques que le dernier rang entend mal."
+      "Éviter les générales devant une salle entièrement occupée.",
+      "Évaluer la portée des voix depuis les premiers fauteuils.",
+      "Faire projeter plus fort l’ensemble du texte aux comédiens.",
+      "Supprimer les répliques que le dernier rang perçoit mal."
     ],
     "correctIndex": 0,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -1852,11 +1852,11 @@
     "passageId": "PASS-LIB-78",
     "prompt": "Quelle difficulté le gardien veut-il résoudre ?",
     "choices": [
-      "Les charrettes ne supportent plus le poids de leur chargement.",
-      "Les marées ont cessé de laisser des traces visibles.",
-      "Les charretiers refusent toute limitation d’accès au port.",
+      "Les charrettes s’enlisent dans la vase lors des marées d’hiver.",
+      "Les marées hivernales effacent trop vite les repères sur la vase.",
+      "Les charretiers refusent de respecter toute limite d’accès au quai.",
       "Une limite mobile donne à la règle des applications divergentes.",
-      "L’eau atteint toujours la borne du quai."
+      "L’absence de contrôle laisse les charretiers ignorer le règlement."
     ],
     "correctIndex": 3,
     "hint": "Rassemble l’ouverture et la chute du passage.",
@@ -1875,11 +1875,11 @@
     "passageId": "PASS-LIB-78",
     "prompt": "Sur quel indice le premier charretier s’est-il fondé ?",
     "choices": [
-      "La hauteur de l’eau sur ses roues.",
-      "Une trace laissée par la marée nocturne.",
-      "L’avertissement écrit sur une borne.",
-      "Le passage du second charretier.",
-      "La profondeur mesurée par le gardien."
+      "Le niveau de l’eau contre ses roues.",
+      "La trace laissée par la marée nocturne.",
+      "Le repère gravé sur une borne fixe.",
+      "Les traces laissées par le second charretier.",
+      "La limite orale indiquée par le gardien."
     ],
     "correctIndex": 1,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -1898,11 +1898,11 @@
     "passageId": "PASS-LIB-78",
     "prompt": "Que fait ressortir la dernière phrase en attribuant un « travail » à la mer ?",
     "choices": [
-      "Le règlement exige de la mer une stabilité qui appartient à un repère construit.",
-      "Le port doit employer quelqu’un pour changer la marée.",
-      "La mer a rendu illégale toute circulation de charrettes.",
-      "Le gardien estime que la mer exige trop d’entretien.",
-      "Les charretiers connaissent mieux la règle que le gardien."
+      "Le règlement attend de la mer la stabilité d’un repère fixe.",
+      "Les mouvements de la mer rendent caduque toute règle portuaire.",
+      "Le gardien déplore que les marées perturbent le travail du port.",
+      "Les autorités doivent contenir les marées pour sécuriser le quai.",
+      "Le règlement impose aux charretiers de mesurer eux-mêmes la marée."
     ],
     "correctIndex": 0,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -1921,11 +1921,11 @@
     "passageId": "PASS-LIB-78",
     "prompt": "Que peut-on affirmer à propos des deux charretiers ?",
     "choices": [
-      "Ils ont enfreint ensemble une limite indiquée par une borne.",
-      "Ils se sont déplacés à une marée d’intervalle.",
-      "Ils ont refusé de montrer leurs roues au gardien.",
+      "Ils ont franchi ensemble la limite fixée par une borne.",
+      "Ils sont descendus au port à deux marées d’intervalle.",
+      "Ils ont tous deux contesté le rappel à l’ordre reçu.",
       "Ils ont interprété différemment le même terme du règlement.",
-      "Aucun n’avait lu le texte de la règle."
+      "Ils ignoraient l’existence même du règlement du port."
     ],
     "correctIndex": 3,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -1944,11 +1944,11 @@
     "passageId": "PASS-LIB-82",
     "prompt": "Que met en lumière la comparaison entre les deux enfants ?",
     "choices": [
-      "Les traces de farine conduisent la voisine vers le mauvais volet.",
-      "Une réponse identique peut résulter d’une découverte directe ou d’une anticipation.",
-      "La manipulation des fenêtres exige une lecture plus rapide.",
-      "Les élèves ont reçu des éditions différentes du cahier.",
-      "La maîtresse préfère les enfants qui parlent en premier."
+      "Les traces de farine orientent la voisine vers une mauvaise fenêtre.",
+      "Un même résultat peut naître d’une découverte directe ou d’indices.",
+      "L’ouverture immédiate des volets révèle une lecture plus attentive.",
+      "La voisine met trop de temps pour atteindre l’image attendue.",
+      "Le cahier d’images encourage surtout la rapidité des réponses orales."
     ],
     "correctIndex": 1,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -1967,10 +1967,10 @@
     "passageId": "PASS-LIB-82",
     "prompt": "Que fait la voisine avant d’ouvrir le volet ?",
     "choices": [
-      "Elle demande à la maîtresse de montrer la miche.",
-      "Elle dessine une nouvelle fenêtre.",
-      "Elle constate que le fournil est vide.",
-      "Elle feuillette le cahier jusqu’à la fin.",
+      "Elle attend que la maîtresse indique le pain.",
+      "Elle observe quel volet son voisin a choisi.",
+      "Elle ouvre d’autres fenêtres sur cette page.",
+      "Elle feuillette la suite du cahier d’images.",
       "Elle suit du regard les traces de farine."
     ],
     "correctIndex": 4,
@@ -1990,11 +1990,11 @@
     "passageId": "PASS-LIB-82",
     "prompt": "Quelle réponse à la question du lendemain révélerait une anticipation ?",
     "choices": [
-      "« Je l’ai reconnu seulement quand j’ai vu sa croûte. »",
-      "« Le volet s’est ouvert très vite. »",
-      "« J’ai pu montrer du doigt le pain déjà découvert. »",
-      "« Avant de soulever, je pensais que le pain était au bout des traces. »",
-      "« La miche me semblait plus grosse que sur les autres pages. »"
+      "« Je l’ai reconnu seulement après avoir vu sa croûte. »",
+      "« J’ai soulevé le volet avant même de voir le dessin. »",
+      "« J’ai désigné du doigt le pain dès qu’il est apparu. »",
+      "« Avant d’ouvrir, j’ai repéré les traces menant au pain. »",
+      "« La miche m’a paru plus grande que sur d’autres pages. »"
     ],
     "correctIndex": 3,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -2013,11 +2013,11 @@
     "passageId": "PASS-LIB-82",
     "prompt": "Pourquoi la maîtresse veut-elle modifier sa prise de notes ?",
     "choices": [
-      "Elle veut attribuer une erreur à celui qui ouvre en premier.",
-      "Elle souhaite rendre visible la manière dont les enfants parviennent à leur réponse.",
-      "Elle souhaite transformer le jeu en concours de vitesse.",
-      "Elle estime que le pain dessiné n’est pas reconnaissable.",
-      "Elle veut empêcher les enfants de trouver la miche."
+      "Elle veut sanctionner l’enfant qui ouvre le volet trop vite.",
+      "Elle veut distinguer les démarches derrière une même réponse.",
+      "Elle souhaite mesurer la rapidité de découverte de chaque élève.",
+      "Elle craint que les élèves oublient l’emplacement de la miche.",
+      "Elle juge le cahier d’images trop facile pour sa classe."
     ],
     "correctIndex": 1,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -2036,11 +2036,11 @@
     "passageId": "PASS-LIB-86",
     "prompt": "Pourquoi conserver l’enveloppe dans l’exposition ?",
     "choices": [
-      "Son écriture est plus facile à déchiffrer que la lettre.",
-      "Elle permet de connaître les raisons médicales de la naissance.",
-      "Elle établit que la tante a répondu avant dimanche.",
-      "Elle restitue le contenu des adresses effacées.",
-      "Son trajet documenté change ce qu’on peut conclure sur l’arrivée du message."
+      "Ses mentions manuscrites se lisent plus aisément que la feuille.",
+      "Elle confirme l’identité des destinataires successifs de la mère.",
+      "Elle démontre que la tante a reçu la lettre avant dimanche.",
+      "Elle indique les motifs des trois déménagements de la tante.",
+      "Ses cachets éclairent le délai réel d’acheminement du message."
     ],
     "correctIndex": 4,
     "hint": "Rassemble l’ouverture et la chute du passage.",
@@ -2059,11 +2059,11 @@
     "passageId": "PASS-LIB-86",
     "prompt": "Quelle affirmation le texte laisse-t-il indécidable ?",
     "choices": [
-      "La feuille annonce-t-elle une naissance ?",
-      "La mère souhaitait-elle une transmission rapide ?",
-      "La tante avait-elle déjà appris la naissance par une autre voie ?",
-      "L’enveloppe porte-t-elle plusieurs adresses barrées ?",
-      "Le trajet postal s’étend-il sur deux semaines ?"
+      "La feuille écrite rapporte-t-elle la nouvelle d’une naissance ?",
+      "La mère souhaitait-elle informer la tante avant dimanche ?",
+      "La tante fut-elle informée de la naissance autrement ?",
+      "L’enveloppe porte-t-elle la trace de trois adresses barrées ?",
+      "Les cachets attestent-ils un trajet postal de deux semaines ?"
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -2082,11 +2082,11 @@
     "passageId": "PASS-LIB-86",
     "prompt": "À quoi sert l’objection sur l’état de l’enveloppe au début ?",
     "choices": [
-      "Elle explique comment dater les cachets d’après la couleur des taches.",
-      "Elle présente une raison de l’écarter, que sa valeur documentaire vient contrebalancer.",
-      "Elle prouve que la lettre a été ouverte en route.",
-      "Elle révèle le désaccord de la tante au sujet de l’exposition.",
-      "Elle suggère que seule l’enveloppe mérite d’être lue."
+      "Elle justifie de faire restaurer l’enveloppe avant de la présenter.",
+      "Elle formule une raison de l’écarter, dépassée par son intérêt.",
+      "Elle montre que l’enveloppe a souffert de ses trois réexpéditions.",
+      "Elle explique pourquoi la feuille seule suffit à dater le trajet.",
+      "Elle suggère que seule l’enveloppe mérite d’être montrée au public."
     ],
     "correctIndex": 1,
     "hint": "Compare la situation de départ et celle de la fin.",
@@ -2105,10 +2105,10 @@
     "passageId": "PASS-LIB-86",
     "prompt": "Quel renseignement provient de la feuille écrite ?",
     "choices": [
-      "Le nombre de cachets postaux.",
-      "La durée du trajet postal.",
-      "Le nombre d’adresses barrées.",
-      "La taille de l’enveloppe.",
+      "Le nombre de cachets apposés en chemin.",
+      "La durée effective du trajet postal.",
+      "Le nombre d’adresses barrées sur le pli.",
+      "Le jour réel d’arrivée chez la tante.",
       "L’échéance souhaitée pour informer la tante."
     ],
     "correctIndex": 4,
@@ -2128,11 +2128,11 @@
     "passageId": "PASS-LIB-90",
     "prompt": "Que désigne la « biographie » attribuée aux galets ?",
     "choices": [
-      "L’âge géologique de toutes les pierres de la rive.",
-      "Le récit personnel de la participante.",
-      "L’histoire supposée d’une seule pierre retrouvée à deux endroits.",
-      "La date de construction de la passerelle.",
-      "L’inventaire complet de la crue."
+      "L’origine géologique de toutes les pierres de la berge.",
+      "L’évolution générale de la rive après les crues d’automne.",
+      "Le parcours supposé d’un même galet entre deux clichés.",
+      "La liste des détails relevés par les membres du club.",
+      "La chronologie complète des crues observées près du pont."
     ],
     "correctIndex": 2,
     "hint": "Relis la phrase au sens figuré dans son contexte.",
@@ -2151,11 +2151,11 @@
     "passageId": "PASS-LIB-90",
     "prompt": "Pourquoi rechercher une rayure commune ?",
     "choices": [
-      "Pour disposer d’un indice distinctif d’identité entre les deux galets.",
-      "Pour dater exactement l’automne sur chaque image.",
-      "Pour mesurer la vitesse moyenne de l’eau.",
-      "Pour prouver qu’aucun galet n’a pu se déplacer.",
-      "Pour orienter la passerelle par rapport au courant."
+      "Pour vérifier qu’il s’agit bien de la même pierre.",
+      "Pour dater précisément la crue intervenue avant octobre.",
+      "Pour estimer la force du courant ayant déplacé les pierres.",
+      "Pour établir qu’aucun galet de la rive n’a bougé.",
+      "Pour localiser la passerelle sur le second cliché."
     ],
     "correctIndex": 0,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -2174,11 +2174,11 @@
     "passageId": "PASS-LIB-90",
     "prompt": "Comment le club traite-t-il finalement les photographies ?",
     "choices": [
-      "Il confirme le trajet mais refuse d’exposer les photographies.",
-      "Il remplace la flèche par une estimation de vitesse.",
-      "Il conclut que les crues ne modifient pas la rive.",
-      "Il affirme que les deux pierres sont nécessairement différentes.",
-      "Il leur conserve une portée générale et renonce au trajet individuel dessiné."
+      "Il confirme le trajet du galet mais écarte les photographies.",
+      "Il conserve la flèche en précisant la distance de cinquante mètres.",
+      "Il juge les clichés insuffisants pour montrer l’effet des crues.",
+      "Il conclut que les deux galets sont nécessairement distincts.",
+      "Il garde leur portée générale tout en supprimant la flèche."
     ],
     "correctIndex": 4,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -2197,11 +2197,11 @@
     "passageId": "PASS-LIB-90",
     "prompt": "Laquelle de ces légendes resterait prudente ?",
     "choices": [
-      "« Une même pierre parcourt exactement cinquante mètres. »",
-      "« Une rayure prouve qu’il s’agit de deux pierres distinctes. »",
-      "« Deux vues de la rive ; l’identité des pierres claires reste ouverte. »",
-      "« La crue a laissé chaque pierre à sa place. »",
-      "« L’animateur a observé tout le trajet du galet. »"
+      "« Le même galet a parcouru cinquante mètres en aval. »",
+      "« L’absence de rayure prouve qu’il y a deux pierres. »",
+      "« Deux vues de la rive ; l’identité du galet reste incertaine. »",
+      "« La crue d’octobre a laissé chaque pierre à sa place. »",
+      "« Les deux clichés retracent la biographie d’un galet clair. »"
     ],
     "correctIndex": 2,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -2243,11 +2243,11 @@
     "passageId": "PASS-LIB-94",
     "prompt": "Où figure désormais l’indication de l’heure effective ?",
     "choices": [
-      "Au fond du bol.",
-      "Sur la chaise de la collègue.",
-      "Dans le nom de la tournée.",
-      "Sur la porte.",
-      "Uniquement sur une montre prêtée."
+      "Sur la carte, à côté du nom.",
+      "Dans le nouveau nom du bouillon.",
+      "Sur le planning de la tournée.",
+      "Sur la porte de la cantine.",
+      "Dans le livret remis aux nouveaux."
     ],
     "correctIndex": 3,
     "hint": "Reviens au moment du texte où ce détail intervient.",
@@ -2266,10 +2266,10 @@
     "passageId": "PASS-LIB-94",
     "prompt": "Quelle attitude envers la nouvelle collègue ressort de la conclusion ?",
     "choices": [
-      "Le groupe la tient responsable d’avoir refusé la tournée.",
-      "Le groupe juge son ignorance nécessaire pour préserver le nom.",
+      "Le groupe la juge responsable de son retard à la cantine.",
+      "Le groupe préfère taire l’usage pour préserver l’ancien nom.",
       "Le groupe reconnaît qu’elle ne pouvait deviner l’écart historique.",
-      "Le groupe lui demande de renommer le bouillon.",
+      "Le groupe l’invite à renommer le bouillon sur la carte.",
       "Le groupe lui réserve désormais un service à neuf heures."
     ],
     "correctIndex": 2,
@@ -2289,11 +2289,11 @@
     "passageId": "PASS-LIB-97",
     "prompt": "Comment évolue l’enquête de la restauratrice ?",
     "choices": [
-      "De nouveaux indices favorisent un usage théâtral sans identifier l’auteur de la découpe.",
-      "Elle prouve qu’un caissier avait demandé le dessin du cheval.",
-      "Elle découvre le chiffre découpé puis détruit sa fiche.",
-      "Elle remplace une identité certaine par une autre tout aussi certaine.",
-      "Elle date le trou grâce au montant des comptes."
+      "Des indices appuient le petit théâtre sans désigner le découpeur.",
+      "Elle établit que le caissier avait lui-même ajouté la gravure.",
+      "Elle écarte sa première note pour ne garder que l’usage enfantin.",
+      "Elle remplace une hypothèse incertaine par une attribution assurée.",
+      "Elle confirme finalement le détournement grâce aux comptes voisins."
     ],
     "correctIndex": 0,
     "hint": "Compare la situation de départ et celle de la fin.",
@@ -2312,11 +2312,11 @@
     "passageId": "PASS-LIB-97",
     "prompt": "Quel détail appuie le plus directement l’idée d’un petit théâtre ?",
     "choices": [
-      "La profession supposée du caissier.",
-      "La forme générale du cahier fermé.",
-      "Le fait que la fiche comporte deux observations.",
-      "Le rideau dessiné sur les bords qui encadrent la gravure.",
-      "La possible présence d’un chiffre compromettant."
+      "L’hypothèse première mettant en cause un caissier.",
+      "L’intervalle de vingt pages entre les deux feuillets.",
+      "La présence de deux observations dans la fiche.",
+      "Le rideau tracé autour de la gravure encadrée.",
+      "La découpe d’un rectangle dans les comptes anciens."
     ],
     "correctIndex": 3,
     "hint": "Repère quelle idée encadre cet exemple.",
@@ -2335,11 +2335,11 @@
     "passageId": "PASS-LIB-97",
     "prompt": "Qu’est-ce qui resterait possible même si l’enfant a utilisé la fenêtre comme scène ?",
     "choices": [
-      "Il n’y a jamais eu de trou dans le cahier.",
+      "Le caissier avait lui-même dessiné le rideau en marge.",
       "Une autre personne avait auparavant pratiqué la découpe.",
-      "Le rideau se trouve sur la page du cheval plutôt qu’autour du trou.",
-      "L’enfant a dessiné la fiche de la restauratrice.",
-      "La gravure n’était pas visible depuis l’ouverture."
+      "Le rideau avait été tracé directement sur la gravure.",
+      "La restauratrice a écarté le dessin de sa fiche.",
+      "La gravure restait masquée lorsque le cahier était fermé."
     ],
     "correctIndex": 1,
     "hint": "Cherche ce qui découle des indices du passage.",
@@ -2358,11 +2358,11 @@
     "passageId": "PASS-LIB-97",
     "prompt": "Pourquoi la restauratrice évite-t-elle d’attribuer la découpe à l’enfant ?",
     "choices": [
-      "Elle ajuste son récit à la force différente des indices d’usage et d’origine.",
-      "Elle considère que l’enfant est incapable d’utiliser des ciseaux.",
-      "Elle veut réhabiliter le caissier dont le nom est connu.",
-      "Elle pense que tout récit sur le passé est impossible.",
-      "Elle sait que le trou existait avant la naissance de l’enfant."
+      "Les indices éclairent l’usage du trou, mais pas son auteur.",
+      "Elle juge l’hypothèse du caissier mieux étayée par les faits.",
+      "Elle refuse de formuler la moindre hypothèse dans sa fiche.",
+      "Elle doute que le rideau provienne vraiment d’un enfant.",
+      "Elle sait que la découpe précède le passage de l’enfant."
     ],
     "correctIndex": 0,
     "hint": "Observe les jugements que porte la voix qui raconte.",
@@ -2382,10 +2382,10 @@
     "prompt": "Quelle proposition résume le mieux la thèse du texte ?",
     "choices": [
       "La hausse des salaires a suffi à résorber les pénuries de main-d’œuvre dans les métiers en tension.",
-      "Les difficultés de recrutement dans les métiers en tension tiennent à plusieurs causes liées, dont la rémunération n’est qu’une partie.",
-      "Le coût du logement près des métropoles est la cause principale des postes restés vacants.",
-      "Les métiers en tension sont appelés à disparaître sous l’effet de l’automatisation.",
-      "L’aide à domicile est le secteur où les salariés sont les moins bien payés."
+      "Les pénuries dans les métiers en tension résultent de facteurs liés, dont le salaire n’est qu’un élément.",
+      "Le coût élevé du logement près des grandes métropoles explique avant tout les postes restés vacants.",
+      "Les métiers en tension vont disparaître à terme sous l’effet de l’automatisation du travail.",
+      "L’aide à domicile constitue le secteur où les rémunérations demeurent les plus faibles aujourd’hui."
     ],
     "correctIndex": 1,
     "hint": "Repère comment l’auteur juge l’explication par le salaire à la fin du premier paragraphe, puis ce qu’il propose dans le dernier.",
@@ -2424,10 +2424,10 @@
     "prompt": "Parmi ces passages, lequel exprime un jugement propre à l’auteur plutôt qu’un fait ou une opinion rapportés ?",
     "choices": [
       "« L’explication la plus répandue tient en un mot : la rémunération. »",
-      "« certaines enseignes ont relevé leurs grilles de 8 à 10 % »",
-      "« les trajets entre deux interventions n’étant que partiellement comptés »",
+      "« Dans l’hôtellerie-restauration, certaines enseignes ont relevé leurs grilles de 8 à 10 % »",
+      "« les employeurs de ces secteurs décrivent les mêmes difficultés à recruter »",
       "« les politiques de l’emploi gagneraient à traiter ces métiers comme des systèmes »",
-      "« les salaires ont progressé plus vite que la moyenne dans plusieurs de ces secteurs depuis trois ans »"
+      "« une part importante d’entre eux repart avant la fin de la première année »"
     ],
     "correctIndex": 3,
     "hint": "Cherche le passage qui engage la personne même de l’auteur et formule une recommandation.",
@@ -2453,11 +2453,11 @@
     "passageId": "PASS-TR-04",
     "prompt": "Quel rôle joue l’exemple de l’aide à domicile dans le troisième paragraphe ?",
     "choices": [
-      "Montrer qu’une hausse du taux horaire change peu une situation dont le défaut tient au découpage de la journée.",
+      "Montrer qu’une hausse du taux horaire change peu un défaut lié au découpage journalier.",
       "Établir que l’aide à domicile est le secteur le plus touché par les pénuries de main-d’œuvre.",
       "Illustrer la progression des salaires plus rapide que la moyenne évoquée au paragraphe précédent.",
       "Montrer que le coût du logement empêche les candidats de s’installer près des postes.",
-      "Dénoncer des employeurs qui refuseraient délibérément de payer les heures travaillées."
+      "Dénoncer des employeurs qui refusent délibérément de payer toutes les heures de travail."
     ],
     "correctIndex": 0,
     "hint": "Relis la phrase qui suit immédiatement l’exemple : elle en tire la conclusion.",
@@ -2489,11 +2489,11 @@
     "passageId": "PASS-TR-04",
     "prompt": "D’après le raisonnement du texte, que pourrait-on attendre d’une enseigne de restauration qui relèverait encore ses salaires sans rien changer à ses plannings ?",
     "choices": [
-      "Elle cesserait d’attirer des candidats, découragés par les horaires.",
+      "Elle cesserait d’attirer de nouveaux candidats, découragés par les horaires coupés.",
       "Elle résoudrait durablement ses difficultés, le salaire étant le premier levier.",
       "Elle garderait mieux ses salariés, mais sans attirer de nouveaux candidats.",
-      "Elle devrait fermer, faute de pouvoir financer ces hausses.",
-      "Elle attirerait sans doute davantage de candidats, sans réduire beaucoup pour autant les départs précoces."
+      "Elle risquerait de fermer, faute de pouvoir financer ces nouvelles hausses.",
+      "Elle attirerait davantage de candidats, sans freiner durablement les départs précoces."
     ],
     "correctIndex": 4,
     "hint": "Distingue ce que le salaire permet selon le texte et ce qu’il ne permet pas.",
@@ -2531,10 +2531,10 @@
     "passageId": "PASS-TR-04",
     "prompt": "Dans le dernier paragraphe, que signifie l’expression « déplacer le problème » ?",
     "choices": [
-      "Transférer à l’État la charge du recrutement dans ces métiers.",
+      "Transférer aux pouvoirs publics la charge du recrutement dans ces métiers.",
       "Délocaliser les emplois vers des régions où le logement coûte moins cher.",
-      "Faire ressurgir la difficulté sur un levier laissé de côté, sans la faire disparaître.",
-      "Résoudre la difficulté, mais plus lentement que prévu.",
+      "Reporter la difficulté sur un autre levier, sans la résoudre vraiment.",
+      "Résoudre peu à peu la difficulté, mais plus lentement que prévu.",
       "Contraindre les salariés à déménager pour se rapprocher de leur emploi."
     ],
     "correctIndex": 2,
@@ -2567,11 +2567,11 @@
     "passageId": "PASS-TR-05",
     "prompt": "Quel titre conviendrait le mieux à ce texte ?",
     "choices": [
-      "La vapeur, une technique plus efficace que l’électricité",
-      "Le moteur électrique, invention d’un génie solitaire",
-      "Une technique ne transforme la production qu’après une lente réorganisation",
-      "Des usines de plain-pied, plus claires et plus sûres",
-      "Le numérique, un échec dans les administrations"
+      "La machine à vapeur, plus efficace que le moteur électrique",
+      "Le moteur électrique, œuvre décisive d’un inventeur solitaire",
+      "Une technique n’agit vraiment qu’après une lente réorganisation",
+      "Des usines de plain-pied, plus claires et mieux organisées",
+      "Le numérique, un échec durable dans les administrations publiques"
     ],
     "correctIndex": 2,
     "hint": "Cherche la leçon que l’auteur tire de l’épisode, telle qu’il la formule dans le dernier paragraphe.",
@@ -2645,11 +2645,11 @@
     "passageId": "PASS-TR-05",
     "prompt": "Selon le texte, pourquoi les ateliers des usines à vapeur s’étageaient-ils sur plusieurs niveaux ?",
     "choices": [
-      "Pour rester proches de l’arbre de transmission qui distribuait la force de la machine centrale.",
-      "Pour économiser un terrain urbain devenu trop cher.",
+      "Pour rester proches de l’arbre de transmission de la machine centrale.",
+      "Pour économiser la surface au sol sur des terrains urbains coûteux.",
       "Pour disposer les machines dans l’ordre des opérations de fabrication.",
-      "Pour améliorer l’éclairage et la sécurité des ouvriers.",
-      "Parce que les premiers moteurs électriques étaient trop lourds pour un seul plancher."
+      "Pour assurer un meilleur éclairage naturel et plus de sécurité.",
+      "Pour supporter le poids excessif des premiers gros moteurs électriques."
     ],
     "correctIndex": 0,
     "hint": "Le deuxième paragraphe décrit l’organisation d’une usine à vapeur autour d’une seule machine.",
@@ -2684,8 +2684,8 @@
       "Les moteurs électriques des années 1880 étaient trop peu fiables pour un usage industriel.",
       "L’électrification n’a apporté aucun gain de productivité avant que chaque machine ait son moteur.",
       "Les ingénieurs formés à la vapeur se sont opposés à l’arrivée de l’électricité dans les usines.",
-      "Une usine bâtie pour des moteurs individuels tirait davantage parti de l’électricité qu’une usine ancienne simplement convertie.",
-      "Le numérique transformera les administrations dans un délai d’environ quarante ans."
+      "Une usine conçue pour des moteurs individuels tirait mieux parti de l’électricité qu’une usine convertie.",
+      "Le numérique finira par transformer les administrations dans un délai d’environ quarante ans."
     ],
     "correctIndex": 3,
     "hint": "Compare les deux façons d’adopter l’électricité décrites aux deuxième et troisième paragraphes.",
@@ -2766,7 +2766,7 @@
     "prompt": "Quelle est la position de l’auteur sur les annonces municipales de plantation d’arbres ?",
     "choices": [
       "Il les approuve sans réserve, car les bienfaits des arbres sont établis.",
-      "Il les rejette en bloc et demande qu’on cesse de planter.",
+      "Il les rejette en bloc et demande de cesser toute plantation urbaine.",
       "Il les juge trop coûteuses pour des communes aux budgets contraints.",
       "Il en salue l’intention mais conteste l’indicateur sur lequel elles reposent.",
       "Il les tient pour mensongères, les chiffres annoncés étant falsifiés."
@@ -2849,9 +2849,9 @@
     "passageId": "PASS-TR-06",
     "prompt": "Lequel de ces énoncés l’auteur présente-t-il comme un fait établi, et non comme son appréciation personnelle ?",
     "choices": [
-      "L’intention des annonces municipales est louable.",
-      "Le décompte des plantations est un indicateur trompeur.",
-      "Planter moins vite et mieux est le seul moyen de rendre la ville habitable l’été.",
+      "L’intention des grandes villes face aux vagues de chaleur est louable.",
+      "Le décompte des plantations en ville constitue donc un indicateur trompeur.",
+      "Planter moins vite et mieux reste le seul moyen de rendre la ville habitable.",
       "Les platanes supportent mieux les vagues de chaleur que les autres essences.",
       "Un arbre adulte rafraîchit l’air par l’évaporation de l’eau de ses feuilles."
     ],
@@ -2885,11 +2885,11 @@
     "passageId": "PASS-TR-06",
     "prompt": "Dans le troisième paragraphe, que veut dire l’auteur lorsqu’il écrit que le décompte des plantations « mesure un effort, non un résultat » ?",
     "choices": [
-      "Ce décompte indique ce que la ville a entrepris, non l’ombre réellement obtenue au fil des années.",
+      "Ce décompte reflète l’action engagée, non l’ombre obtenue au fil du temps.",
       "Planter des arbres demande un effort physique important aux agents municipaux.",
-      "Les plantations ne produisent jamais aucun effet sur la chaleur urbaine.",
-      "Les résultats des plantations seront visibles dès l’été suivant.",
-      "Les villes gonflent volontairement le nombre d’arbres qu’elles annoncent."
+      "Les plantations urbaines ne produisent jamais aucun effet sur la chaleur estivale.",
+      "Les effets bénéfiques des jeunes plantations sont mesurables dès l’été suivant.",
+      "Les grandes villes gonflent volontairement le nombre d’arbres plantés chaque année."
     ],
     "correctIndex": 0,
     "hint": "Relis la phrase qui suit : l’indicateur préféré rend compte des arbres qui ont réellement grandi.",
@@ -2923,7 +2923,7 @@
     "choices": [
       "Planter cent mille jeunes arbres en un mandat, chacun dans une fosse d’un mètre cube.",
       "Abattre de vieux platanes pour élargir une avenue et planter dix jeunes arbres pour chacun d’eux.",
-      "Planter moins d’arbres, conserver les sujets anciens et assurer l’arrosage des jeunes plants pendant plusieurs années.",
+      "Planter moins vite, préserver les vieux arbres et arroser les jeunes plants plusieurs années.",
       "Renoncer à toute plantation pour réserver le budget à l’entretien des parcs existants.",
       "Planter exclusivement les essences qui poussaient dans la région il y a un siècle."
     ],
@@ -2963,11 +2963,11 @@
     "passageId": "PASS-TR-07",
     "prompt": "Quelle phrase rend le mieux compte de l’idée centrale du texte ?",
     "choices": [
-      "Le numérique n’a pas fait reculer la lecture en général, mais la lecture longue et attentive, qui dépend surtout des conditions dans lesquelles on lit.",
+      "Ce n’est pas la lecture qui recule, mais la lecture longue, fragilisée par l’environnement.",
       "Les écrans ont chassé les livres, et les jeunes ne savent plus suivre un raisonnement.",
       "La lecture sur papier garantit une meilleure compréhension et doit redevenir la norme.",
-      "Les liseuses offrent la solution au déclin de la lecture profonde.",
-      "La compréhension d’un texte est nettement plus faible à l’écran que sur papier."
+      "Les liseuses sans notification offrent la véritable solution au déclin de la lecture profonde.",
+      "La compréhension d’un texte long reste nettement plus faible à l’écran que sur papier."
     ],
     "correctIndex": 0,
     "hint": "Repère la phrase où l’auteur corrige le diagnostic exposé au début, puis vérifie qu’elle s’accorde avec sa conclusion.",
@@ -3005,11 +3005,11 @@
     "passageId": "PASS-TR-07",
     "prompt": "Comment l’auteur considère-t-il le diagnostic selon lequel « on ne lirait plus » ?",
     "choices": [
-      "Il l’approuve et cherche seulement à en préciser les causes.",
+      "Il l’approuve dans son ensemble et cherche seulement à en préciser les causes.",
       "Il le juge entièrement faux, puisque aucune forme de lecture ne recule selon lui.",
-      "Il le trouve simpliste : ce diagnostic contient une part de vérité mais décrit mal ce qui change.",
-      "Il y voit une invention des éditeurs pour défendre le livre imprimé.",
-      "Il refuse de se prononcer, faute d’études suffisantes sur le sujet."
+      "Il le trouve simpliste, car il décrit mal la nature du changement en cours.",
+      "Il y voit une invention intéressée des éditeurs pour défendre le livre imprimé.",
+      "Il refuse de se prononcer à son sujet, faute d’études cognitives suffisantes."
     ],
     "correctIndex": 2,
     "hint": "Relis tout le premier paragraphe : l’auteur rejette-t-il tout, ou reconnaît-il que quelque chose recule ?",
@@ -3047,11 +3047,11 @@
     "passageId": "PASS-TR-07",
     "prompt": "Quel rôle l’exemple des liseuses joue-t-il dans l’argumentation ?",
     "choices": [
-      "Il recommande d’abandonner le livre imprimé au profit de la liseuse.",
+      "Il recommande d’abandonner progressivement le livre imprimé au profit de la liseuse.",
       "Il montre que les lecteurs préfèrent, en définitive, le papier à tout écran.",
-      "Il prouve que la compréhension est identique quel que soit le support.",
-      "Il illustre la hausse du nombre de mots lus chaque jour.",
-      "Il appuie l’idée que l’attention se disperse à cause de l’environnement de l’écran plus que du support numérique lui-même."
+      "Il prouve que la compréhension reste identique quel que soit le support utilisé.",
+      "Il illustre la très forte hausse du nombre de mots lus chaque jour.",
+      "Il montre que l’environnement de l’écran disperse l’attention plus que le support."
     ],
     "correctIndex": 4,
     "hint": "Regarde la phrase introduite par « donc » qui suit la description des liseuses.",
@@ -3089,9 +3089,9 @@
     "passageId": "PASS-TR-07",
     "prompt": "Selon les méta-analyses évoquées, dans quel cas l’écart de compréhension entre écran et papier apparaît-il surtout ?",
     "choices": [
-      "Pour les récits courts.",
-      "Chez les lecteurs les plus jeunes.",
-      "Lorsque l’écran est particulièrement lumineux.",
+      "Pour des récits courts, lorsque le lecteur manque de temps.",
+      "Chez les jeunes lecteurs, habitués à parcourir des écrans.",
+      "Lorsque la surface lumineuse de l’écran gêne la lecture continue.",
       "Pour des textes informatifs longs, lus avec un temps limité.",
       "Pour tous les textes, sans distinction de genre ni de longueur."
     ],
@@ -3131,11 +3131,11 @@
     "passageId": "PASS-TR-07",
     "prompt": "Laquelle de ces affirmations le texte présente-t-il comme un résultat d’études, et non comme une conviction ou une hypothèse de l’auteur ?",
     "choices": [
-      "Le papier ne protège que ceux qui le choisissent déjà.",
+      "Le papier ne protège véritablement que les lecteurs qui le choisissent déjà.",
       "À texte égal, la compréhension est légèrement moins bonne à l’écran que sur papier.",
-      "Face à un écran, on lit en survolant parce que l’outil nous a appris à lire vite.",
-      "Il serait utile d’apprendre dès l’école à distinguer parcourir et lire.",
-      "La lecture profonde est menacée par l’idée qu’on pourrait s’en passer."
+      "Face à un écran, le lecteur survole car l’outil nous a appris à lire vite.",
+      "Il serait utile d’apprendre dès l’école à bien distinguer deux gestes de lecture.",
+      "La lecture profonde est surtout menacée par l’idée qu’on pourrait s’en passer."
     ],
     "correctIndex": 1,
     "hint": "Repère quels énoncés sont rattachés à des travaux, et lequel est assorti d’une marque d’incertitude.",
@@ -3161,11 +3161,11 @@
     "passageId": "PASS-TR-08",
     "prompt": "Quelle proposition résume le mieux la thèse du texte ?",
     "choices": [
-      "Les bandeaux et applications connectés permettent désormais d’apprendre pendant la nuit.",
-      "Le sommeil participe activement à la mémorisation en triant les souvenirs, si bien qu’il fait partie de l’apprentissage.",
-      "Le sommeil paradoxal est la phase décisive pour retenir une liste de mots.",
-      "Les expériences menées chez le rat ne peuvent pas être transposées à l’humain.",
-      "Les manuels décrivent le sommeil de façon trop schématique pour être utiles aux étudiants."
+      "Les bandeaux et applications connectés offrent désormais un moyen fiable d’apprendre pendant son sommeil.",
+      "En consolidant et en triant nos souvenirs, le sommeil constitue une étape active de l’apprentissage.",
+      "Le sommeil paradoxal demeure la phase la plus décisive pour mémoriser durablement une liste de mots.",
+      "Les expériences sur le sommeil du rat restent trop éloignées pour être transposées au cerveau humain.",
+      "Les schémas des manuels présentent les phases du sommeil de façon trop simplifiée pour les étudiants."
     ],
     "correctIndex": 1,
     "hint": "Relie l’image du début (la mise en veille) à la phrase qui clôt le texte.",
@@ -3203,9 +3203,9 @@
     "passageId": "PASS-TR-08",
     "prompt": "Selon le texte, qu’observe-t-on chez le rat qui dort après avoir exploré un labyrinthe ?",
     "choices": [
-      "Les neurones de l’hippocampe restent silencieux jusqu’au réveil.",
-      "Les neurones actifs pendant l’exploration se réactivent dans l’ordre inverse.",
-      "L’animal retrouve plus vite la sortie s’il est réveillé pendant la nuit.",
+      "Les neurones de l’hippocampe actifs le jour restent totalement silencieux jusqu’au réveil.",
+      "Les neurones actifs durant l’exploration se réactivent pendant la nuit dans l’ordre inverse.",
+      "L’animal retrouve plus vite la sortie du labyrinthe lorsqu’il est réveillé en pleine nuit.",
       "Les neurones actifs pendant l’exploration se réactivent dans le même ordre, mais en accéléré.",
       "Les neurones actifs pendant l’exploration se réactivent au même rythme que dans la journée."
     ],
@@ -3245,11 +3245,11 @@
     "passageId": "PASS-TR-08",
     "prompt": "Dans le troisième paragraphe, que signifie la comparaison du sommeil avec « un éditeur » plutôt qu’avec « un archiviste » ?",
     "choices": [
-      "Le sommeil sélectionne et réorganise les souvenirs au lieu de tout conserver tel quel.",
-      "Le sommeil conserve fidèlement l’intégralité des souvenirs de la journée.",
-      "Le sommeil fabrique des souvenirs d’événements qui n’ont jamais été vécus.",
-      "Le sommeil efface les souvenirs émotionnels pour protéger l’esprit.",
-      "Le sommeil range les souvenirs par ordre chronologique."
+      "Le sommeil sélectionne et réorganise nos souvenirs plutôt que de tout conserver.",
+      "Le sommeil conserve fidèlement l’ensemble des informations vécues durant la journée.",
+      "Le sommeil fabrique de nouveaux souvenirs d’événements qui n’ont jamais été vécus.",
+      "Le sommeil supprime avant tout les souvenirs émotionnels afin de reposer l’esprit.",
+      "Le sommeil classe simplement les souvenirs de la journée par ordre chronologique."
     ],
     "correctIndex": 0,
     "hint": "Cherche ce que fait un éditeur face à un manuscrit, puis les verbes que le texte place juste après la comparaison.",
@@ -3281,23 +3281,23 @@
     "passageId": "PASS-TR-08",
     "prompt": "Quel passage exprime une opinion de l’auteur plutôt qu’un résultat de recherche rapporté ?",
     "choices": [
-      "« Des volontaires qui apprennent une liste de mots ou une suite de gestes les restituent mieux après une nuit de sommeil »",
+      "« Des volontaires qui apprennent une liste de mots […] les restituent mieux après une nuit de sommeil »",
       "« Les rares effets mesurés en laboratoire restent modestes, fragiles, et concernent des tâches très simples. »",
-      "« Le sommeil lent profond semble jouer un rôle décisif pour les connaissances déclaratives »",
-      "« les phases dialoguent entre elles, et la répartition des rôles fait encore débat »",
+      "« Le tableau n’est cependant pas aussi net […] : les phases dialoguent entre elles, et la répartition des rôles fait encore débat. »",
+      "« les neurones de l’hippocampe, actifs lorsque l’animal explore un labyrinthe, se réactivent pendant son sommeil »",
       "« Le point le plus intéressant, à mon sens, tient moins à la quantité de souvenirs conservés qu’à leur tri. »"
     ],
     "correctIndex": 4,
     "hint": "Cherche la marque explicite d’un jugement personnel, et non une simple prudence scientifique.",
-    "explanation": "La formule « à mon sens » signale un jugement de l’auteur sur ce qui est le plus intéressant. Les autres passages rapportent des résultats ou l’état d’un débat scientifique. Le choix C est tentant à cause de « semble », mais cette prudence porte sur ce qu’établissent les chercheurs, pas sur une préférence de l’auteur.",
+    "explanation": "La formule « à mon sens » signale un jugement de l’auteur sur ce qui est le plus intéressant. Les autres passages rapportent des résultats expérimentaux ou l’état d’un débat scientifique. Le choix C est tentant à cause de la réserve sur les schémas de manuels, mais cette nuance décrit la complexité observée par les chercheurs, pas une préférence de l’auteur.",
     "shortMethod": "Une opinion se repère à une marque d’évaluation personnelle (« à mon sens », « il serait regrettable ») ; un verbe prudent comme « sembler » qualifie souvent un fait.",
     "passageEvidence": "« Le point le plus intéressant, à mon sens, tient moins à la quantité de souvenirs conservés qu’à leur tri. »",
     "traps": [
       {
         "choiceIndex": 2,
         "tag": "comprehension-nuance-inversee",
-        "label": "Prudence prise pour opinion",
-        "explanation": "Tu as confondu la prudence d’un résultat (« semble ») avec un jugement personnel : la phrase rapporte un constat des recherches."
+        "label": "Nuance scientifique prise pour opinion",
+        "explanation": "Tu as confondu une nuance sur l’état des connaissances avec un jugement personnel : la phrase rapporte que les phases dialoguent et font encore débat."
       },
       {
         "choiceIndex": 1,
@@ -3317,11 +3317,11 @@
     "passageId": "PASS-TR-08",
     "prompt": "D’après le texte, quelle situation favoriserait le plus la consolidation nocturne d’une leçon ?",
     "choices": [
-      "Écouter un enregistrement de la leçon pendant son sommeil.",
-      "Survoler la leçon sans lui accorder d’importance, pour laisser la nuit choisir ce qu’elle retient.",
+      "Écouter un enregistrement audio de la leçon pendant la nuit pour l’assimiler.",
+      "Survoler la leçon sans enjeu particulier pour laisser le cerveau trier librement.",
       "Apprendre la leçon le soir en sachant qu’il faudra s’en servir le lendemain.",
       "Relire la leçon au milieu de la nuit, lors d’un réveil, pour la réactiver.",
-      "Retarder l’heure du coucher pour relire la leçon une dernière fois."
+      "Retarder son heure de coucher pour relire la leçon une dernière fois tard le soir."
     ],
     "correctIndex": 2,
     "hint": "Le troisième paragraphe dit ce que la nuit privilégie ; le quatrième dit ce que valent les dispositifs nocturnes.",
@@ -3359,11 +3359,11 @@
     "passageId": "PASS-TR-09",
     "prompt": "Quelle est l’idée principale du texte ?",
     "choices": [
-      "L’achat d’occasion est devenu une pratique réservée aux milieux aisés.",
-      "Les plateformes de revente ont fait reculer l’achat de vêtements neufs.",
-      "Les ménages modestes sont les principaux bénéficiaires des plateformes de revente.",
-      "L’essor de la seconde main prouve que les consommateurs ont pris conscience de l’enjeu écologique.",
-      "L’essor de la seconde main, présenté comme écologique, peut aussi entretenir une consommation accélérée et un désir de distinction."
+      "L’achat d’occasion est désormais devenu une pratique culturelle réservée aux milieux les plus aisés.",
+      "Les plateformes de revente en ligne ont entraîné un recul net de l’achat de vêtements neufs.",
+      "Les ménages modestes demeurent les principaux bénéficiaires économiques de l’essor des plateformes de revente.",
+      "L’essor de la seconde main prouve que les consommateurs ont enfin pris conscience de l’enjeu écologique.",
+      "Présentée comme écologique, la seconde main peut aussi accélérer la consommation et nourrir la distinction sociale."
     ],
     "correctIndex": 4,
     "hint": "Le premier paragraphe expose un récit répandu ; regarde ce que les trois suivants en font.",
@@ -3402,10 +3402,10 @@
     "prompt": "Selon le texte, comment l’étudiante interrogée par des sociologues choisit-elle ses vêtements neufs ?",
     "choices": [
       "En fonction du prix qu’elle pourra en tirer en les revendant.",
-      "En fonction de leur solidité et de leur durée de vie.",
-      "En privilégiant les marques anciennes, plus faciles à reconnaître.",
+      "En fonction de leur solidité et de leur longue durée de vie.",
+      "En privilégiant les marques anciennes, jugées plus faciles à reconnaître.",
       "En comparant leur prix à celui des mêmes articles d’occasion.",
-      "En fonction de leur impact sur l’environnement."
+      "En fonction de leur impact écologique et de leur durabilité."
     ],
     "correctIndex": 0,
     "hint": "Relis la phrase du deuxième paragraphe qui compare l’achat à un placement.",
@@ -3443,10 +3443,10 @@
     "passageId": "PASS-TR-09",
     "prompt": "Quel rôle joue l’exemple de l’étudiante dans le deuxième paragraphe ?",
     "choices": [
-      "Il prouve que les jeunes achètent moins de vêtements qu’autrefois.",
+      "Il prouve que les jeunes générations achètent moins de vêtements neufs qu’autrefois.",
       "Il montre que la seconde main reste d’abord une réponse à la gêne financière.",
       "Il illustre l’idée que la possibilité de revendre transforme la manière d’acheter du neuf.",
-      "Il sert à réfuter les enquêtes de terrain évoquées au début du paragraphe.",
+      "Il sert à réfuter les enquêtes sociologiques évoquées au début du paragraphe.",
       "Il introduit le mécanisme de distinction sociale développé dans le paragraphe suivant."
     ],
     "correctIndex": 2,
@@ -3485,11 +3485,11 @@
     "passageId": "PASS-TR-09",
     "prompt": "Quelle position l’auteur adopte-t-il à l’égard de la seconde main ?",
     "choices": [
-      "Il la condamne comme une mode hypocrite qu’il faudrait décourager.",
-      "Il lui reconnaît des mérites réels, tout en doutant qu’elle suffise à changer le rapport aux objets.",
-      "Il la défend sans réserve comme la réponse au gaspillage textile.",
-      "Il reste neutre et se borne à exposer les chiffres des plateformes.",
-      "Il juge la question purement économique et sans portée sociale."
+      "Il la condamne sans nuance comme une mode hypocrite qu’il faudrait décourager.",
+      "Il lui reconnaît des mérites, tout en doutant qu’elle transforme le rapport aux objets.",
+      "Il la défend sans réserve comme la solution décisive face au gaspillage textile.",
+      "Il reste neutre et se contente de rapporter les chiffres des plateformes européennes.",
+      "Il réduit ce phénomène à un enjeu purement économique, sans réelle portée sociale."
     ],
     "correctIndex": 1,
     "hint": "Le dernier paragraphe contient à la fois une concession et une réserve : garde les deux.",
@@ -3527,11 +3527,11 @@
     "passageId": "PASS-TR-09",
     "prompt": "Que permet de déduire le troisième paragraphe ?",
     "choices": [
-      "Les milieux aisés ont inventé la seconde main pour se distinguer des autres.",
+      "Les milieux aisés ont inventé le marché de la seconde main pour se distinguer socialement.",
       "Les ménages modestes ont cessé d’acheter d’occasion depuis que la pratique est à la mode.",
-      "Une pratique née de la nécessité ne peut pas devenir un signe de goût.",
-      "Le prestige lié à la seconde main repose en partie sur des savoir-faire que tous ne maîtrisent pas également.",
-      "La seconde main efface les hiérarchies sociales puisque chacun peut y acheter."
+      "Une pratique née de la nécessité économique ne peut jamais devenir un signe de goût.",
+      "Le prestige de la seconde main repose sur des savoir-faire inégalement maîtrisés par les acheteurs.",
+      "La seconde main efface les hiérarchies sociales puisque chaque acheteur peut y accéder librement."
     ],
     "correctIndex": 3,
     "hint": "Le paragraphe parle de « compétences » et de « hiérarchies » : demande-toi ce que cela implique entre les acheteurs.",
@@ -3569,10 +3569,10 @@
     "passageId": "PASS-TR-10",
     "prompt": "Quelle proposition résume le mieux la thèse de l’auteur ?",
     "choices": [
-      "La gratuité des musées est une mesure inutile qu’il faudrait abandonner.",
-      "La gratuité a permis aux musées britanniques de conquérir tous les publics.",
-      "La gratuité attire surtout des visiteurs déjà acquis : pour élargir le public, elle doit s’accompagner de médiation.",
-      "Les touristes sont responsables des files d’attente devant les musées le dimanche.",
+      "La gratuité des musées demeure une mesure inefficace à laquelle les pouvoirs publics devraient renoncer.",
+      "La suppression du droit d’entrée a permis aux musées britanniques de conquérir tous les publics.",
+      "La gratuité attire surtout des habitués et doit s’accompagner de médiation pour élargir réellement le public.",
+      "Les touristes créent l’essentiel des files d’attente devant les musées parisiens lors du dimanche gratuit.",
       "Les petits musées de province accueillent mieux les visiteurs que les grandes institutions parisiennes."
     ],
     "correctIndex": 2,
@@ -3611,11 +3611,11 @@
     "passageId": "PASS-TR-10",
     "prompt": "Quel passage relève d’un jugement de l’auteur plutôt que d’un fait rapporté ?",
     "choices": [
-      "« leur fréquentation a fortement augmenté en quelques années »",
-      "« le dimanche gratuit mensuel attire régulièrement des files d’attente devant les institutions parisiennes »",
-      "« Une large part des visiteurs supplémentaires sont des habitués qui viennent plus souvent »",
+      "« plusieurs grands musées britanniques ont cessé de faire payer l’accès […], leur fréquentation a fortement augmenté »",
+      "« En France, le dimanche gratuit mensuel attire régulièrement des files d’attente devant les institutions parisiennes. »",
+      "« Une large part des visiteurs supplémentaires sont des habitués qui viennent plus souvent, ou des touristes »",
       "« Il est en tout cas temps de cesser de juger les politiques culturelles au seul nombre d’entrées. »",
-      "« a vu venir un public qu’aucune réduction tarifaire n’avait attiré »"
+      "« Un petit musée de province […] a vu venir un public qu’aucune réduction tarifaire n’avait attiré. »"
     ],
     "correctIndex": 3,
     "hint": "Cherche le passage qui dit ce qu’il faudrait faire, et non ce qui a été observé.",
@@ -3647,11 +3647,11 @@
     "passageId": "PASS-TR-10",
     "prompt": "Quel rôle joue l’exemple du petit musée de province dans le troisième paragraphe ?",
     "choices": [
-      "Il montre concrètement le type d’action qui peut attirer un public nouveau, sans prétendre valoir pour tous les cas.",
-      "Il démontre que la gratuité échoue dans les petites villes.",
-      "Il prouve de manière définitive que la médiation suffit à démocratiser la culture.",
+      "Il montre concrètement comment attirer un public nouveau, sans prétendre valoir dans tous les cas.",
+      "Il démontre que la gratuité complète des musées échoue toujours dans les petites villes.",
+      "Il prouve de manière définitive que la médiation culturelle suffit à démocratiser les musées.",
       "Il oppose les musées de province, ouverts à tous, aux musées parisiens, réservés aux habitués.",
-      "Il illustre le succès des réductions tarifaires auprès des associations de quartier."
+      "Il illustre le succès des réductions tarifaires menées avec l’aide des associations de quartier."
     ],
     "correctIndex": 0,
     "hint": "Lis la phrase que l’auteur ajoute juste après l’exemple : elle en fixe la portée.",
@@ -3689,23 +3689,23 @@
     "passageId": "PASS-TR-10",
     "prompt": "Dans le dernier paragraphe, que veut dire l’auteur par « Un compteur qui s’affole un dimanche ne dit rien de ceux qui ne sont jamais venus » ?",
     "choices": [
-      "Les appareils de comptage des visiteurs se dérèglent les jours de forte affluence.",
-      "L’affluence du dimanche dissuade les nouveaux visiteurs de revenir.",
-      "Les musées devraient fermer le dimanche pour accueillir d’autres publics en semaine.",
-      "Les chiffres de fréquentation sont trop faibles pour juger une politique culturelle.",
-      "Une hausse du nombre d’entrées n’indique pas si des publics éloignés des musées ont commencé à venir."
+      "Les chiffres relevés un dimanche gratuit ne reflètent pas l’affluence habituelle des musées.",
+      "La forte affluence du dimanche gratuit dissuade les nouveaux visiteurs de revenir au musée.",
+      "Les musées devraient fermer le dimanche afin d’accueillir d’autres publics durant la semaine.",
+      "Le volume des entrées reste trop faible pour permettre de juger une politique culturelle.",
+      "Une hausse des entrées n’indique pas si les publics éloignés fréquentent enfin le musée."
     ],
     "correctIndex": 4,
     "hint": "Relie la phrase à celle qui la suit, sur le « volume » et la « composition » de la foule.",
-    "explanation": "Un compteur mesure un volume ; il ne dit pas qui sont les visiteurs, ni si ceux qui ne venaient pas sont enfin venus. La phrase suivante le confirme : la démocratisation se mesure « à sa composition ». Le choix B est tentant, mais l’auteur ne dit nulle part que la foule décourage les nouveaux venus ; le choix A prend le verbe « s’affoler » au sens propre.",
+    "explanation": "Un compteur mesure un volume ; il ne dit pas qui sont les visiteurs, ni si ceux qui ne venaient pas sont enfin venus. La phrase suivante le confirme : la démocratisation se mesure « à sa composition ». Le choix B invente un effet dissuasif de la foule, et le choix A déplace la critique vers la représentativité du dimanche plutôt que vers la composition du public.",
     "shortMethod": "Une formule imagée s’éclaire par la phrase voisine qui la reformule de façon abstraite.",
     "passageEvidence": "« La démocratisation culturelle se mesure moins au volume de la foule qu’à sa composition »",
     "traps": [
       {
         "choiceIndex": 0,
         "tag": "comprehension-hors-texte",
-        "label": "Lecture littérale",
-        "explanation": "Tu as lu « s’affole » au sens technique : l’image désigne un chiffre qui grimpe, pas une panne."
+        "label": "Critique déplacée",
+        "explanation": "L’auteur ne critique pas un biais de mesure lié au dimanche : il souligne qu’un volume d’entrées ne renseigne pas sur l’identité des visiteurs."
       },
       {
         "choiceIndex": 1,
@@ -3731,11 +3731,11 @@
     "passageId": "PASS-TR-10",
     "prompt": "Comment qualifier l’attitude de l’auteur envers la gratuité des musées ?",
     "choices": [
-      "Hostile : il y voit un gaspillage d’argent public.",
+      "Hostile : il la juge coûteuse et y voit un gaspillage d’argent public.",
       "Favorable mais réservée : il la juge utile, sans la croire suffisante.",
       "Enthousiaste : il la considère comme la clé de la démocratisation culturelle.",
-      "Indifférente : il estime que le prix ne compte pour personne.",
-      "Moqueuse : il prête à ses partisans le seul souci de gonfler les statistiques."
+      "Indifférente : il estime que le tarif d’entrée ne compte pour aucun public.",
+      "Ironique : il prête à ses partisans le souci de gonfler les statistiques."
     ],
     "correctIndex": 1,
     "hint": "Le troisième paragraphe s’ouvre sur une défense de la gratuité, puis pose une condition.",
@@ -3773,10 +3773,10 @@
     "passageId": "PASS-TR-11",
     "prompt": "Quelle est la thèse défendue par l’auteur ?",
     "choices": [
-      "Les indicateurs de performance devraient être supprimés des entreprises.",
-      "Les salariés manipulent les indicateurs pour tromper leur direction.",
-      "Les services clients sont les plus exposés aux dérives des tableaux de bord.",
-      "Les indicateurs restent utiles à condition d’ouvrir la discussion au lieu de devenir un but en soi.",
+      "Les indicateurs de performance nuisent à la qualité et devraient être supprimés des entreprises.",
+      "Les salariés finissent par manipuler les chiffres des tableaux de bord pour tromper leur direction.",
+      "Les services clients demeurent le secteur le plus exposé aux dérives des tableaux de bord.",
+      "Les indicateurs restent utiles s’ils nourrissent le débat au lieu de devenir un objectif.",
       "Les décisions prises à l’intuition sont plus justes que celles fondées sur des chiffres."
     ],
     "correctIndex": 3,
@@ -3815,10 +3815,10 @@
     "passageId": "PASS-TR-11",
     "prompt": "Selon le texte, que se passe-t-il dans un service client évalué sur la durée de ses appels ?",
     "choices": [
-      "Les conseillers allongent les conversations pour mieux résoudre les problèmes.",
-      "Le nombre d’appels diminue parce que les clients sont satisfaits.",
-      "Les conseillers falsifient la durée enregistrée de leurs appels.",
-      "La direction supprime l’indicateur après avoir constaté une baisse de qualité.",
+      "Les conseillers allongent les conversations pour mieux résoudre les problèmes des clients.",
+      "Le nombre d’appels diminue parce que les clients sont plus rapidement satisfaits.",
+      "Les conseillers falsifient la durée enregistrée des appels pour atteindre leurs objectifs.",
+      "La direction supprime aussitôt l’indicateur après avoir constaté une baisse de qualité.",
       "Les conversations raccourcissent, mais les clients rappellent et le nombre d’appels augmente."
     ],
     "correctIndex": 4,
@@ -3857,11 +3857,11 @@
     "passageId": "PASS-TR-11",
     "prompt": "Quel rôle joue le troisième paragraphe dans l’argumentation ?",
     "choices": [
-      "Il propose une solution aux dérives décrites dans le paragraphe précédent.",
-      "Il élargit la critique en montrant que les indicateurs font négliger des tâches utiles qui ne sont pas mesurées.",
-      "Il donne un second exemple de chiffre qui s’améliore pendant que la qualité du travail se dégrade.",
-      "Il rappelle les avantages des tableaux de bord exposés au début du texte.",
-      "Il reproche aux salariés consciencieux de négliger leurs objectifs chiffrés."
+      "Il propose une première solution aux dérives de mesure décrites dans le paragraphe précédent.",
+      "Il élargit la critique en montrant que les indicateurs font négliger des tâches non mesurées.",
+      "Il donne un autre exemple d’indicateur qui s’améliore alors que la qualité se dégrade.",
+      "Il rappelle les principaux avantages des tableaux de bord exposés au début du texte.",
+      "Il reproche aux salariés les plus consciencieux de délaisser les objectifs de leur tableau."
     ],
     "correctIndex": 1,
     "hint": "Compare ce dont parle le deuxième paragraphe (ce qui est mesuré) et ce dont parle le troisième.",
@@ -3899,11 +3899,11 @@
     "passageId": "PASS-TR-11",
     "prompt": "Quelle attitude l’auteur adopte-t-il face à l’idée de renoncer aux indicateurs ?",
     "choices": [
-      "Il s’y rallie, car les chiffres finissent toujours par se retourner contre ceux qui les utilisent.",
-      "Il l’accepte pour les seules tâches de coopération entre collègues.",
+      "Il s’y rallie, car les chiffres se retournent toujours contre leurs utilisateurs.",
+      "Il l’accepte pour les seules tâches de coopération et d’entraide entre collègues.",
       "Il l’écarte, en jugeant qu’une organisation privée de chiffres manquerait de repères.",
-      "Il la juge prématurée et attend les conclusions des économistes.",
-      "Il refuse de se prononcer et laisse chaque entreprise décider."
+      "Il la juge prématurée et préfère attendre de nouvelles conclusions des économistes.",
+      "Il refuse de se prononcer clairement et laisse chaque entreprise en décider."
     ],
     "correctIndex": 2,
     "hint": "La question est posée telle quelle au début du dernier paragraphe : lis la réponse qui suit.",
@@ -3935,11 +3935,11 @@
     "passageId": "PASS-TR-11",
     "prompt": "Que peut-on déduire du texte au sujet d’un salarié qui consacre beaucoup de temps à former les nouveaux arrivants ?",
     "choices": [
-      "Son évaluation risque de sous-estimer sa contribution réelle au collectif.",
-      "Il sera mieux évalué, puisque la transmission du savoir-faire figure parmi les indicateurs clés.",
-      "Il manque de conscience professionnelle en délaissant ses objectifs.",
+      "Son bilan annuel risque de sous-estimer sa contribution réelle au collectif.",
+      "Il sera mieux noté, la transmission du savoir-faire étant un indicateur clé.",
+      "Il manque de conscience professionnelle en délaissant ses propres objectifs chiffrés.",
       "Ses résultats chiffrés seront nécessairement inférieurs à ceux de tous ses collègues.",
-      "Son entreprise finira par mesurer précisément ce temps de formation."
+      "Son entreprise finira par mesurer avec exactitude ce temps consacré aux nouveaux."
     ],
     "correctIndex": 0,
     "hint": "Retrouve où le texte range la formation des nouveaux arrivants, puis ce qu’il dit des salariés qui s’y consacrent.",
@@ -3977,11 +3977,11 @@
     "passageId": "PASS-TR-36",
     "prompt": "Quelle proposition résume le mieux l’idée centrale du texte ?",
     "choices": [
-      "Le péage urbain est une mesure économiquement inefficace qui échoue à réduire le trafic automobile.",
-      "L’efficacité économique du péage urbain ne suffit pas à le faire accepter sans alternatives de transport et redistribution claire des recettes.",
+      "Le péage urbain reste une mesure économiquement inefficace qui échoue à réduire durablement le trafic automobile.",
+      "L’efficacité du péage urbain ne suffit pas sans alternatives de transport préalables et affectation claire des recettes.",
       "Le référendum organisé à Stockholm prouve que les automobilistes finissent toujours par approuver les taxes urbaines.",
       "Les ménages modestes de grande couronne sont les principaux bénéficiaires du péage urbain grâce au gain de temps.",
-      "Seules les capitales d’Europe du Nord disposent des infrastructures nécessaires pour installer un péage urbain."
+      "Seules les capitales d’Europe du Nord disposent des infrastructures nécessaires pour réussir un péage urbain durable."
     ],
     "correctIndex": 1,
     "hint": "Relie le paradoxe posé au premier paragraphe à la condition formulée dans le dernier.",
@@ -4020,10 +4020,10 @@
     "prompt": "Selon le texte, quel a été l’effet immédiat de l’essai du péage urbain à Stockholm en 2006 ?",
     "choices": [
       "Près de 70 % des habitants ont immédiatement approuvé le dispositif dès sa mise en service.",
-      "La desserte ferroviaire de la grande couronne a été doublée en sept mois.",
-      "Les recettes fiscales ont été intégralement reversées aux ménages modestes sous forme d’aide directe.",
-      "La circulation automobile a diminué d’environ 20 % dès les premières semaines.",
-      "Le trafic des bus et des livreurs a reculé dans les mêmes proportions que celui des voitures particulières."
+      "La desserte ferroviaire de la grande couronne suédoise a été doublée dès les premiers mois.",
+      "Les recettes perçues ont été directement reversées aux ménages modestes sous forme d’aide.",
+      "La circulation automobile dans la ville a diminué d’environ 20 % dès les premières semaines.",
+      "La circulation des bus et des livreurs a reculé autant que celle des voitures particulières."
     ],
     "correctIndex": 3,
     "hint": "Relis les chiffres donnés dans le deuxième paragraphe consacré à Stockholm.",
@@ -4057,9 +4057,9 @@
     "choices": [
       "Montrer qu’une mesure d’abord impopulaire peut devenir majoritaire une fois ses bénéfices constatés concrètement.",
       "Prouver que le péage urbain ne pose aucun problème d’équité sociale lorsqu’il est voté par référendum.",
-      "Démontrer que le recours au référendum préalable est indispensable avant toute expérimentation routière.",
-      "Illustrer l’échec des projets de péage urbain dans les grandes métropoles européennes.",
-      "Établir que la réduction de la pollution compte davantage que le gain de temps pour les électeurs."
+      "Démontrer que le recours à un référendum préalable est indispensable avant toute expérimentation routière.",
+      "Illustrer l’échec répété des projets de péage urbain dans la plupart des métropoles européennes.",
+      "Établir que l’amélioration de l’air compte davantage que les gains de temps pour les électeurs."
     ],
     "correctIndex": 0,
     "hint": "Lis la dernière phrase du deuxième paragraphe : elle résume la leçon tirée de cet exemple.",
@@ -4092,10 +4092,10 @@
     "prompt": "Parmi ces extraits, lequel traduit une prise de position personnelle de l’auteur plutôt qu’un constat factuel ou un argument général ?",
     "choices": [
       "« Pour les économistes des transports, le péage urbain fait figure de solution presque évidente. »",
-      "« près de 70 % des habitants s’y déclaraient hostiles avant la mise en service »",
-      "« Soumis à référendum sept mois plus tard, le dispositif a finalement été approuvé par une courte majorité des électeurs de la ville. »",
-      "« seules quelques métropoles européennes ont franchi le pas, tandis que de nombreux projets ont été abandonnés face à la contestation »",
-      "« une telle mesure ne devient politiquement défendable que si les investissements dans les transports en commun la précèdent et si les sommes perçues y sont intégralement affectées »"
+      "« Le trafic automobile a reculé d’environ 20 % dès les premières semaines, les temps de parcours se sont raccourcis »",
+      "« Soumis à référendum sept mois plus tard, le dispositif a finalement été approuvé par une courte majorité »",
+      "« seules quelques métropoles européennes ont franchi le pas, tandis que de nombreux projets ont été abandonnés »",
+      "« une telle mesure ne devient politiquement défendable que si les investissements dans les transports en commun la précèdent »"
     ],
     "correctIndex": 4,
     "hint": "Repère l’énoncé introduit par une marque explicite d’engagement personnel dans le dernier paragraphe.",
@@ -4121,11 +4121,11 @@
     "passageId": "PASS-TR-36",
     "prompt": "Que peut-on déduire du texte au sujet d’une métropole qui instaurerait un péage urbain tout en versant ses recettes au budget général sans renforcer ses lignes de banlieue ?",
     "choices": [
-      "Le trafic automobile resterait inchangé aux heures de pointe.",
-      "Les cadres résidant près du centre seraient proportionnellement plus pénalisés que les habitants de grande couronne.",
+      "Le trafic automobile resterait totalement inchangé aux heures de pointe dans les quartiers centraux.",
+      "Les cadres du centre seraient proportionnellement plus pénalisés que les habitants de grande couronne.",
       "La mesure risquerait fortement d’être perçue comme une taxe punitive et de susciter une vive opposition.",
-      "Un référendum organisé sept mois plus tard garantirait néanmoins son adoption.",
-      "Les bus et les livreurs perdraient du temps en raison du dispositif tarifaire."
+      "Un référendum organisé sept mois après l’essai garantirait néanmoins son adoption par les électeurs.",
+      "Les bus et les livreurs perdraient un temps de parcours précieux à cause de ce dispositif."
     ],
     "correctIndex": 2,
     "hint": "Applique les conditions énoncées dans les deux derniers paragraphes à ce scénario précis.",
@@ -4157,11 +4157,11 @@
     "passageId": "PASS-TR-37",
     "prompt": "Quelle proposition synthétise le mieux la thèse du texte ?",
     "choices": [
-      "L’élevage intensif est la cause unique de l’apparition des bactéries multirésistantes.",
-      "La recherche biologique sur les antibiotiques est devenue techniquement impossible face aux mutations bactériennes.",
-      "La pénurie de nouveaux antibiotiques tient autant à un modèle économique inadapté qu’à l’évolution des bactéries, ce qui appelle un nouveau mode de financement.",
+      "L’usage massif d’antibiotiques dans l’élevage intensif constitue la cause unique de l’essor des bactéries multirésistantes.",
+      "La recherche biologique sur les nouveaux antibiotiques est devenue techniquement impossible face aux mutations des bactéries.",
+      "La pénurie d’antibiotiques tient autant à un modèle économique inadapté qu’aux bactéries, appelant un nouveau financement.",
       "Les jeunes entreprises de biotechnologie devraient remplacer les grands laboratoires pour produire des antibiotiques bon marché.",
-      "Le Royaume-Uni a résolu définitivement la crise de l’antibiorésistance grâce à ses hôpitaux publics."
+      "Le Royaume-Uni a déjà résolu définitivement la crise de l’antibiorésistance grâce au financement de ses hôpitaux."
     ],
     "correctIndex": 2,
     "hint": "Repère les deux causes annoncées dès le premier paragraphe et la piste de sortie présentée à la fin.",
@@ -4194,10 +4194,10 @@
     "prompt": "Dans le quatrième paragraphe, que désigne précisément l’expression « mécanisme de découplage » ?",
     "choices": [
       "Le fait de rémunérer un laboratoire indépendamment du volume de doses d’antibiotiques vendues.",
-      "La séparation administrative entre médecine humaine et médecine vétérinaire.",
+      "La séparation administrative entre les usages en médecine humaine et ceux en élevage.",
       "L’interdiction faite aux grands groupes pharmaceutiques de mener des recherches en oncologie.",
-      "La rupture entre la durée d’un brevet et le montant investi dans les essais cliniques.",
-      "Le retrait automatique d’un antibiotique dès l’apparition d’une mutation bactérienne."
+      "La rupture entre la durée du brevet accordé et les sommes investies en essais cliniques.",
+      "Le retrait automatique d’un antibiotique dès l’apparition de la moindre mutation bactérienne."
     ],
     "correctIndex": 0,
     "hint": "Lis la phrase qui suit immédiatement l’expression : elle en donne l’illustration concrète.",
@@ -4229,11 +4229,11 @@
     "passageId": "PASS-TR-37",
     "prompt": "Pourquoi l’auteur mentionne-t-il la faillite de certaines jeunes entreprises de biotechnologie au troisième paragraphe ?",
     "choices": [
-      "Pour montrer que les autorisations de mise sur le marché sont devenues trop difficiles à obtenir.",
+      "Pour montrer que les autorisations de mise sur le marché restent trop difficiles à obtenir.",
       "Pour critiquer la mauvaise gestion financière des petites structures par rapport aux grands groupes.",
       "Pour démontrer que les nouveaux antibiotiques mis au point récemment étaient cliniquement inefficaces.",
-      "Pour expliquer pourquoi les maladies chroniques attirent davantage de chercheurs académiques.",
-      "Pour illustrer concrètement qu’un nouvel antibiotique autorisé ne parvient pas à être rentable dans le modèle actuel."
+      "Pour expliquer pourquoi la recherche sur les maladies chroniques attire davantage de chercheurs publics.",
+      "Pour illustrer qu’un nouvel antibiotique autorisé reste non rentable dans le modèle économique actuel."
     ],
     "correctIndex": 4,
     "hint": "Relie ce fait à la phrase d’ouverture du troisième paragraphe (« Les conséquences de ce paradoxe sont déjà visibles »).",
@@ -4265,9 +4265,9 @@
     "passageId": "PASS-TR-37",
     "prompt": "Quelle est la posture de l’auteur à l’égard de l’explication biologique habituelle de l’antibiorésistance ?",
     "choices": [
-      "Il la rejette catégoriquement comme une erreur scientifique.",
-      "Il en reconnaît la justesse tout en soulignant qu’elle omet un facteur économique déterminant.",
-      "Il estime qu’elle ne concerne plus que l’élevage et non la médecine humaine.",
+      "Il la rejette catégoriquement en la présentant comme une erreur d’analyse scientifique.",
+      "Il en reconnaît la justesse, mais souligne qu’elle omet un facteur économique majeur.",
+      "Il estime qu’elle ne concerne désormais plus que l’élevage et non la médecine humaine.",
       "Il la juge suffisante pour orienter à elle seule les politiques publiques de santé.",
       "Il ironise sur les médecins qui limitent la prescription des nouveaux antibiotiques."
     ],
@@ -4301,11 +4301,11 @@
     "passageId": "PASS-TR-37",
     "prompt": "Selon la logique du texte, pourquoi l’auteur compare-t-il le forfait annuel britannique à une « assurance incendie » ?",
     "choices": [
-      "Parce que ce financement est pris en charge par des compagnies d’assurances privées plutôt que par les États.",
-      "Parce que le coût d’un antibiotique augmente automatiquement après chaque épisode épidémique.",
-      "Parce que seuls les hôpitaux victimes d’une infection nosocomiale doivent verser ce forfait.",
-      "Parce qu’on finance la disponibilité permanente d’une protection utile tout en souhaitant l’utiliser le moins souvent possible.",
-      "Parce que le brevet d’un antibiotique expire aussi vite qu’un contrat d’assurance annuel."
+      "Parce que ce mécanisme est financé par des compagnies d’assurances privées plutôt que par l’État.",
+      "Parce que le prix d’un nouvel antibiotique augmente automatiquement après chaque grand épisode épidémique.",
+      "Parce que seuls les hôpitaux frappés par une infection grave doivent verser ce forfait annuel.",
+      "Parce qu’on paie pour disposer d’une protection utile en espérant y recourir le moins possible.",
+      "Parce que le brevet d’un nouvel antibiotique expire aussi vite qu’un contrat d’assurance annuel."
     ],
     "correctIndex": 3,
     "hint": "Relie l’image de l’assurance incendie au paradoxe décrit au deuxième paragraphe sur l’usage restreint des nouveaux antibiotiques.",
@@ -4413,7 +4413,7 @@
       "La lecture silencieuse a favorisé l’examen critique et l’expression de pensées hétérodoxes.",
       "Les manuscrits de l’Antiquité gréco-romaine enchaînaient les lettres sans espace entre les mots.",
       "La séparation des mots s’est imposée dans les universités médiévales à partir du XIIe siècle.",
-      "La forme matérielle d’un texte n’est jamais un simple emballage neutre."
+      "La forme matérielle d’un texte n’est jamais un simple emballage neutre pour la pensée."
     ],
     "correctIndex": 1,
     "hint": "Cherche l’affirmation introduite par « Certains historiens soulignent aussi que… ».",
@@ -4442,8 +4442,8 @@
       "Déterministe : l’apparition des espaces blancs explique à elle seule la naissance de l’esprit critique moderne.",
       "Sceptique : l’espacement des mots n’a eu aucun effet réel sur la manière de lire ni de penser.",
       "Nostalgique : il regrette la disparition de la lecture collective à voix haute de l’Antiquité.",
-      "Polémique : il reproche aux universités médiévales d’avoir monopolisé une invention monastique.",
-      "Mesurée : il refuse d’en faire une cause unique, tout en défendant que la mise en forme matérielle influence la pensée."
+      "Polémique : il reproche aux universités du Moyen Âge d’avoir accaparé une invention des moines.",
+      "Mesurée : il refuse d’y voir une cause unique, tout en soulignant que la forme oriente la pensée."
     ],
     "correctIndex": 4,
     "hint": "Observe le double mouvement du dernier paragraphe : « Il serait toutefois excessif… Il me semble néanmoins… ».",
@@ -4475,11 +4475,11 @@
     "passageId": "PASS-TR-38",
     "prompt": "Que permet de déduire l’anecdote de saint Augustin observant l’évêque Ambroise au premier paragraphe ?",
     "choices": [
-      "Saint Augustin ne savait pas lire le latin sans l’aide d’un lecteur public.",
+      "Saint Augustin ne parvenait guère à déchiffrer le latin sans l’aide d’un lecteur public.",
       "Les manuscrits utilisés par l’évêque Ambroise comportaient déjà des espaces entre les mots.",
-      "Dans l’Antiquité tardive, lire sans prononcer les mots paraissait encore inhabituel même à un lettré.",
-      "L’Église antique interdisait officiellement la lecture silencieuse dans les bibliothèques.",
-      "La scriptio continua empêchait totalement toute forme de lecture silencieuse."
+      "Dans l’Antiquité tardive, lire en silence paraissait encore inhabituel même à un lettré.",
+      "L’Église antique interdisait alors la lecture silencieuse dans la plupart de ses bibliothèques.",
+      "La scriptio continua empêchait totalement toute forme de lecture silencieuse dans l’Antiquité."
     ],
     "correctIndex": 2,
     "hint": "Demande-toi pourquoi la réaction d’un auteur aussi savant que saint Augustin est citée comme preuve.",
@@ -4511,11 +4511,11 @@
     "passageId": "PASS-TR-39",
     "prompt": "Quelle proposition exprime le mieux l’idée principale du texte ?",
     "choices": [
-      "Les villes contemporaines doivent reconstruire leurs quartiers d’habitation sur le modèle exact des médinas anciennes.",
-      "La climatisation électrique doit être interdite dans toutes les métropoles exposées aux canicules.",
+      "Les villes contemporaines doivent rebâtir leurs quartiers sur le modèle exact des anciennes médinas des régions chaudes.",
+      "La climatisation électrique doit être totalement interdite dans l’ensemble des métropoles exposées aux fortes canicules.",
       "Les savoir-faire anciens des régions arides ne présentent plus aucun intérêt face au béton et au bitume.",
       "Les tours à vent iraniennes sont le dispositif passif le plus efficace pour rafraîchir les immeubles de grande hauteur.",
-      "L’architecture vernaculaire ne peut être copiée telle quelle aujourd’hui, mais sa démarche d’adaptation au climat reste précieuse pour limiter le recours à la climatisation."
+      "Sans être copiée telle quelle, l’architecture vernaculaire offre une méthode précieuse pour limiter la climatisation urbaine."
     ],
     "correctIndex": 4,
     "hint": "Associe le constat du troisième paragraphe (les obstacles à la copie) et la proposition du dernier paragraphe (la méthode à retenir).",
@@ -4547,9 +4547,9 @@
     "passageId": "PASS-TR-39",
     "prompt": "Selon le texte, quel mécanisme permet aux murs épais en terre crue de réguler la température intérieure ?",
     "choices": [
-      "Ils réfléchissent intégralement le rayonnement solaire grâce à leur couleur sombre.",
-      "Ils captent les brises en altitude pour les diriger vers les pièces basses.",
-      "Ils stockent la chaleur le jour et la libèrent la nuit, où une ventilation traversante l’évacue.",
+      "Ils réfléchissent le rayonnement solaire direct grâce à un enduit clair posé en façade.",
+      "Ils captent les brises en altitude pour les diriger vers les pièces les plus basses.",
+      "Ils stockent la chaleur le jour et la libèrent la nuit par ventilation traversante.",
       "Ils produisent de la fraîcheur par évaporation continue de l’eau contenue dans la terre.",
       "Ils bloquent totalement la chaleur extérieure même lorsque les nuits restent très chaudes."
     ],
@@ -4583,9 +4583,9 @@
     "passageId": "PASS-TR-39",
     "prompt": "Quel rôle joue la mention du bitume et du béton au troisième paragraphe ?",
     "choices": [
-      "Montrer que ces matériaux sont plus durables que la terre crue dans les régions arides.",
-      "Expliquer pourquoi la fraîcheur nocturne indispensable au déchargement des murs massifs fait souvent défaut dans les métropoles modernes.",
-      "Illustrer les matériaux modernes que l’auteur recommande de combiner avec l’architecture vernaculaire.",
+      "Montrer que ces matériaux industriels sont plus durables que la terre crue dans les régions arides.",
+      "Expliquer pourquoi la fraîcheur nocturne nécessaire au déchargement des murs manque dans les métropoles.",
+      "Illustrer les matériaux modernes que l’auteur conseille de combiner avec des principes vernaculaires.",
       "Démontrer que les normes acoustiques interdisent désormais l’usage de la pierre et de la chaux.",
       "Comparer le coût de construction des immeubles collectifs contemporains avec celui des maisons à patio."
     ],
@@ -4621,9 +4621,9 @@
     "choices": [
       "Des aménagements architecturaux qui régulent la température sans recourir à une énergie mécanique.",
       "Des équipements électriques mis en veille pendant les heures les plus chaudes de la journée.",
-      "Des constructions anciennes abandonnées qui ne sont plus habitées aujourd’hui.",
-      "Des règles d’urbanisme imposées aux habitants sans consultation préalable.",
-      "Des systèmes de climatisation qui rejettent de la chaleur dans la rue."
+      "Des ouvrages traditionnels restés inactifs qui ne régulent plus le climat des logements actuels.",
+      "Des règles d’urbanisme imposées d’office aux habitants sans leur participation ni leur accord.",
+      "Des systèmes de climatisation mécanique qui rejettent directement de la chaleur dans la rue."
     ],
     "correctIndex": 0,
     "hint": "Lis la fin de la phrase où figure l’expression : elle définit « passifs » par contraste avec un autre mode de fonctionnement.",
@@ -4655,10 +4655,10 @@
     "passageId": "PASS-TR-39",
     "prompt": "Quelle attitude l’auteur adopte-t-il face à la climatisation électrique dans l’ensemble du texte ?",
     "choices": [
-      "Il la défend comme la seule solution réaliste dans les métropoles denses modernes.",
-      "Il en dénonce les effets sans jamais reconnaître qu’elle puisse rester utile dans certains cas.",
-      "Il l’ignore afin de se concentrer uniquement sur l’histoire des architectures anciennes.",
-      "Il souligne son effet pervers sur la chaleur urbaine et appelle à réduire notre dépendance à son égard, sans exclure tout recours aux équipements mécaniques.",
+      "Il la défend comme la seule réponse réaliste pour rafraîchir les métropoles denses modernes.",
+      "Il en dénonce les effets sans jamais admettre qu’elle puisse rester utile dans certains cas.",
+      "Il la critique uniquement pour les pics de demande énergétique, sans évoquer la chaleur urbaine.",
+      "Il dénonce son effet sur la chaleur urbaine et veut en réduire l’usage, sans l’exclure totalement.",
       "Il estime qu’elle suffit à compenser l’absence de fraîcheur nocturne due au bitume et au béton."
     ],
     "correctIndex": 3,
@@ -4678,6 +4678,54 @@
         "tag": "comprehension-nuance-inversee",
         "label": "Position de l’auteur inversée",
         "explanation": "L’auteur cherche au contraire à limiter le recours à la climatisation en raison de son impact sur l’îlot de chaleur urbain."
+      }
+    ]
+  },
+  {
+    "id": "TR-COMP-161",
+    "pool": "training",
+    "subtest": "comprehension",
+    "skillId": "comp-reperage",
+    "family": "comp-reperage-detail",
+    "difficulty": 3,
+    "passageId": "PASS-TR-40",
+    "prompt": "Selon l’auteur, dans quelle condition la concentration bancaire cesse-t-elle d’exercer pleinement son effet stabilisateur sur le financement ?",
+    "choices": [
+      "Lorsque les établissements faiblement capitalisés rationnent brusquement leurs prêts durant une récession économique.",
+      "Lorsque les grandes banques collectent insuffisamment de données quantitatives sur les petites entreprises.",
+      "Lorsque la concurrence demeure contestable malgré des barrières réglementaires très élevées à l’entrée.",
+      "Lorsque des barrières réglementaires excessives empêchent le maintien d’une menace concurrentielle sur le marché.",
+      "Lorsque l’asymétrie d’information diminue durablement dans la majorité des quatorze économies européennes étudiées."
+    ],
+    "correctIndex": 3,
+    "hint": "Relis la phrase introduite par « Toutefois » dans le second paragraphe : quelle condition garantit la menace concurrentielle ?",
+    "explanation": "Le second paragraphe précise que l’effet stabilisateur de la concentration « ne s’observe pleinement que lorsque la concurrence demeure contestable grâce à des barrières réglementaires modérées à l’entrée » et qu’« en l’absence d’une telle menace concurrentielle », la rente de situation l’emporte. Des barrières réglementaires excessives font donc disparaître cette condition (D).",
+    "shortMethod": "Repère le connecteur de restriction (« Toutefois », « ne… que lorsque ») : la condition qui rompt l’effet est la négation exacte de ce qui suit.",
+    "passageEvidence": "« cet effet stabilisateur ne s’observe pleinement que lorsque la concurrence demeure contestable grâce à des barrières réglementaires modérées à l’entrée » ; « En l’absence d’une telle menace concurrentielle, la rente de situation l’emporte sur l’incitation à financer les projets innovants »",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "comprehension-detail-pour-idee",
+        "label": "Information vraie dans le texte mais hors question",
+        "explanation": "Le texte évoque bien le rationnement des prêts par les banques faiblement capitalisées, mais à titre de contraste avec les grands établissements, pas comme limite à la concentration."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contresens lexical (qualitatif vs quantitatif)",
+        "explanation": "Le texte parle de la collecte d’informations « qualitatives », non de données quantitatives."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "comprehension-nuance-inversee",
+        "label": "Contresens sur le lien logique",
+        "explanation": "La concurrence demeure contestable « grâce à des barrières réglementaires modérées », et non « malgré des barrières très élevées »."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "comprehension-hors-texte",
+        "label": "Inversion du mécanisme et extrapolation",
+        "explanation": "La réduction de l’asymétrie d’information est précisément le mécanisme qui produit l’effet stabilisateur, pas la condition qui y met fin."
       }
     ]
   }

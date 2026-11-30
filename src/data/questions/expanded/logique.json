@@ -9508,5 +9508,51 @@
         "explanation": "L’aiguille bleue pointe à 3 h, exactement sur l’axe de symétrie : elle ne doit pas passer à 9 h."
       }
     ]
+  },
+  {
+    "id": "TR-LOG-121",
+    "pool": "training",
+    "subtest": "logique",
+    "skillId": "log-intersection",
+    "family": "log-double-serie",
+    "difficulty": 3,
+    "prompt": "Quelle proposition complète logiquement la série suivante ?\nC 27 X — E 26 U — H 26 R — L 27 O — ?",
+    "choices": [
+      "P 28 L",
+      "Q 28 L",
+      "R 29 K",
+      "Q 29 L",
+      "Q 30 M"
+    ],
+    "correctIndex": 3,
+    "hint": "Analyse séparément la première lettre, la seconde lettre, puis compare le nombre central à la somme de leurs rangs alphabétiques.",
+    "explanation": "Trois règles jouent simultanément. (1) La première lettre avance selon un pas progressif +2, +3, +4, +5 : C (3), E (5), H (8), L (12), donc Q (17). (2) La seconde lettre recule d’un pas constant −3 : X (24), U (21), R (18), O (15), donc L (12). (3) Le nombre central vaut la somme des rangs des deux lettres (et suit aussi les écarts −1, 0, +1, +2) : 17 + 12 = 29. Seule la proposition D (Q 29 L) vérifie les trois critères.",
+    "shortMethod": "Dans une série alphanumérique à trois composantes, isole chaque colonne puis contrôle le lien interne entre les lettres et le nombre central.",
+    "traps": [
+      {
+        "choiceIndex": 0,
+        "tag": "logique-intersection-partielle",
+        "label": "Pas de la 1re lettre non incrémenté (2 critères sur 3)",
+        "explanation": "P 28 L respecte la seconde lettre L et la somme interne (16 + 12 = 28), mais répète +4 au lieu d’appliquer +5 à L (12 + 5 = 17, soit Q)."
+      },
+      {
+        "choiceIndex": 1,
+        "tag": "logique-critere-incomplet",
+        "label": "Nombre central non vérifié (2 critères sur 3)",
+        "explanation": "Q et L sont exacts, mais leurs rangs valent 17 et 12 : la somme vaut 29 (et l’écart passe de +1 à +2 après 27), pas 28."
+      },
+      {
+        "choiceIndex": 2,
+        "tag": "logique-intersection-partielle",
+        "label": "Somme conservée mais lettres décalées",
+        "explanation": "R (18) + K (11) vaut bien 29, mais R saute de +6 au lieu de +5 et K recule de −4 au lieu de −3."
+      },
+      {
+        "choiceIndex": 4,
+        "tag": "logique-intersection-partielle",
+        "label": "Recul fautif sur la 2e lettre (2 critères sur 3)",
+        "explanation": "Q 30 M respecte Q et la somme (17 + 13 = 30), mais la seconde lettre recule de −3 à chaque étape : O (15) − 3 = L (12), pas M (13)."
+      }
+    ]
   }
 ]

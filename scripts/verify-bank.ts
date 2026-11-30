@@ -14,6 +14,7 @@ import {
 import { FAMILIES } from "../src/data/questions/families";
 import { SKILL_MAP, SKILLS } from "../src/data/skills";
 import { extractPassageQuotes } from "../src/lib/annotations";
+import { evaluateLengthBias } from "./bank/length-bias";
 import { verifyAdditionalCalcul } from "./quantitative-checks";
 
 const errors: string[] = [];
@@ -232,6 +233,14 @@ for (const [id, expected, parser] of calcChecks) {
 // 6. Programmatic arithmetic & unit verification of TR-CALC-11..100
 for (const err of verifyAdditionalCalcul(QUESTION_MAP)) {
   errors.push(err);
+}
+
+// 7. Anti-length-bias validation (correct <= +20% vs distractors avg, max/min spread <= +35%)
+for (const q of ALL_QUESTIONS) {
+  const report = evaluateLengthBias(q);
+  if (report.reasons.length > 0) {
+    errors.push(`${q.id}: biais de longueur — ${report.reasons.join(" ; ")}`);
+  }
 }
 
 if (errors.length > 0) {
