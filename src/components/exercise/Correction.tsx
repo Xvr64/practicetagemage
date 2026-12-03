@@ -2,6 +2,7 @@
 
 import React from "react";
 import { BookOpen } from "lucide-react";
+import { InkNote } from "@/components/motion/InkNote";
 import { buildCorrection, type AnnotationSegment } from "@/lib/annotations";
 import { LETTERS } from "@/components/exercise/ChoiceList";
 import { fr } from "@/lib/typo";
@@ -155,7 +156,7 @@ export function Correction({
 
   return (
     <div className="correction-reveal space-y-4">
-      <p className="font-display text-[1.35rem] font-semibold leading-snug sm:text-2xl">
+      <p className="relative font-display text-[1.35rem] font-semibold leading-snug sm:text-2xl">
         {correct ? (
           <span className="text-[var(--right)]">
             Juste{usedHint ? ", avec l’indice" : ""}.
@@ -163,7 +164,20 @@ export function Correction({
         ) : (
           <>
             <span className="text-[var(--wrong)]">Pas tout à fait.</span>{" "}
-            <span>La réponse est {answerText(question)}.</span>
+            <span>
+              La réponse est{" "}
+              <InkNote
+                type="underline"
+                tone="right"
+                delay={340}
+                duration={480}
+                strokeWidth={2}
+                multiline={false}
+              >
+                {answerText(question)}
+              </InkNote>
+              .
+            </span>
           </>
         )}
         {elapsedSeconds ? (
@@ -174,8 +188,19 @@ export function Correction({
       </p>
 
       {isBreakthrough ? (
-        <p className="text-[1.02rem] font-semibold text-[var(--ultra)]">
-          Déclic : tu viens de réussir seul un exercice neuf sur ce point.
+        <p className="relative text-[1.02rem] font-semibold text-[var(--ultra)]">
+          <InkNote
+            type="circle"
+            tone="ultra"
+            delay={360}
+            duration={520}
+            padding={[2, 6]}
+            strokeWidth={1.8}
+            multiline={false}
+          >
+            Déclic
+          </InkNote>{" "}
+          : tu viens de réussir seul un exercice neuf sur ce point.
         </p>
       ) : null}
 
@@ -191,14 +216,17 @@ export function Correction({
         <div className="space-y-2">
           <p className="text-sm font-medium text-[var(--ink-2)]">Dans le texte</p>
           {content.passageQuotes.map((q, i) => (
-            <blockquote key={i} className="text-[1.02rem] leading-relaxed">
+            <blockquote key={i} className="relative text-[1.02rem] leading-relaxed">
               «&nbsp;
-              <span
-                className="annot-mark"
-                style={{ animationDelay: `${120 + i * 180}ms` }}
+              <InkNote
+                type="highlight"
+                tone="highlight"
+                delay={320 + i * 180}
+                duration={560}
+                multiline
               >
                 {q}
-              </span>
+              </InkNote>
               &nbsp;»
             </blockquote>
           ))}

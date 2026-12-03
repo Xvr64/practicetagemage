@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { BookOpen, X } from "lucide-react";
+import { InkNote } from "@/components/motion/InkNote";
 import { splitByQuotes } from "@/lib/annotations";
 import type { ReadingPassage } from "@/types/domain";
 
@@ -24,13 +25,18 @@ export function PassageText({
           </span>
           {splitByQuotes(p, quotes).map((seg, i) =>
             seg.marked ? (
-              <mark
+              <InkNote
                 key={i}
-                className="annot-mark bg-transparent text-[var(--ink)]"
-                style={{ animationDelay: "160ms" }}
+                as="mark"
+                type="highlight"
+                tone="highlight"
+                delay={260}
+                duration={560}
+                multiline
+                className="bg-transparent text-[var(--ink)]"
               >
                 {seg.text}
-              </mark>
+              </InkNote>
             ) : (
               <React.Fragment key={i}>{seg.text}</React.Fragment>
             ),

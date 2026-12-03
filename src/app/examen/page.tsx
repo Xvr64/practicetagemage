@@ -6,8 +6,10 @@ import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { ChoiceList, LETTERS } from "@/components/exercise/ChoiceList";
 import { Correction } from "@/components/exercise/Correction";
 import { PassagePanel } from "@/components/exercise/Passage";
+import { AnimatedClock, AnimatedNumber } from "@/components/motion/AnimatedNumber";
 import { SpatialPromptDisplay } from "@/components/SpatialFigure";
 import { useDeclic } from "@/context/DeclicProvider";
+import { useAutoAnimate } from "@/lib/useAutoAnimate";
 import {
   OFFICIAL_DOMAINS,
   OFFICIAL_SCORING_NOTES,
@@ -131,7 +133,7 @@ function ExamRunner({ onFinished }: { onFinished: (id: string) => void }) {
                 block.locked || urgent ? "text-[var(--wrong)]" : "text-[var(--ink)]"
               }`}
             >
-              {block.locked ? "00:00" : formatCountdown(remaining)}
+              <AnimatedClock totalSeconds={block.locked ? 0 : remaining} trend={-1} />
             </span>
             {!block.locked ? (
               <button
@@ -192,7 +194,7 @@ function ExamRunner({ onFinished }: { onFinished: (id: string) => void }) {
             ) : null}
             <div className="min-w-0 scroll-mt-20" id="question">
               <p className="tabular text-[0.95rem] text-[var(--ink-2)]">
-                Question {qIdx + 1} sur {block.questionIds.length}
+                Question <AnimatedNumber value={qIdx + 1} /> sur {block.questionIds.length}
               </p>
               <h1 className="mt-3 whitespace-pre-line text-[1.2rem] font-medium leading-[1.5] sm:text-[1.35rem]">
                 {fr(question.prompt)}
@@ -307,6 +309,7 @@ function ExamSummary({ summary, onBack }: { summary: CompletedExamSummary; onBac
   const router = useRouter();
   const { state, startSkillTraining } = useDeclic();
   const [tab, setTab] = useState<SubtestId>(summary.subtestResults[0].subtest);
+  const correctionsListRef = useAutoAnimate<HTMLOListElement>();
 
   const sortedByRate = [...summary.subtestResults].sort(
     (a, b) => b.correct / b.total - a.correct / a.total,
@@ -341,7 +344,10 @@ function ExamSummary({ summary, onBack }: { summary: CompletedExamSummary; onBac
         <span className="tabular">{minutes}</span> min
       </p>
       <h1 className="mt-2 font-display text-[2.1rem] font-bold leading-[1.1] sm:text-[2.6rem]">
-        <span className="tabular">{summary.totalCorrect}</span> bonne{summary.totalCorrect > 1 ? "s" : ""} réponse{summary.totalCorrect > 1 ? "s" : ""} sur{" "}
+        <span className="tabular">
+          <AnimatedNumber value={summary.totalCorrect} animateOnMount />
+        </span>{" "}
+        bonne{summary.totalCorrect > 1 ? "s" : ""} réponse{summary.totalCorrect > 1 ? "s" : ""} sur{" "}
         <span className="tabular">{summary.totalQuestions}</span>
       </h1>
       {summary.mode === "full" && best.correct > 0 ? (
@@ -360,7 +366,9 @@ function ExamSummary({ summary, onBack }: { summary: CompletedExamSummary; onBac
             Score simulé
           </h2>
           <p className="mt-1 font-display text-[2.4rem] font-bold leading-none">
-            <span className="tabular">{summary.simulatedScore.total600}</span>
+            <span className="tabular">
+              <AnimatedNumber value={summary.simulatedScore.total600} animateOnMount />
+            </span>
             <span className="text-[1.2rem] font-medium text-[var(--ink-3)]"> / 600</span>
           </p>
           <ul className="mt-4 divide-y divide-[var(--rule)] border-y border-[var(--rule)]">
@@ -374,7 +382,9 @@ function ExamSummary({ summary, onBack }: { summary: CompletedExamSummary; onBac
               return (
                 <li key={dom.id} className="flex justify-between py-2.5">
                   <span>{dom.title}</span>
-                  <span className="tabular text-[var(--ink-2)]">{s} / 60</span>
+                  <span className="tabular text-[var(--ink-2)]">
+                    <AnimatedNumber value={s} animateOnMount /> / 60
+                  </span>
                 </li>
               );
             })}
@@ -444,7 +454,7 @@ function ExamSummary({ summary, onBack }: { summary: CompletedExamSummary; onBac
             ))}
           </div>
         ) : null}
-        <ol className="mt-4 border-t border-[var(--rule)]">
+        <ol ref={correctionsListRef} className="mt-4 border-t border-[var(--rule)]">
           {(summary.questionIdsBySubtest[tab] ?? []).map((id, i) => {
             const q = QUESTION_MAP[id];
             if (!q) return null;
@@ -508,6 +518,7 @@ export default function ExamenPage() {
   const [mode, setMode] = useState<"subtest" | "full" | null>(null);
   const [subtest, setSubtest] = useState<SubtestId>("calcul");
   const [summaryId, setSummaryId] = useState<string | null>(null);
+  const modePanelRef = useAutoAnimate<HTMLDivElement>();
 
   const summary = summaryId
     ? (state.completedExams.find((e) => e.id === summaryId) ?? null)
@@ -559,56 +570,58 @@ export default function ExamenPage() {
         </button>
       </div>
 
-      {mode ? (
-        <section className="settle mt-10" aria-labelledby="consignes">
-          {mode === "subtest" ? (
-            <fieldset>
-              <legend className="text-[0.95rem] text-[var(--ink-2)]">Matière</legend>
-              <div className="mt-2 grid grid-cols-1 gap-1 sm:grid-cols-2">
-                {OFFICIAL_SUBTESTS.map((sub) => (
-                  <label
-                    key={sub.id}
-                    className={`flex min-h-[48px] cursor-pointer items-center gap-3 rounded-lg px-3 ${
-                      subtest === sub.id ? "bg-[var(--paper-deep)] font-medium" : "hover:bg-[var(--paper-deep)]"
-                    }`}
-                  >
-                    <input
-                      type="radio"
-                      name="matiere"
-                      value={sub.id}
-                      checked={subtest === sub.id}
-                      onChange={() => setSubtest(sub.id)}
-                      className="h-4 w-4 accent-[var(--ultra)]"
-                    />
-                    {SUBJECT_NAMES[sub.id]}
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-          ) : null}
+      <div ref={modePanelRef}>
+        {mode ? (
+          <section className="mt-10" aria-labelledby="consignes">
+            {mode === "subtest" ? (
+              <fieldset>
+                <legend className="text-[0.95rem] text-[var(--ink-2)]">Matière</legend>
+                <div className="mt-2 grid grid-cols-1 gap-1 sm:grid-cols-2">
+                  {OFFICIAL_SUBTESTS.map((sub) => (
+                    <label
+                      key={sub.id}
+                      className={`flex min-h-[48px] cursor-pointer items-center gap-3 rounded-lg px-3 ${
+                        subtest === sub.id ? "bg-[var(--paper-deep)] font-medium" : "hover:bg-[var(--paper-deep)]"
+                      }`}
+                    >
+                      <input
+                        type="radio"
+                        name="matiere"
+                        value={sub.id}
+                        checked={subtest === sub.id}
+                        onChange={() => setSubtest(sub.id)}
+                        className="h-4 w-4 accent-[var(--ultra)]"
+                      />
+                      {SUBJECT_NAMES[sub.id]}
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            ) : null}
 
-          <h2 id="consignes" className="mt-8 text-[0.95rem] text-[var(--ink-2)]">
-            Consignes
-          </h2>
-          <ul className="mt-2 space-y-2 text-[1.05rem] leading-relaxed">
-            <li>
-              {mode === "full"
-                ? "Les six sous-tests dans l’ordre officiel : 15 questions et 20 minutes chacun."
-                : "15 questions en 20 minutes."}
-            </li>
-            {RULES_COMMON.map((r) => (
-              <li key={r}>{r}</li>
-            ))}
-          </ul>
-          <button
-            type="button"
-            onClick={() => (mode === "full" ? startFullExam() : startSubtestExam(subtest))}
-            className="btn-primary mt-8"
-          >
-            {mode === "full" ? "Commencer l’examen · 2 h" : `Commencer ${SUBJECT_NAMES[subtest]} · 20 min`}
-          </button>
-        </section>
-      ) : null}
+            <h2 id="consignes" className="mt-8 text-[0.95rem] text-[var(--ink-2)]">
+              Consignes
+            </h2>
+            <ul className="mt-2 space-y-2 text-[1.05rem] leading-relaxed">
+              <li>
+                {mode === "full"
+                  ? "Les six sous-tests dans l’ordre officiel : 15 questions et 20 minutes chacun."
+                  : "15 questions en 20 minutes."}
+              </li>
+              {RULES_COMMON.map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ul>
+            <button
+              type="button"
+              onClick={() => (mode === "full" ? startFullExam() : startSubtestExam(subtest))}
+              className="btn-primary mt-8"
+            >
+              {mode === "full" ? "Commencer l’examen · 2 h" : `Commencer ${SUBJECT_NAMES[subtest]} · 20 min`}
+            </button>
+          </section>
+        ) : null}
+      </div>
 
       {state.completedExams.length > 0 ? (
         <section className="mt-16" aria-labelledby="historique">

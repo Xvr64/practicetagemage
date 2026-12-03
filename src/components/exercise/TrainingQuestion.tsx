@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { ChoiceList } from "@/components/exercise/ChoiceList";
 import { Correction } from "@/components/exercise/Correction";
 import { PassagePanel } from "@/components/exercise/Passage";
+import { AnimatedClock } from "@/components/motion/AnimatedNumber";
 import { SpatialPromptDisplay } from "@/components/SpatialFigure";
 import { PASSAGE_MAP } from "@/data/passages";
 import { extractPassageQuotes } from "@/lib/annotations";
@@ -12,12 +13,6 @@ import { fr } from "@/lib/typo";
 import type { ActiveTrainingSession, Question } from "@/types/domain";
 
 export type RecordedAnswer = ActiveTrainingSession["answers"][string];
-
-function formatClock(sec: number): string {
-  const m = Math.floor(sec / 60);
-  const s = sec % 60;
-  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-}
 
 function isTypingTarget(target: EventTarget | null): boolean {
   return (
@@ -167,7 +162,7 @@ export function TrainingQuestion({
             className="font-mono-tabular shrink-0 text-sm text-[var(--ink-2)]"
             aria-label={`Temps sur cette question : ${elapsed} secondes`}
           >
-            {formatClock(elapsed)}
+            <AnimatedClock totalSeconds={elapsed} trend={1} />
           </span>
         ) : null}
       </div>

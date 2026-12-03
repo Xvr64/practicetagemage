@@ -5,7 +5,11 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowDown, ArrowRight, ArrowUp, ChevronDown } from "lucide-react";
 import { MethodDrawer } from "@/components/MethodDrawer";
+import { AnimatedNumber } from "@/components/motion/AnimatedNumber";
+import { AutoAnimate } from "@/components/motion/AutoAnimate";
+import { InkNote } from "@/components/motion/InkNote";
 import { useDeclic } from "@/context/DeclicProvider";
+import { useAutoAnimate } from "@/lib/useAutoAnimate";
 import { OFFICIAL_SUBTESTS } from "@/data/official-format";
 import { SUBJECT_NAMES } from "@/data/pedagogy";
 import { DEFAULT_STARTER_STAGES, SKILLS_BY_SUBTEST } from "@/data/skills";
@@ -45,6 +49,7 @@ export default function ParcoursPage() {
 
   const [methodSkillId, setMethodSkillId] = useState<string | null>(null);
   const [openSubject, setOpenSubject] = useState<SubtestId | null | undefined>(undefined);
+  const starterListRef = useAutoAnimate<HTMLOListElement>();
 
   const metrics = useMemo(() => computeAllSkillMetrics(state.attempts), [state.attempts]);
   const recs = useMemo(() => computeRecommendations(state, state.preferredMinutes), [state]);
@@ -95,8 +100,21 @@ export default function ParcoursPage() {
       {/* Priorités */}
       {priority ? (
         <section aria-labelledby="priorite" className="mt-10">
-          <h2 id="priorite" className="text-[0.95rem] font-medium text-[var(--ink-2)]">
-            {personalPriority ? "Ta priorité" : "Point de départ conseillé"}
+          <h2 id="priorite" className="relative text-[0.95rem] font-medium text-[var(--ink-2)]">
+            {personalPriority ? (
+              <InkNote
+                type="underline"
+                tone="ultra"
+                delay={260}
+                duration={480}
+                strokeWidth={1.8}
+                multiline={false}
+              >
+                Ta priorité
+              </InkNote>
+            ) : (
+              "Point de départ conseillé"
+            )}
           </h2>
           <p className="mt-1 font-display text-[1.7rem] font-semibold leading-tight">
             {lessonTitle(priority.skillId)}
@@ -156,7 +174,7 @@ export default function ParcoursPage() {
             const containsPriority = personalPriority && priority.subtest === sub.id;
             const panelId = `matiere-${sub.id}`;
             return (
-              <li key={sub.id} className="border-b border-[var(--rule)]">
+              <AutoAnimate as="li" key={sub.id} className="border-b border-[var(--rule)]">
                 <h3>
                   <button
                     type="button"
@@ -178,7 +196,10 @@ export default function ParcoursPage() {
                         <span className="text-[var(--ink-2)]">
                           {started ? (
                             <>
-                              <span className="tabular">{validated}</span> sur {skills.length} validées
+                              <span className="tabular">
+                                <AnimatedNumber value={validated} />
+                              </span>{" "}
+                              sur {skills.length} validées
                             </>
                           ) : (
                             "Pas commencée"
@@ -194,7 +215,7 @@ export default function ParcoursPage() {
                 </h3>
 
                 {isOpen ? (
-                  <ul id={panelId} className="settle pb-4 pl-7">
+                  <ul id={panelId} className="pb-4 pl-7">
                     {skills.map((skill) => {
                       const m = metrics[skill.id];
                       const openError = openErrorSkills.has(skill.id);
@@ -250,7 +271,7 @@ export default function ParcoursPage() {
                     })}
                   </ul>
                 ) : null}
-              </li>
+              </AutoAnimate>
             );
           })}
         </ul>
@@ -267,7 +288,7 @@ export default function ParcoursPage() {
             Personnaliser l’ordre avant tes premiers résultats
             <ChevronDown className="h-4 w-4 text-[var(--ink-3)] transition-transform group-open:rotate-180" aria-hidden="true" />
           </summary>
-          <ol className="mt-3 space-y-1">
+          <ol ref={starterListRef} className="mt-3 space-y-1">
             {orderedStages.map((stage, idx) => (
               <li key={stage.stage} className="flex items-center justify-between gap-3 py-1.5">
                 <span className="flex items-baseline gap-3">

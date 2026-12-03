@@ -12,10 +12,13 @@
     "verify:bank": "tsx scripts/verify-bank.ts"
   },
   "dependencies": {
+    "@formkit/auto-animate": "^0.11.0",
+    "@number-flow/react": "^0.6.2",
     "lucide-react": "^0.511.0",
     "next": "^15.3.3",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "rough-notation": "^0.5.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.8",

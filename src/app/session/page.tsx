@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { TrainingQuestion } from "@/components/exercise/TrainingQuestion";
+import { AnimatedNumber } from "@/components/motion/AnimatedNumber";
+import { InkNote } from "@/components/motion/InkNote";
 import { useDeclic } from "@/context/DeclicProvider";
 import { METHOD_MAP } from "@/data/methods";
 import { OFFICIAL_SUBTESTS } from "@/data/official-format";
@@ -50,7 +52,7 @@ function SessionBar({
             />
           </div>
           <span className="tabular shrink-0 text-sm font-medium text-[var(--ink-2)]">
-            {Math.min(done + 1, total)} / {total}
+            <AnimatedNumber value={Math.min(done + 1, total)} /> / {total}
           </span>
         </div>
       </div>
@@ -98,8 +100,20 @@ function MethodLesson({
         </p>
       </section>
 
-      <p className="mt-8 text-[1.02rem] leading-relaxed">
-        <span className="font-semibold">Le piège : </span>
+      <p className="relative mt-8 text-[1.02rem] leading-relaxed">
+        <span className="font-semibold">
+          <InkNote
+            type="underline"
+            tone="wrong"
+            delay={340}
+            duration={460}
+            strokeWidth={1.8}
+            multiline={false}
+          >
+            Le piège
+          </InkNote>
+          {" : "}
+        </span>
         {fiche.commonTrap.detail}
       </p>
 
@@ -157,14 +171,18 @@ function SessionSummary({ session }: { session: ActiveTrainingSession }) {
 
   const minutes = Math.max(1, Math.round(totalSeconds / 60));
 
-  const headline =
-    breakthroughSkills.length > 0
-      ? "Déclic : une méthode réussie seul sur un exercice neuf."
-      : total > 0 && correct === total
-        ? "Tout juste."
-        : correct > 0
-          ? `${correct} sur ${total} justes.`
-          : "Séance terminée.";
+  const headline: React.ReactNode =
+    breakthroughSkills.length > 0 ? (
+      "Déclic : une méthode réussie seul sur un exercice neuf."
+    ) : total > 0 && correct === total ? (
+      "Tout juste."
+    ) : correct > 0 ? (
+      <>
+        <AnimatedNumber value={correct} animateOnMount /> sur {total} justes.
+      </>
+    ) : (
+      "Séance terminée."
+    );
 
   const diagnosticBySubject =
     session.kind === "diagnostic"
@@ -194,13 +212,23 @@ function SessionSummary({ session }: { session: ActiveTrainingSession }) {
             <h2 className="text-[1rem] font-semibold">Réussi seul</h2>
             <ul className="mt-2 space-y-1.5 text-[1.1rem]">
               {soloSkills.map((id) => (
-                <li key={id} className="flex items-baseline gap-3">
+                <li key={id} className="relative flex items-baseline gap-3">
                   <span className="text-[var(--right)]" aria-hidden="true">✓</span>
                   <span>
                     {lessonTitle(id)}
                     {breakthroughSkills.includes(id) ? (
                       <span className="ml-2 text-[0.95rem] font-semibold text-[var(--ultra)]">
-                        déclic
+                        <InkNote
+                          type="circle"
+                          tone="ultra"
+                          delay={380}
+                          duration={500}
+                          padding={[1, 6]}
+                          strokeWidth={1.6}
+                          multiline={false}
+                        >
+                          déclic
+                        </InkNote>
                       </span>
                     ) : null}
                   </span>

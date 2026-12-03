@@ -25,6 +25,7 @@ import {
 import { TouchGestureController, WheelGestureController } from "@/lib/gesture";
 import { lessonTitle } from "@/lib/today";
 import { fr } from "@/lib/typo";
+import { useAutoAnimate } from "@/lib/useAutoAnimate";
 import type { FeedFilter, Question, SubtestId } from "@/types/domain";
 
 interface CardAnswer {
@@ -263,6 +264,7 @@ export function FreeFeed() {
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const nextBtnRef = useRef<HTMLButtonElement>(null);
+  const correctionContainerRef = useAutoAnimate<HTMLDivElement>();
 
   const initializedRef = useRef(false);
   const skippedIdsRef = useRef<string[]>([]);
@@ -816,7 +818,7 @@ export function FreeFeed() {
                   />
                 </div>
 
-                <div aria-live="polite">
+                <div ref={correctionContainerRef} aria-live="polite">
                   {cardAnswer ? (
                     <div className="mt-6 border-t border-[var(--rule)] pt-5">
                       <Correction

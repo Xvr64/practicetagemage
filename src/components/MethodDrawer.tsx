@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Dialog } from "@/components/Dialog";
+import { InkNote } from "@/components/motion/InkNote";
 import { METHOD_MAP } from "@/data/methods";
 import { SUBJECT_NAMES } from "@/data/pedagogy";
 import { SKILL_MAP } from "@/data/skills";
@@ -54,7 +55,18 @@ export function MethodDrawer({
         ))}
       </ol>
       <section className="mt-7 border-l-2 border-[var(--ultra)] pl-5">
-        <h3 className="text-[0.95rem] font-semibold text-[var(--ultra)]">Exemple corrigé</h3>
+        <h3 className="relative text-[0.95rem] font-semibold text-[var(--ultra)]">
+          <InkNote
+            type="underline"
+            tone="ultra"
+            delay={300}
+            duration={460}
+            strokeWidth={1.8}
+            multiline={false}
+          >
+            Exemple corrigé
+          </InkNote>
+        </h3>
         <p className="mt-1.5 font-medium leading-relaxed">{fiche.workedExample.statement}</p>
         <p className="mt-1.5 leading-relaxed text-[var(--ink-2)]">{fiche.workedExample.resolution}</p>
         <p className="mt-1.5 leading-relaxed">{fiche.workedExample.takeaway}</p>

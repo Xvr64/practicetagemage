@@ -4,6 +4,7 @@ import React, { useMemo } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight } from "lucide-react";
+import { AnimatedNumber } from "@/components/motion/AnimatedNumber";
 import { useDeclic } from "@/context/DeclicProvider";
 import { OFFICIAL_SUBTESTS } from "@/data/official-format";
 import { SUBJECT_NAMES } from "@/data/pedagogy";
@@ -99,7 +100,8 @@ export default function DiagnosticPage() {
       {diagnosticSummary.answered > 0 ? (
         <section className="mt-12" aria-labelledby="etat-diag">
           <h2 id="etat-diag" className="text-[0.95rem] font-medium text-[var(--ink-2)]">
-            Derniers repères ({diagnosticSummary.answered} sur {diagnosticSummary.total} faites)
+            Derniers repères (<AnimatedNumber value={diagnosticSummary.answered} animateOnMount /> sur{" "}
+            {diagnosticSummary.total} faites)
           </h2>
           <ul className="mt-3 divide-y divide-[var(--rule)] border-y border-[var(--rule)]">
             {diagnosticSummary.bySubtest.map((s) => (

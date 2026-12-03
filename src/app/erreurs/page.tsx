@@ -6,8 +6,11 @@ import { ChevronDown } from "lucide-react";
 import { LETTERS } from "@/components/exercise/ChoiceList";
 import { Correction } from "@/components/exercise/Correction";
 import { PassageText } from "@/components/exercise/Passage";
+import { AnimatedNumber } from "@/components/motion/AnimatedNumber";
+import { AutoAnimate } from "@/components/motion/AutoAnimate";
 import { SpatialPromptDisplay } from "@/components/SpatialFigure";
 import { useDeclic } from "@/context/DeclicProvider";
+import { useAutoAnimate } from "@/lib/useAutoAnimate";
 import { PASSAGE_MAP } from "@/data/passages";
 import { SKILL_REWORK, SUBJECT_NAMES, TRAP_REWORK } from "@/data/pedagogy";
 import { computeErrorNotebook, type ErrorEntry } from "@/lib/errors";
@@ -31,6 +34,8 @@ export default function ErreursPage() {
   const { state, hydrated, markErrorReviewed } = useDeclic();
   const [openId, setOpenId] = useState<string | null>(null);
   const [focusSkill, setFocusSkill] = useState<string | null>(null);
+  const openListRef = useAutoAnimate<HTMLUListElement>();
+  const validatedListRef = useAutoAnimate<HTMLUListElement>();
 
   const entries = useMemo(() => {
     return computeErrorNotebook(state)
@@ -83,7 +88,8 @@ export default function ErreursPage() {
     const panelId = `correction-${q.id}`;
     const passage = q.passageId ? PASSAGE_MAP[q.passageId] : null;
     return (
-      <li
+      <AutoAnimate
+        as="li"
         key={q.id}
         id={`erreur-${q.id}`}
         className={`scroll-mt-6 border-b border-[var(--rule)] py-4 ${
@@ -163,7 +169,7 @@ export default function ErreursPage() {
             />
           </div>
         ) : null}
-      </li>
+      </AutoAnimate>
     );
   };
 
@@ -182,9 +188,12 @@ export default function ErreursPage() {
           {open.length > 0 ? (
             <section aria-labelledby="a-retravailler" className="mt-8">
               <h2 id="a-retravailler" className="text-[1rem] text-[var(--ink-2)]">
-                <span className="tabular">{open.length}</span> point{open.length > 1 ? "s" : ""} à retravailler
+                <span className="tabular">
+                  <AnimatedNumber value={open.length} />
+                </span>{" "}
+                point{open.length > 1 ? "s" : ""} à retravailler
               </h2>
-              <ul className="mt-2 border-t border-[var(--rule)]">{open.map(renderEntry)}</ul>
+              <ul ref={openListRef} className="mt-2 border-t border-[var(--rule)]">{open.map(renderEntry)}</ul>
             </section>
           ) : (
             <p className="mt-4 text-[1.1rem] text-[var(--ink-2)]">
@@ -197,7 +206,7 @@ export default function ErreursPage() {
               <h2 id="valides" className="text-[1rem] text-[var(--ink-2)]">
                 Validées depuis
               </h2>
-              <ul className="mt-2 border-t border-[var(--rule)]">{validated.map(renderEntry)}</ul>
+              <ul ref={validatedListRef} className="mt-2 border-t border-[var(--rule)]">{validated.map(renderEntry)}</ul>
             </section>
           ) : null}
         </>
